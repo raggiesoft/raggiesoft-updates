@@ -13,6 +13,18 @@
   ],
   "items": [
     {
+      "id": "https://updates.raggiesoft.com/entry/installer-studio-v0-10-visual-tour-convertible-layouts-c",
+      "url": "https://updates.raggiesoft.com/entry/installer-studio-v0-10-visual-tour-convertible-layouts-c",
+      "title": "Update #5: Installer Studio v0.10 Visual Tour: Convertible Layouts & Custom App Icons",
+      "summary": "Published a full visual tour and v0.10 release of RaggieSoft Installer Studio featuring three live-switchable toolbar and ribbon layouts alongside custom icons across every tool and project file.",
+      "content_html": "<p>We published RaggieSoft Installer Studio v0.10 along with a brand-new visual screenshot tour highlighting two big quality-of-life upgrades across the studio:</p>\n<ul><li>Three Live-Switchable Interface Layouts: Choose between a classic menu and icon toolbar, a slim compact bar with instant quick search, or categorized ribbon tabs—and apply your favorite style to one app or across every RaggieSoft Studio tool without restarting.</li><li>Custom Icons Everywhere: Every application window, desktop utility, and saved project file now carries its own crisp custom emblem so you can spot each tool and document at a glance.</li><li>Smoother Setup Screens: Refined setup progress and feature detail cards so descriptions and status updates always stay clear and easy to read.</li></ul>",
+      "date_published": "2026-12-03T10:05:09-05:00",
+      "tags": [
+        "Desktop Apps",
+        "Websites"
+      ]
+    },
+    {
       "id": "https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-studio-updates",
       "url": "https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-studio-updates",
       "title": "Update #4: Welcome to RaggieSoft Studio Updates — Live From Apartment 3B",

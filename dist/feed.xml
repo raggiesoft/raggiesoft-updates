@@ -5,7 +5,20 @@
   <subtitle>Comment-free, timestamped studio release notes curated from Apartment 3B by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-03T14:30:00.000Z</updated>
+  <updated>2026-12-03T15:05:09.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/installer-studio-v0-10-visual-tour-convertible-layouts-c</id>
+    <title>Update #5: Installer Studio v0.10 Visual Tour: Convertible Layouts &amp; Custom App Icons</title>
+    <link href="https://updates.raggiesoft.com/entry/installer-studio-v0-10-visual-tour-convertible-layouts-c" rel="alternate" type="text/html" />
+    <published>2026-12-03T15:05:09.000Z</published>
+    <updated>2026-12-03T15:05:09.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Published a full visual tour and v0.10 release of RaggieSoft Installer Studio featuring three live-switchable toolbar and ribbon layouts alongside custom icons across every tool and project file.</summary>
+    <content type="html">&lt;p&gt;We published RaggieSoft Installer Studio v0.10 along with a brand-new visual screenshot tour highlighting two big quality-of-life upgrades across the studio:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Three Live-Switchable Interface Layouts: Choose between a classic menu and icon toolbar, a slim compact bar with instant quick search, or categorized ribbon tabs—and apply your favorite style to one app or across every RaggieSoft Studio tool without restarting.&lt;/li&gt;&lt;li&gt;Custom Icons Everywhere: Every application window, desktop utility, and saved project file now carries its own crisp custom emblem so you can spot each tool and document at a glance.&lt;/li&gt;&lt;li&gt;Smoother Setup Screens: Refined setup progress and feature detail cards so descriptions and status updates always stay clear and easy to read.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-studio-updates</id>
     <title>Update #4: Welcome to RaggieSoft Studio Updates — Live From Apartment 3B</title>
