@@ -1,12 +1,12 @@
 {
-  "totalUpdates": 5,
+  "totalUpdates": 6,
   "latest": {
-    "number": 5,
-    "slug": "installer-studio-v0-10-visual-tour-convertible-layouts-c",
-    "title": "Installer Studio v0.10 Visual Tour: Convertible Layouts & Custom App Icons",
-    "summary": "Published a full visual tour and v0.10 release of RaggieSoft Installer Studio featuring three live-switchable toolbar and ribbon layouts alongside custom icons across every tool and project file.",
-    "timestamp": "2026-12-03T10:05:09-05:00",
-    "formattedEastern": "Dec 3, 2026, 10:05 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/installer-studio-v0-10-visual-tour-convertible-layouts-c"
+    "number": 6,
+    "slug": "book-pages-mode-two-page-wide-screen-spreads-in-book-rea",
+    "title": "Book Pages Mode & Two-Page Wide-Screen Spreads in Book Reader",
+    "summary": "RaggieSoft Book Reader now opens chapters in Book Pages mode by default across the web, Windows, Mac, iPhone, and iPad—with Left and Right arrow page turns and automatic two-page spreads on wide screens.",
+    "timestamp": "2026-12-03T10:14:49-05:00",
+    "formattedEastern": "Dec 3, 2026, 10:14 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/book-pages-mode-two-page-wide-screen-spreads-in-book-rea"
   }
 }

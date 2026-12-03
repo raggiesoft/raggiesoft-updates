@@ -5,7 +5,20 @@
   <subtitle>Comment-free, timestamped studio release notes curated from Apartment 3B by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-03T15:05:09.000Z</updated>
+  <updated>2026-12-03T15:14:49.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/book-pages-mode-two-page-wide-screen-spreads-in-book-rea</id>
+    <title>Update #6: Book Pages Mode &amp; Two-Page Wide-Screen Spreads in Book Reader</title>
+    <link href="https://updates.raggiesoft.com/entry/book-pages-mode-two-page-wide-screen-spreads-in-book-rea" rel="alternate" type="text/html" />
+    <published>2026-12-03T15:14:49.000Z</published>
+    <updated>2026-12-03T15:14:49.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>RaggieSoft Book Reader now opens chapters in Book Pages mode by default across the web, Windows, Mac, iPhone, and iPad—with Left and Right arrow page turns and automatic two-page spreads on wide screens.</summary>
+    <content type="html">&lt;p&gt;Chapters in &lt;strong&gt;RaggieSoft Book Reader&lt;/strong&gt; now read like an open physical book by default across the web, our Windows app, and Mac, iPhone, iPad, and Apple Vision Pro.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Book Pages by Default:&lt;/strong&gt; Turn pages effortlessly with the Left and Right arrow keys, Page Up and Page Down, the Space bar, tapping the left or right page margins, or swiping horizontally on touchscreens—with zero lines sliced in half at the bottom of the screen.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Two Pages Side by Side on Wide Screens:&lt;/strong&gt; Wide desktop, laptop, and landscape tablet windows automatically open a comfortable two-page spread with a subtle center spine line.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Customizable Reading Comfort:&lt;/strong&gt; Prefer a single centered page or classic continuous vertical scrolling? Switch anytime from Appearance &amp;amp; Settings or the chapter header toggle without losing your exact paragraph spot.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Portable Backup Sync:&lt;/strong&gt; Your preferred reading mode and wide-screen layout now travel automatically inside your portable reading backup file.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/installer-studio-v0-10-visual-tour-convertible-layouts-c</id>
     <title>Update #5: Installer Studio v0.10 Visual Tour: Convertible Layouts &amp; Custom App Icons</title>
