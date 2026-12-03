@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://updates.raggiesoft.com/</id>
+  <title>RaggieSoft Studio Updates</title>
+  <subtitle>Comment-free, timestamped studio release notes curated from Apartment 3B by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
+  <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
+  <updated>2026-12-03T14:30:00.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-studio-updates</id>
+    <title>Update #4: Welcome to RaggieSoft Studio Updates — Live From Apartment 3B</title>
+    <link href="https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-studio-updates" rel="alternate" type="text/html" />
+    <published>2026-12-03T14:30:00.000Z</published>
+    <updated>2026-12-03T14:30:00.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Maternal cousins Hallie Sutton and Jonah Holbrook open updates.raggiesoft.com, our comment-free, timestamped studio release journal.</summary>
+    <content type="html">&lt;p&gt;Good morning from our sunlit oak desk in &lt;strong&gt;Apartment 3B&lt;/strong&gt;! We&amp;#39;re &lt;strong&gt;Hallie Sutton&lt;/strong&gt; and &lt;strong&gt;Jonah Holbrook&lt;/strong&gt;—maternal cousins who share an October 14 birthday (Hallie still reminds Jonah every morning that arriving at 6:18 AM instead of 2:52 PM makes her the boss of the hot chocolate saucepan), share our cozy one-bedroom apartment, and do everything side by side.&lt;/p&gt;
+&lt;p&gt;Starting today, &lt;strong&gt;updates.raggiesoft.com&lt;/strong&gt; is RaggieSoft&amp;#39;s official, running studio release ledger:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Newest First, Counted Forever:&lt;/strong&gt; Every meaningful update crafted across RaggieSoft—no matter which workstation desk it ships from—receives an exact Eastern Time date-and-clock stamp and a permanent sequence number, stacked newest on top so you can always see what just arrived.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Updates Only, Zero Comment Boxes:&lt;/strong&gt; We named our home &lt;em&gt;Updates&lt;/em&gt; rather than a blog on purpose. Every entry here is a signed, read-only release note with zero comment threads or noisy forms—just a clear, peaceful window into what is new across our books, music, apps, and websites.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Follow Along Your Way:&lt;/strong&gt; Filter dispatches by area, search across the full archive in real time, switch between Daylight Desk and Evening Lamp palettes, or subscribe via our standard feed links.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/december-stories-backstage-dossiers-and-lore-atlas</id>
+    <title>Update #3: December Story Additions, Backstage Dossiers, &amp; Lore Atlas Refresh</title>
+    <link href="https://updates.raggiesoft.com/entry/december-stories-backstage-dossiers-and-lore-atlas" rel="alternate" type="text/html" />
+    <published>2026-12-03T04:30:00.000Z</published>
+    <updated>2026-12-03T04:30:00.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Expanded winter narrative chapters, updated interactive Lore Encyclopedia connections, and added fresh bonus dossiers in RaggieSoft Backstage.</summary>
+    <content type="html">&lt;p&gt;As the holiday season snow ribbon settled across the RaggieSoft network, we shipped a sweeping round of winter story updates, bonus correspondence, and visual refinements across our reading and listening rooms.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Published new chapters and Story Crossroads scenes in the Ocean View Archives Book Reader alongside matching behind-the-scenes dossiers in RaggieSoft Backstage.&lt;/li&gt;&lt;li&gt;Refreshed the interactive character and world map inside the Lore Encyclopedia so newly introduced cast members connect cleanly across series.&lt;/li&gt;&lt;li&gt;Polished single-row mobile navigation headers across the network so browsing on phones feels calm, uncluttered, and effortless in both Daylight and Evening color modes.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/uncharted-waystation-and-jessica-guided-tour</id>
+    <title>Update #2: The Uncharted Waystation &amp; Jessica&#39;s Guided Studio Tour Arrive</title>
+    <link href="https://updates.raggiesoft.com/entry/uncharted-waystation-and-jessica-guided-tour" rel="alternate" type="text/html" />
+    <published>2026-11-26T01:05:00.000Z</published>
+    <updated>2026-11-26T01:05:00.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Nolan, Gwen, and Mallory light the hearth at The Uncharted Waystation while Jessica opens her guided tour of every RaggieSoft room.</summary>
+    <content type="html">&lt;p&gt;Two welcoming guideposts joined the RaggieSoft family to make exploring the network feel warm and intuitive from any doorway.&lt;/p&gt;
+&lt;p&gt;At &lt;strong&gt;Jessica — Keeper of the House&lt;/strong&gt;, Jessica shares the November 2006 story behind her brother Michael&amp;#39;s studio, how their youngest sister Rachel tests every chapter and song cue, and a room-by-room reading list for first-time visitors. Over at &lt;strong&gt;The Uncharted Waystation&lt;/strong&gt;, Nolan, Gwen, and Mallory tend a cozy universe compass that helps travelers find any book, album, or archive—even if they wander onto an uncharted web address.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Opened Jessica&amp;#39;s interactive studio room directory, seed-story timeline, and curated starter reading list.&lt;/li&gt;&lt;li&gt;Launched The Uncharted Waystation directory with instant search and category filters across every creative world.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch</id>
+    <title>Update #1: RaggieSoft Story Crossroads &amp; Cedar Run Open Their Doors</title>
+    <link href="https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch" rel="alternate" type="text/html" />
+    <published>2026-11-21T03:00:00.000Z</published>
+    <updated>2026-11-21T03:00:00.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Rowan and Iris Hawthorne welcome readers to RaggieSoft Story Crossroads alongside the wilderness launchpad for Cedar Run.</summary>
+    <content type="html">&lt;p&gt;Rowan and Iris Hawthorne opened the doors to &lt;strong&gt;RaggieSoft Story Crossroads&lt;/strong&gt;, our dedicated interactive-fiction imprint where every signpost offers full, thoughtful story routes rather than trick endings.&lt;/p&gt;
+&lt;p&gt;Right beside the imprint home, triplets Luke, Tessa, and Sadie welcomed visitors to the &lt;strong&gt;Cedar Run&lt;/strong&gt; wilderness guide, giving readers an atmospheric companion portal before stepping onto the Pacific Northwest trails inside the Book Reader.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Added an interactive signpost preview so visitors can experience how route choices unfold at their own pace.&lt;/li&gt;&lt;li&gt;Introduced Story Crossroads 2-way and 3-way cover medallions across interactive editions.&lt;/li&gt;&lt;li&gt;Connected both portals into the top RaggieSoft network bar for effortless travel between worlds.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

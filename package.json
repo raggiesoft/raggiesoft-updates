@@ -1,0 +1,14 @@
+{
+  "name": "raggiesoft-updates",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RaggieSoft Studio Updates (updates.raggiesoft.com) — Comment-free, reverse-chronological studio release ledger curated by maternal cousins Hallie Sutton & Jonah Holbrook from Apartment 3B. Zero-dependency Node.js ESM Static Site Generator.",
+  "author": "Michael P. Ragsdale (https://raggiesoft.com)",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --serve",
+    "preview": "node scripts/build.mjs --serve"
+  }
+}

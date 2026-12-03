@@ -1,0 +1,65 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "RaggieSoft Studio Updates",
+  "home_page_url": "https://updates.raggiesoft.com/",
+  "feed_url": "https://updates.raggiesoft.com/feed.json",
+  "description": "Read-only, reverse-chronological studio release notes curated from Apartment 3B by maternal cousins Hallie Sutton & Jonah Holbrook.",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "Hallie Sutton & Jonah Holbrook",
+      "url": "https://updates.raggiesoft.com/about"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-studio-updates",
+      "url": "https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-studio-updates",
+      "title": "Update #4: Welcome to RaggieSoft Studio Updates — Live From Apartment 3B",
+      "summary": "Maternal cousins Hallie Sutton and Jonah Holbrook open updates.raggiesoft.com, our comment-free, timestamped studio release journal.",
+      "content_html": "<p>Good morning from our sunlit oak desk in <strong>Apartment 3B</strong>! We&#39;re <strong>Hallie Sutton</strong> and <strong>Jonah Holbrook</strong>—maternal cousins who share an October 14 birthday (Hallie still reminds Jonah every morning that arriving at 6:18 AM instead of 2:52 PM makes her the boss of the hot chocolate saucepan), share our cozy one-bedroom apartment, and do everything side by side.</p>\n<p>Starting today, <strong>updates.raggiesoft.com</strong> is RaggieSoft&#39;s official, running studio release ledger:</p>\n<ul><li><strong>Newest First, Counted Forever:</strong> Every meaningful update crafted across RaggieSoft—no matter which workstation desk it ships from—receives an exact Eastern Time date-and-clock stamp and a permanent sequence number, stacked newest on top so you can always see what just arrived.</li><li><strong>Updates Only, Zero Comment Boxes:</strong> We named our home <em>Updates</em> rather than a blog on purpose. Every entry here is a signed, read-only release note with zero comment threads or noisy forms—just a clear, peaceful window into what is new across our books, music, apps, and websites.</li><li><strong>Follow Along Your Way:</strong> Filter dispatches by area, search across the full archive in real time, switch between Daylight Desk and Evening Lamp palettes, or subscribe via our standard feed links.</li></ul>",
+      "date_published": "2026-12-03T09:30:00-05:00",
+      "tags": [
+        "Websites",
+        "Books & Crossroads"
+      ]
+    },
+    {
+      "id": "https://updates.raggiesoft.com/entry/december-stories-backstage-dossiers-and-lore-atlas",
+      "url": "https://updates.raggiesoft.com/entry/december-stories-backstage-dossiers-and-lore-atlas",
+      "title": "Update #3: December Story Additions, Backstage Dossiers, & Lore Atlas Refresh",
+      "summary": "Expanded winter narrative chapters, updated interactive Lore Encyclopedia connections, and added fresh bonus dossiers in RaggieSoft Backstage.",
+      "content_html": "<p>As the holiday season snow ribbon settled across the RaggieSoft network, we shipped a sweeping round of winter story updates, bonus correspondence, and visual refinements across our reading and listening rooms.</p>\n<ul><li>Published new chapters and Story Crossroads scenes in the Ocean View Archives Book Reader alongside matching behind-the-scenes dossiers in RaggieSoft Backstage.</li><li>Refreshed the interactive character and world map inside the Lore Encyclopedia so newly introduced cast members connect cleanly across series.</li><li>Polished single-row mobile navigation headers across the network so browsing on phones feels calm, uncluttered, and effortless in both Daylight and Evening color modes.</li></ul>",
+      "date_published": "2026-12-02T23:30:00-05:00",
+      "tags": [
+        "Books & Crossroads",
+        "Backstage",
+        "Music & Engine Room"
+      ]
+    },
+    {
+      "id": "https://updates.raggiesoft.com/entry/uncharted-waystation-and-jessica-guided-tour",
+      "url": "https://updates.raggiesoft.com/entry/uncharted-waystation-and-jessica-guided-tour",
+      "title": "Update #2: The Uncharted Waystation & Jessica's Guided Studio Tour Arrive",
+      "summary": "Nolan, Gwen, and Mallory light the hearth at The Uncharted Waystation while Jessica opens her guided tour of every RaggieSoft room.",
+      "content_html": "<p>Two welcoming guideposts joined the RaggieSoft family to make exploring the network feel warm and intuitive from any doorway.</p>\n<p>At <strong>Jessica — Keeper of the House</strong>, Jessica shares the November 2006 story behind her brother Michael&#39;s studio, how their youngest sister Rachel tests every chapter and song cue, and a room-by-room reading list for first-time visitors. Over at <strong>The Uncharted Waystation</strong>, Nolan, Gwen, and Mallory tend a cozy universe compass that helps travelers find any book, album, or archive—even if they wander onto an uncharted web address.</p>\n<ul><li>Opened Jessica&#39;s interactive studio room directory, seed-story timeline, and curated starter reading list.</li><li>Launched The Uncharted Waystation directory with instant search and category filters across every creative world.</li></ul>",
+      "date_published": "2026-11-25T20:05:00-05:00",
+      "tags": [
+        "Websites",
+        "Books & Crossroads"
+      ]
+    },
+    {
+      "id": "https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch",
+      "url": "https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch",
+      "title": "Update #1: RaggieSoft Story Crossroads & Cedar Run Open Their Doors",
+      "summary": "Rowan and Iris Hawthorne welcome readers to RaggieSoft Story Crossroads alongside the wilderness launchpad for Cedar Run.",
+      "content_html": "<p>Rowan and Iris Hawthorne opened the doors to <strong>RaggieSoft Story Crossroads</strong>, our dedicated interactive-fiction imprint where every signpost offers full, thoughtful story routes rather than trick endings.</p>\n<p>Right beside the imprint home, triplets Luke, Tessa, and Sadie welcomed visitors to the <strong>Cedar Run</strong> wilderness guide, giving readers an atmospheric companion portal before stepping onto the Pacific Northwest trails inside the Book Reader.</p>\n<ul><li>Added an interactive signpost preview so visitors can experience how route choices unfold at their own pace.</li><li>Introduced Story Crossroads 2-way and 3-way cover medallions across interactive editions.</li><li>Connected both portals into the top RaggieSoft network bar for effortless travel between worlds.</li></ul>",
+      "date_published": "2026-11-20T22:00:00-05:00",
+      "tags": [
+        "Books & Crossroads",
+        "Websites"
+      ]
+    }
+  ]
+}

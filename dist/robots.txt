@@ -1,0 +1,5 @@
+# RaggieSoft Studio Updates (https://updates.raggiesoft.com)
+User-agent: *
+Allow: /
+
+Sitemap: https://updates.raggiesoft.com/sitemap.xml
