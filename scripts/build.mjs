@@ -8,36 +8,29 @@
  * WHAT THIS FILE IS:
  *   The complete zero-dependency Node.js ES Module static site generator (SSG)
  *   for `https://updates.raggiesoft.com` — the read-only, reverse-chronological
- *   studio release ledger curated by maternal cousins Hallie Sutton and Jonah
- *   Holbrook from Apartment 3B.
+ *   studio release ledger curated from a cozy small one-bedroom village flat
+ *   in Cloudbrook Hollow, Vaeloria by maternal cousins Hallie Sutton and Jonah
+ *   Holbrook (the original Creators and Keepers of Vaeloria!).
  *
  * WHY WE BUILT IT WITH ZERO THIRD-PARTY NPM PACKAGES:
  *   1. OpSec & Zero Supply-Chain Surface: By relying exclusively on Node.js
- *      built-in standard-library modules (`node:fs`, `node:path`, `node:crypto`,
- *      `node:http`, `node:url`), `raggiesoft-updates` downloads zero external
- *      packages, exposes zero form/comment handlers, and compiles in ~40ms!
- *   2. Frictionless Cross-OS Compilation (macOS + Windows 11 Pro `Y:\`):
- *      Whether an AI session or developer runs on macOS or Windows 11 Pro
- *      PowerShell, there is no 30,000-file `node_modules/` folder to copy across
- *      drives—`node scripts/build.mjs` works out of the box immediately.
- *
- * WHAT INPUTS FEED INTO IT:
- *   - `entries/YYYY/MM/*.md`: Individual timestamped Markdown update files so
- *     concurrent macOS and Windows conversations never collide on one shared file.
- *   - `src/styles.css` & `src/client.js`: Layered CSS theme & progressive JS filter.
- *
- * WHAT OUTPUTS IT PRODUCES INSIDE `dist/`:
- *   - `dist/index.html`              (Reverse-chronological blog stream, `#N` on top)
- *   - `dist/about/index.html`        (Hallie Sutton & Jonah Holbrook's Apartment 3B story)
- *   - `dist/archive/index.html`      (Compact chronological ledger table `#N` .. `#1`)
- *   - `dist/entry/<slug>/index.html` (Permanent canonical page per update + stepper)
- *   - `dist/404.html`                (Genuine HTTP 404 page marked `noindex, follow`)
- *   - `dist/feed.xml` & `feed.json`  (Atom 1.0 XML & JSON Feed 1.1 syndication)
- *   - `dist/api/latest.json`         (Live running count & latest update metadata)
- *   - `dist/sitemap.xml`, `dist/robots.txt`, & IndexNow verification key `.txt`
+ *      built-in standard-library modules (`node:child_process`, `node:crypto`,
+ *      `node:fs`, `node:http`, `node:path`, `node:url`), `raggiesoft-updates`
+ *      downloads zero external npm packages, exposes zero form/comment handlers,
+ *      and compiles in milliseconds!
+ *   2. Per-Page & Per-Post 1200x630 OpenGraph Cards (`generate-og-cards.py`):
+ *      Automatically stamps `1200x630` JPEG OpenGraph cards (`og-home.jpg`,
+ *      `og-about.jpg`, `og-archive.jpg`, and `og-entry-<slug>.jpg`) into
+ *      `raggiesoft-assets/raggiesoft-updates/images/og/` whenever Python Pillow
+ *      (`PIL`) is present on the build workstation.
+ *   3. Automatic Voice & Consumer Language Guardrails:
+ *      Enforces Hallie & Jonah's warm first-person Cloudbrook Hollow voice,
+ *      blocks coffee/espresso mentions (they strictly drink hot chocolate!),
+ *      and blocks technical developer jargon & AI-shorthand sparkle glyphs.
  * ============================================================================
  */
 
+import { spawnSync } from 'node:child_process';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import http from 'node:http';
@@ -47,14 +40,20 @@ import { fileURLToPath } from 'node:url';
 // ----------------------------------------------------------------------------
 // 1. RESOLVE WORKSPACE PATHS & CONSTANTS
 // ----------------------------------------------------------------------------
-// In Node ES Modules (`.mjs`), `import.meta.url` gives this script's `file://` URL,
-// and `fileURLToPath` converts it cleanly to `/Users/...` on macOS or `Y:\...` on Windows!
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
 const entriesRoot = path.join(projectRoot, 'entries');
 const srcRoot = path.join(projectRoot, 'src');
 const distRoot = path.join(projectRoot, 'dist');
+const ogScriptPath = path.join(__dirname, 'generate-og-cards.py');
+
+// Locate `raggiesoft-assets/raggiesoft-updates/images/` relative to `subdomains/updates/`.
+const assetsImagesDir = path.resolve(
+  projectRoot,
+  '../../../raggiesoft-assets/raggiesoft-updates/images'
+);
+const assetsOgDir = path.join(assetsImagesDir, 'og');
 
 const SITE_ORIGIN = 'https://updates.raggiesoft.com';
 const CDN_ORIGIN = 'https://assets.raggiesoft.com';
@@ -64,10 +63,9 @@ const GA_MEASUREMENT_ID = 'G-P9RG9JVYB6';
 
 const HERO_DESK_IMAGE = `${CDN_ORIGIN}/raggiesoft-updates/images/hallie-jonah-dispatch-desk.jpg`;
 const QUILT_BEDROOM_IMAGE = `${CDN_ORIGIN}/raggiesoft-updates/images/hallie-jonah-apartment-quilt.jpg`;
-const OG_DEFAULT_IMAGE = `${CDN_ORIGIN}/raggiesoft-updates/images/og-updates.jpg`;
+const OG_FALLBACK_IMAGE = `${CDN_ORIGIN}/raggiesoft-updates/images/og-updates.jpg`;
 const LEDGER_EMBLEM_SVG = `${CDN_ORIGIN}/raggiesoft-updates/images/dispatch-ledger-emblem.svg`;
 
-// Canonical category pills displayed on the main filter toolbar (in order).
 const CANONICAL_AREAS = [
   'Websites',
   'Books & Crossroads',
@@ -77,21 +75,21 @@ const CANONICAL_AREAS = [
 ];
 
 // ----------------------------------------------------------------------------
-// 2. CONSUMER-FRIENDLY PROSE & ZERO-SPARKLE SAFETY GATES
+// 2. CONSUMER PROSE, ZERO-SPARKLE, HOT-CHOCOLATE, & COUSIN VOICE GATES
 // ----------------------------------------------------------------------------
-// Because `updates.raggiesoft.com` is a consumer-facing `*.raggiesoft.com` subdomain,
-// we enforce warm, everyday reader language and reject banned technical jargon,
-// third-party interactive-fiction trademarks, and AI-shorthand sparkle glyphs at build time!
 const BANNED_CONSUMER_JARGON_REGEX =
   /\b(?:AMD64|ARM64|x86_64|Inno\s+Setup|WebVTT|HUMAN_VERIFIED|Named\s+Pipes|Zero-Database|Flat-File|WCAG|Section\s+508|localStorage|prefers-color-scheme|Choose\s+Your\s+Own\s+Adventure|CYOA)\b|\.vtt\b|\x60[^\x60]+\x60/i;
 
 const BANNED_SPARKLE_REGEX =
   /(?:\bph-(?:sparkles?|magic-wand)\b|\bfa-(?:[a-z0-9-]+-)?sparkles?\b|\bfa-stars\b|\bbi-stars\b|\blucide-sparkles?\b|\u2728)/u;
 
-/**
- * Escapes `<`, `>`, `&`, `"`, and `'` so arbitrary strings can be interpolated
- * safely into HTML attributes and text nodes with zero XSS risk.
- */
+// Hallie & Jonah NEVER drink coffee—their hot beverage of choice is strictly hot chocolate!
+const BANNED_COFFEE_REGEX = /\b(?:coffee|espresso|latte|cappuccino|americano)\b/i;
+
+// Ensures every Dispatch reads in Hallie & Jonah's warm Vaeloria cousin voice rather than dry corporate bullets!
+const REQUIRED_COUSIN_VOICE_REGEX =
+  /\b(?:Hallie|Jonah|Vaeloria|Cloudbrook|hot\s+chocolate|cocoa|twin\s+moons|cousin|cousins|quilt|ledger)\b/i;
+
 function escapeHtml(value) {
   return String(value ?? '')
     .replace(/&/g, '&amp;')
@@ -101,33 +99,29 @@ function escapeHtml(value) {
     .replace(/'/g, '&#39;');
 }
 
-/**
- * Escapes XML text/attribute content for `sitemap.xml` and `feed.xml` (Atom 1.0).
- */
 function escapeXml(value) {
   return escapeHtml(value);
 }
 
-/**
- * Trims `<title>` (`<= 60` chars) or `<meta name="description">` (`<= 155` chars)
- * cleanly on a word boundary so every generated page passes strict SEO checks.
- */
 function clampMetaText(raw, maxLen) {
-  const clean = String(raw ?? '').replace(/\s+/g, ' ').trim();
-  if (clean.length <= maxLen) {
+  let clean = String(raw ?? '').replace(/\s+/g, ' ').trim();
+  if (escapeHtml(clean).length <= maxLen) {
     return clean;
   }
-  const sliced = clean.slice(0, maxLen - 1);
-  const lastSpace = sliced.lastIndexOf(' ');
-  const base = lastSpace > Math.floor(maxLen * 0.6) ? sliced.slice(0, lastSpace) : sliced;
-  return `${base.replace(/[.,;:—–-\s]+$/, '')}…`;
+  let target = maxLen - 1;
+  while (target > 10) {
+    const sliced = clean.slice(0, target);
+    const lastSpace = sliced.lastIndexOf(' ');
+    const base = lastSpace > Math.floor(target * 0.55) ? sliced.slice(0, lastSpace) : sliced;
+    const candidate = `${base.replace(/[.,;:—–-\s]+$/, '')}…`;
+    if (escapeHtml(candidate).length <= maxLen) {
+      return candidate;
+    }
+    target -= 3;
+  }
+  return clean.slice(0, maxLen - 1) + '…';
 }
 
-/**
- * Formats an ISO-8601 timestamp (`2026-12-03T09:30:00-05:00`) into warm, exact
- * US Eastern Time (`America/New_York`), regardless of what timezone the build
- * machine or CI server runs in!
- */
 function formatEasternTimestamp(isoString) {
   const date = new Date(isoString);
   const fullFormatter = new Intl.DateTimeFormat('en-US', {
@@ -155,7 +149,6 @@ function formatEasternTimestamp(isoString) {
     day: '2-digit'
   });
 
-  // Extract `YYYY-MM-DD` in Eastern Time for `<lastmod>` in `sitemap.xml`.
   const parts = dateOnlyFormatter.formatToParts(date);
   const y = parts.find((p) => p.type === 'year')?.value || '2026';
   const m = parts.find((p) => p.type === 'month')?.value || '01';
@@ -172,9 +165,6 @@ function formatEasternTimestamp(isoString) {
 // ----------------------------------------------------------------------------
 // 3. RECURSIVE MARKDOWN ENTRY DISCOVERY & FRONTMATTER PARSER
 // ----------------------------------------------------------------------------
-/**
- * Walks `entries/` recursively and returns every `.md` path sorted alphabetically.
- */
 function collectMarkdownFiles(dir) {
   if (!fs.existsSync(dir)) {
     return [];
@@ -192,9 +182,6 @@ function collectMarkdownFiles(dir) {
   return found.sort();
 }
 
-/**
- * Strips surrounding single or double quotes from a scalar YAML value.
- */
 function unquoteYaml(val) {
   const trimmed = String(val ?? '').trim();
   if (
@@ -206,10 +193,6 @@ function unquoteYaml(val) {
   return trimmed;
 }
 
-/**
- * Parses our structured YAML frontmatter (`timestamp`, `slug`, `title`, `summary`,
- * `areas`, `byline`, and `links`) plus Markdown body without external YAML libraries.
- */
 function parseEntryMarkdown(filePath) {
   const raw = fs.readFileSync(filePath, 'utf8').replace(/\r\n/g, '\n');
   const fmMatch = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
@@ -236,7 +219,6 @@ function parseEntryMarkdown(filePath) {
   for (const line of yamlLines) {
     if (!line.trim() || line.trim().startsWith('#')) continue;
 
-    // Top-level `key: value` or `key:` list opener
     const topMatch = line.match(/^([a-zA-Z0-9_]+):\s*(.*)$/);
     if (topMatch) {
       if (pendingLink && pendingLink.label && pendingLink.url) {
@@ -254,8 +236,6 @@ function parseEntryMarkdown(filePath) {
         currentListKey = 'links';
         continue;
       }
-
-      // Support inline JSON-style arrays (`areas: ["Websites", "Books & Crossroads"]`)
       if (key === 'areas' && rest.startsWith('[') && rest.endsWith(']')) {
         meta.areas = rest
           .slice(1, -1)
@@ -271,7 +251,6 @@ function parseEntryMarkdown(filePath) {
       continue;
     }
 
-    // Indented list items under `areas:` or `links:`
     if (currentListKey === 'areas') {
       const itemMatch = line.match(/^\s*-\s+(.+)$/);
       if (itemMatch) {
@@ -297,7 +276,6 @@ function parseEntryMarkdown(filePath) {
     meta.links.push(pendingLink);
   }
 
-  // Derive fallback slug from filename if omitted in frontmatter.
   if (!meta.slug) {
     meta.slug = path
       .basename(filePath, '.md')
@@ -307,7 +285,6 @@ function parseEntryMarkdown(filePath) {
       .replace(/^-+|-+$/g, '');
   }
 
-  // Validate required fields and safety guardrails!
   const epochMs = Date.parse(meta.timestamp);
   if (Number.isNaN(epochMs)) {
     throw new Error(`Invalid ISO-8601 timestamp "${meta.timestamp}" in ${filePath}`);
@@ -332,6 +309,17 @@ function parseEntryMarkdown(filePath) {
       `Zero-Sparkle gate failed in ${path.basename(filePath)}: found banned glyph "${sparkleHit[0]}".`
     );
   }
+  const coffeeHit = combinedText.match(BANNED_COFFEE_REGEX);
+  if (coffeeHit) {
+    throw new Error(
+      `Hot-Chocolate canon gate failed in ${path.basename(filePath)}: found "${coffeeHit[0]}". Hallie & Jonah do NOT drink coffee—their hot beverage is always hot chocolate!`
+    );
+  }
+  if (!REQUIRED_COUSIN_VOICE_REGEX.test(bodyMarkdown)) {
+    throw new Error(
+      `Hallie & Jonah Voice gate failed in ${path.basename(filePath)}: write this Dispatch in Hallie Sutton & Jonah Holbrook's warm first-person cousin voice from Cloudbrook Hollow in Vaeloria (not dry impersonal patch notes)!`
+    );
+  }
 
   return {
     filePath,
@@ -346,30 +334,16 @@ function parseEntryMarkdown(filePath) {
 // ----------------------------------------------------------------------------
 // 4. SAFE INLINE & BLOCK MARKDOWN-TO-HTML RENDERER
 // ----------------------------------------------------------------------------
-/**
- * Converts inline Markdown (`**bold**`, `*italic*`, and `[label](https://...)`)
- * into safe escaped HTML5 markup.
- */
 function renderInlineMarkdown(text) {
-  // First escape raw HTML characters so user/markdown angle brackets can never inject tags.
   let safe = escapeHtml(text);
-
-  // Convert Markdown hyperlinks `[label](https://...)` into accessible `<a>` elements.
   safe = safe.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g, (_, label, href) => {
     return `<a href="${href}">${label}</a>`;
   });
-
-  // Convert `**bold**` and `*italic*` spans cleanly.
   safe = safe.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   safe = safe.replace(/\*([^*]+)\*/g, '<em>$1</em>');
-
   return safe;
 }
 
-/**
- * Converts clean release-note Markdown paragraphs, bullet lists (`- ` / `* `),
- * and `> ` blockquotes into semantic `<p>`, `<ul><li>`, and `<blockquote>` HTML.
- */
 function renderMarkdownToHtml(markdown) {
   const lines = markdown.split('\n');
   const blocks = [];
@@ -437,24 +411,57 @@ function renderMarkdownToHtml(markdown) {
 }
 
 // ----------------------------------------------------------------------------
-// 5. SHARED DOCUMENT SHELL (NETWORK BAR + SINGLE-HAMBURGER HEADER + FOOTER)
+// 5. AUTOMATIC 1200x630 OPENGRAPH CARD GENERATOR BRIDGE
 // ----------------------------------------------------------------------------
 /**
- * Wraps any page's `<main>` markup inside our complete semantic HTML5 shell:
- *   - Zero-FOUC inline `<script>` reading `rs_updates_lamp_mode` BEFORE CSS paint.
- *   - Complete OpenGraph (`og:*`), Twitter Card, Canonical, Atom/JSON Feed `<link>`s,
- *     and Schema.org JSON-LD (strictly comment-free JSON!).
- *   - Shared `raggiesoft-network.css` + `.rs-network-bar` + single-row `<header
- *     class="site-header" data-theme="dark">` + `.rs-mobile-header-toggle` +
- *     `#header-navigation-panel[data-rs-collapsible="true"]` + `raggiesoft-network.js`.
- *   - Global Fictitious Persons & Entities Disclaimer in `<footer>`.
+ * Invokes `scripts/generate-og-cards.py` when Python + Pillow (`PIL`) is available
+ * on the build machine, returning `true` if `raggiesoft-assets/raggiesoft-updates/images/og/*.jpg`
+ * cards exist on disk, or `false` to fall back gracefully to `og-updates.jpg`.
  */
+function ensureOpenGraphCards(cardsManifest) {
+  if (!fs.existsSync(assetsImagesDir) || !fs.existsSync(ogScriptPath)) {
+    return false;
+  }
+
+  const pyCandidates = ['/opt/homebrew/bin/python3', 'python3', 'py'];
+  for (const pyBin of pyCandidates) {
+    const pyArgs = pyBin === 'py' ? ['-3', ogScriptPath] : [ogScriptPath];
+    const res = spawnSync(pyBin, pyArgs, {
+      input: JSON.stringify({
+        imagesDir: assetsImagesDir,
+        ogDir: assetsOgDir,
+        cards: cardsManifest
+      }),
+      encoding: 'utf8'
+    });
+    if (res.status === 0) {
+      if (res.stdout && res.stdout.trim()) {
+        console.log(res.stdout.trim());
+      }
+      return true;
+    }
+  }
+
+  return fs.existsSync(path.join(assetsOgDir, 'og-home.jpg'));
+}
+
+function resolveOgUrl(fileSlug, hasCustomOgCards) {
+  if (hasCustomOgCards && fs.existsSync(path.join(assetsOgDir, `${fileSlug}.jpg`))) {
+    return `${CDN_ORIGIN}/raggiesoft-updates/images/og/${fileSlug}.jpg`;
+  }
+  return OG_FALLBACK_IMAGE;
+}
+
+// ----------------------------------------------------------------------------
+// 6. SHARED DOCUMENT SHELL (WCAG 2.1 AA + COMPLETE OG TAGS + NETWORK BAR)
+// ----------------------------------------------------------------------------
 function renderDocumentShell({
   pageTitle,
   metaDescription,
   canonicalPath,
   ogType = 'website',
-  ogImage = OG_DEFAULT_IMAGE,
+  ogImage = OG_FALLBACK_IMAGE,
+  ogImageAlt = 'RaggieSoft Studio Updates social preview card featuring maternal cousins Hallie Sutton and Jonah Holbrook in Cloudbrook Hollow, Vaeloria.',
   robots = 'index, follow',
   activeNav = '/',
   jsonLdObject,
@@ -470,9 +477,9 @@ function renderDocumentShell({
     : '';
 
   const navItems = [
-    { href: '/', label: 'Latest Updates' },
+    { href: '/', label: 'Latest Dispatches' },
     { href: '/archive', label: 'Full Ledger' },
-    { href: '/about', label: 'Meet Hallie & Jonah' },
+    { href: '/about', label: 'Hallie & Jonah (Vaeloria)' },
     { href: '/feed.xml', label: 'Feed' }
   ];
 
@@ -497,17 +504,22 @@ function renderDocumentShell({
   <link rel="alternate" type="application/feed+json" title="RaggieSoft Studio Updates (JSON Feed)" href="${SITE_ORIGIN}/feed.json" />
 
   <meta property="og:site_name" content="RaggieSoft Studio Updates" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="${escapeHtml(ogType)}" />
   <meta property="og:title" content="${escapeHtml(safeTitle)}" />
   <meta property="og:description" content="${escapeHtml(safeDesc)}" />
   <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
   <meta property="og:image" content="${escapeHtml(ogImage)}" />
-  <meta property="og:image:alt" content="Maternal cousins Hallie Sutton and Jonah Holbrook smiling together at their sunlit oak dispatch desk in Apartment 3B." />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="${escapeHtml(ogImageAlt)}" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escapeHtml(safeTitle)}" />
   <meta name="twitter:description" content="${escapeHtml(safeDesc)}" />
   <meta name="twitter:image" content="${escapeHtml(ogImage)}" />
+  <meta name="twitter:image:alt" content="${escapeHtml(ogImageAlt)}" />
 
   <script>
     (function () {
@@ -545,7 +557,7 @@ function renderDocumentShell({
         <img class="brand-emblem" src="${escapeHtml(LEDGER_EMBLEM_SVG)}" width="32" height="32" alt="" aria-hidden="true" />
         <span class="brand-text-group">
           <span class="brand-title">RaggieSoft Updates</span>
-          <span class="brand-subtitle">Hallie &amp; Jonah’s Apartment 3B Dispatch Desk</span>
+          <span class="brand-subtitle">Hallie &amp; Jonah’s Cloudbrook Hollow Dispatch Desk · Vaeloria</span>
         </span>
       </a>
 
@@ -595,14 +607,15 @@ function renderDocumentShell({
       <div>
         <strong>RaggieSoft Studio Updates (` +
     `updates.raggiesoft.com` +
-    `)</strong> — Curated side by side from Apartment 3B by maternal cousins Hallie Sutton &amp; Jonah Holbrook. Strictly read-only studio release notes; user comments are never accepted.
+    `)</strong> — Curated side by side from Cloudbrook Hollow in Vaeloria by Vaeloria’s creators and keepers, maternal cousins Hallie Sutton &amp; Jonah Holbrook. Strictly read-only studio release dispatches; user comments are never accepted.
       </div>
       <ul class="footer-links">
-        <li><a href="/">Latest Updates</a></li>
+        <li><a href="/">Latest Dispatches</a></li>
         <li><a href="/archive">Full Chronological Ledger</a></li>
         <li><a href="/about">Meet Hallie &amp; Jonah</a></li>
         <li><a href="/feed.xml">Atom XML Feed</a></li>
         <li><a href="/feed.json">JSON Feed</a></li>
+        <li><a href="https://waystation.raggiesoft.com">The Uncharted Waystation</a></li>
         <li><a href="https://raggiesoft.com">RaggieSoft Home</a></li>
         <li><a href="https://books.raggiesoft.com">Ocean View Archives</a></li>
         <li><a href="https://music.raggiesoft.com">The Listening Room</a></li>
@@ -610,7 +623,7 @@ function renderDocumentShell({
         <li><a href="https://raggiesoft.com/about/terms">Terms of Service</a></li>
       </ul>
       <p class="fictitious-disclaimer">
-        <strong>Licensing &amp; Fictitious Persons &amp; Entities Notice:</strong> Source code is licensed under the <strong>MIT License</strong>; narrative prose, character profiles, and original artwork are licensed under <strong>CC BY-SA 4.0</strong> (commercial licensing via <a href="https://raggiesoft.com/raggiesoft-media/licensing/commercial">RaggieSoft Media</a>). All narrative characters (including Hallie Sutton, Jonah Holbrook, Rebecca Winslow Sutton, and Diane Winslow Holbrook), bands, biographies, universities (CPI, VDU, The Forgers, The Crucible), corporations (OmniCorp, Apex Records, Engine Room Records, LLC, Prairie Coachworks, Sainte-Claire), transit agencies (BRT, CVTA), legal filings, and story events referenced across RaggieSoft properties are works of fiction.
+        <strong>Licensing &amp; Fictitious Persons &amp; Entities Notice:</strong> Source code is licensed under the <strong>MIT License</strong>; narrative prose, character profiles, and original artwork are licensed under <strong>CC BY-SA 4.0</strong> (commercial licensing via <a href="https://raggiesoft.com/raggiesoft-media/licensing/commercial">RaggieSoft Media</a>). All narrative characters (including Hallie Sutton, Jonah Holbrook, Rebecca Winslow Sutton, and Diane Winslow Holbrook), realms (Vaeloria, Cloudbrook Hollow), bands, biographies, universities (CPI, VDU, The Forgers, The Crucible), corporations (OmniCorp, Apex Records, Engine Room Records, LLC, Prairie Coachworks, Sainte-Claire), transit agencies (BRT, CVTA), legal filings, and story events referenced across RaggieSoft properties are works of fiction.
       </p>
     </div>
   </footer>
@@ -623,12 +636,8 @@ function renderDocumentShell({
 }
 
 // ----------------------------------------------------------------------------
-// 6. INDIVIDUAL DISPATCH CARD & PAGE TEMPLATES
+// 7. INDIVIDUAL DISPATCH CARD & PAGE TEMPLATES
 // ----------------------------------------------------------------------------
-/**
- * Renders a single `<article class="dispatch-card">` for either the reverse-order
- * home stream (`isPermalinkPage = false`) or `/entry/<slug>` (`isPermalinkPage = true`).
- */
 function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
   const isLatest = entry.number === totalCount;
   const latestBadgeHtml = isLatest ? `<span class="latest-pill">Newest Dispatch</span>` : '';
@@ -683,7 +692,7 @@ function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
         <time class="dispatch-timestamp" datetime="${escapeHtml(entry.timestamp)}">${escapeHtml(entry.fullLabel)}</time>
       </div>
       ${headingHtml}
-      <p class="dispatch-byline">Stamped from Apartment 3B by <strong>${escapeHtml(entry.byline)}</strong></p>
+      <p class="dispatch-byline">Stamped in Cloudbrook Hollow, Vaeloria by <strong>${escapeHtml(entry.byline)}</strong></p>
       <div class="dispatch-areas" aria-label="Updated areas">
         ${areaTagsHtml}
       </div>
@@ -694,9 +703,6 @@ function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
     </article>`;
 }
 
-/**
- * Builds the homepage (`/`) with the Running Count Scoreboard + Reverse-Chronological Stream.
- */
 function buildHomeMainHtml(newestFirst, allAreas) {
   const totalCount = newestFirst.length;
   const latest = newestFirst[0];
@@ -716,17 +722,17 @@ function buildHomeMainHtml(newestFirst, allAreas) {
   return `<section class="hero-panel" aria-labelledby="hero-heading">
       <div class="hero-grid">
         <div>
-          <span class="eyebrow-badge">Apartment 3B Dispatch Desk · Newest First</span>
+          <span class="eyebrow-badge">Cloudbrook Hollow, Vaeloria · Newest First</span>
           <h1 id="hero-heading" class="hero-heading">What’s New Across RaggieSoft</h1>
           <p class="hero-lead">
-            Welcome to our running, date-and-time-stamped release journal! Whenever a new chapter, song, bonus dossier, desktop app, or website refinement ships from Michael’s macOS or Windows desks, maternal cousins <strong>Hallie Sutton</strong> and <strong>Jonah Holbrook</strong> stamp it right here—newest on top.
+            Welcome to our running, date-and-time-stamped release ledger! Down in the valley village of <strong>Cloudbrook Hollow</strong>—inside the twin-moon sanctuary realm of <strong>Vaeloria</strong> that maternal cousins <strong>Hallie Sutton</strong> and <strong>Jonah Holbrook</strong> created together—every new chapter, song, bonus dossier, app, and website update arriving from Michael’s macOS or Windows desks is stamped right here over steaming mugs of hot chocolate.
           </p>
           <div class="read-only-notice" role="note">
-            <span><strong>Read-Only Release Ledger:</strong> Why <em>updates.raggiesoft.com</em> instead of a blog? Every post here is a signed studio release note—we do not accept user comments or form submissions, keeping this room calm, focused, and clutter-free.</span>
+            <span><strong>Read-Only Village Dispatch Ledger:</strong> Why <em>updates.raggiesoft.com</em> instead of a blog? Every post here is a signed release note written by Hallie &amp; Jonah—we never accept user comments or form submissions, keeping this room peaceful and clutter-free.</span>
           </div>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#dispatch-stream">Jump to Latest (#${totalCount})</a>
-            <a class="btn btn-outline" href="/about">Meet Hallie &amp; Jonah</a>
+            <a class="btn btn-outline" href="/about">Meet Vaeloria’s Creators</a>
             <a class="btn btn-outline" href="/archive">Full Ledger Table</a>
             <a class="btn btn-outline" href="/feed.xml">Subscribe via Feed</a>
           </div>
@@ -737,10 +743,10 @@ function buildHomeMainHtml(newestFirst, allAreas) {
             src="${escapeHtml(HERO_DESK_IMAGE)}"
             width="1280"
             height="720"
-            alt="Hallie Sutton in a forest-green cable-knit cardigan leaning fondly against her cousin Jonah Holbrook's shoulder at their sunlit oak dispatch desk in Apartment 3B, pointing to an open leather ledger beside two ceramic mugs of hot chocolate and a brass lamp."
+            alt="Hallie Sutton in a forest-green cable-knit cardigan leaning fondly against her cousin Jonah Holbrook's shoulder at their sunlit oak dispatch desk in Cloudbrook Hollow, Vaeloria, pointing to an open leather ledger beside two ceramic mugs of hot chocolate and a brass lamp."
           />
           <figcaption class="hero-figcaption">
-            <strong>Hallie Sutton</strong> (born Oct 14, 2002 · 6:18 AM) &amp; <strong>Jonah Holbrook</strong> (born Oct 14, 2002 · 2:52 PM) at their sunlit oak desk in Apartment 3B.
+            <strong>Hallie Sutton</strong> (born Oct 14, 2002 · 6:18 AM) &amp; <strong>Jonah Holbrook</strong> (born Oct 14, 2002 · 2:52 PM) at their village desk in Cloudbrook Hollow, Vaeloria.
           </figcaption>
         </figure>
       </div>
@@ -757,7 +763,7 @@ function buildHomeMainHtml(newestFirst, allAreas) {
           <div class="stat-sub">${escapeHtml(latest.compactLabel)}</div>
         </div>
         <div class="stat-tile">
-          <div class="stat-label">Desk Curators</div>
+          <div class="stat-label">Vaeloria Keepers</div>
           <div class="stat-value">Hallie &amp; Jonah</div>
           <div class="stat-sub">Same birthday · Hallie older by 8h 34m</div>
         </div>
@@ -772,7 +778,7 @@ function buildHomeMainHtml(newestFirst, allAreas) {
     <search class="filter-toolbar" aria-label="Filter studio updates">
       <div class="search-row">
         <div class="search-input-wrap">
-          <label class="search-label" for="dispatch-search-input">Search Updates:</label>
+          <label class="search-label" for="dispatch-search-input">Search Dispatches:</label>
           <input
             id="dispatch-search-input"
             class="search-input"
@@ -794,32 +800,29 @@ function buildHomeMainHtml(newestFirst, allAreas) {
     <section id="dispatch-stream" class="dispatch-stream" aria-label="Reverse-chronological studio updates">
       ${streamHtml}
       <div id="dispatch-empty-state" class="empty-state hidden">
-        <p><strong>No updates matched that filter.</strong> Try clearing your search box or selecting <em>All Areas</em>.</p>
+        <p><strong>No dispatches matched that filter.</strong> Try clearing your search box or selecting <em>All Areas</em>.</p>
       </div>
     </section>`;
 }
 
-/**
- * Builds `/about` (`Meet Hallie & Jonah — Apartment 3B & The Three Laws of the Dispatch Desk`).
- */
 function buildAboutMainHtml(totalCount) {
   return `<section class="story-section" aria-labelledby="about-heading">
-      <span class="eyebrow-badge">Keepers of the Dispatch Desk · Apartment 3B</span>
+      <span class="eyebrow-badge">Creators &amp; Keepers of Vaeloria · Cloudbrook Hollow</span>
       <h1 id="about-heading" class="hero-heading">Meet Hallie Sutton &amp; Jonah Holbrook</h1>
       <p class="hero-lead">
-        Every corner of the RaggieSoft network has a close pair tending the lamps—and here at <strong>updates.raggiesoft.com</strong>, that pair is maternal first cousins <strong>Hallie Sutton</strong> and <strong>Jonah Holbrook</strong>.
+        Long before travelers ever stepped through the amber rift into <a href="https://waystation.raggiesoft.com">The Uncharted Waystation</a>, twin-moon <strong>Vaeloria</strong>—with its soothing rose-quartz Hearth-Chord, step-free lanes, and sixteen harmonic portals—was created by maternal first cousins <strong>Hallie Sutton</strong> and <strong>Jonah Holbrook</strong>.
       </p>
 
       <div class="hero-grid">
         <div class="dispatch-prose">
           <p>
-            Why do Hallie and Jonah have different last names while celebrating the exact same birthday? Their mothers—sisters <strong>Rebecca (“Becky”) Winslow Sutton</strong> and <strong>Diane Winslow Holbrook</strong>—grew up best friends and went into labor hours apart on the exact same crisp autumn Monday, <strong>October 14, 2002</strong>, in neighboring rooms on the same maternity floor.
+            Why do Hallie and Jonah carry different last names while sharing the exact same birthday? Their mothers—sisters <strong>Rebecca (“Becky”) Winslow Sutton</strong> and <strong>Diane Winslow Holbrook</strong>—grew up best friends and went into labor hours apart on the exact same crisp autumn Monday, <strong>October 14, 2002</strong>, in neighboring maternity rooms.
           </p>
           <p>
-            Hallie arrived first at <strong>6:18 AM</strong>, and Jonah arrived that afternoon at <strong>2:52 PM</strong>—making Hallie older by eight hours and thirty-four minutes, a seniority margin she still cheerfully invokes every single day whenever they decide who pours the first mug of hot chocolate or claims the window pillow.
+            Hallie arrived first at <strong>6:18 AM</strong>, and Jonah arrived that afternoon at <strong>2:52 PM</strong>—making Hallie older by eight hours and thirty-four minutes, a seniority margin she still happily invokes every morning whenever they decide who gets first pour from the hot chocolate saucepan.
           </p>
           <p>
-            Today, at twenty-four, Hallie and Jonah do everything together. They share a warm, sunlit small one-bedroom apartment—<strong>Apartment 3B</strong>—running the RaggieSoft Dispatch Desk side by side at their L-shaped oak table by day, cooking dinner elbow-to-elbow in their narrow galley kitchen, and sharing their cozy single bedroom’s queen bed at night, where their favorite ritual after stamping the evening’s final update is curling up close together under their handmade terracotta-and-navy patchwork quilt to cuddle while the bedside lamp glows amber.
+            After weaving Vaeloria into being and raising Keepers’ Hall up on the cliffs for future travelers, Hallie and Jonah looked down into the valley village of <strong>Cloudbrook Hollow</strong> and knew a sanctuary realm needs real neighbors living along its lanes—starting with the two of them. Because the village cottages were still being readied, <strong>only a cozy small one-bedroom flat above the lane was available</strong>, so they moved right in together. Truthfully, they wouldn’t trade it for a palace: they do everything together, whisk rich stovetop hot chocolate (neither of them touches coffee!), tend this Dispatch Desk side by side by day, and share their single cozy bedroom’s wooden queen bed at night—curling up close under their terracotta-and-navy patchwork quilt to cuddle while Vaeloria’s twin moons rise outside the window.
           </p>
         </div>
 
@@ -828,10 +831,10 @@ function buildAboutMainHtml(totalCount) {
             src="${escapeHtml(QUILT_BEDROOM_IMAGE)}"
             width="1280"
             height="720"
-            alt="In the warm dusk light of Apartment 3B's single bedroom, Jonah Holbrook and Hallie Sutton cuddle happily propped against pillows under a terracotta-and-navy patchwork quilt beside an amber bedside lamp."
+            alt="In the warm dusk light of their small one-bedroom village flat in Cloudbrook Hollow, Vaeloria, Jonah Holbrook and Hallie Sutton cuddle happily propped against pillows under a terracotta-and-navy patchwork quilt beside an amber bedside lamp."
           />
           <figcaption class="hero-figcaption">
-            Off duty in Apartment 3B: Jonah &amp; Hallie tucked under their patchwork quilt after stamping the evening’s final studio dispatch.
+            Dusk in Cloudbrook Hollow, Vaeloria: Jonah &amp; Hallie tucked under their patchwork quilt in their one-bedroom village home after stamping the evening’s final dispatch.
           </figcaption>
         </figure>
       </div>
@@ -841,7 +844,7 @@ function buildAboutMainHtml(totalCount) {
           <h3>Hallie Sutton</h3>
           <p class="cousin-birth">Born October 14, 2002 at 6:18 AM · Elder by 8 Hours &amp; 34 Minutes</p>
           <p>
-            <strong>Lead Dispatch Editor &amp; Headline Keeper.</strong> Hallie gathers everything Michael finishes across Ocean View Archives, Story Crossroads, Engine Room Records, Backstage, and RaggieSoft’s apps, translating every milestone into warm, welcoming reader notes with zero confusing jargon.
+            <strong>Co-Creator of Vaeloria &amp; Lead Dispatch Editor.</strong> Hallie shaped Vaeloria’s sunlit orchard terraces and welcoming village proportions alongside Jonah, and writes every dispatch arriving across Vaeloria’s sixteen realm-threads in warm, inviting everyday prose—with two mugs of hot chocolate always within reach.
           </p>
         </article>
 
@@ -849,7 +852,7 @@ function buildAboutMainHtml(totalCount) {
           <h3>Jonah Holbrook</h3>
           <p class="cousin-birth">Born October 14, 2002 at 2:52 PM · Same Exact Birthday</p>
           <p>
-            <strong>Chronometer &amp; Ledger Keeper.</strong> Jonah verifies every link across the network, locks in each update’s exact Eastern Time date-and-minute stamp, tends our ${totalCount}-entry running sequence ledger and syndication feeds, and happily concedes every “older cousin” tiebreaker with a grin.
+            <strong>Co-Creator of Vaeloria &amp; Chronometer Keeper.</strong> Jonah tuned Vaeloria’s twin-moon sky clock and step-free causeways alongside Hallie, synchronizes every update’s exact Earth Eastern Time stamp across our ${totalCount}-entry ledger, verifies every link, and happily concedes every “older cousin” tiebreaker with a grin.
           </p>
         </article>
       </div>
@@ -859,28 +862,25 @@ function buildAboutMainHtml(totalCount) {
       <h2 id="laws-heading" class="dispatch-title">Why “Updates” Instead of a Blog? (Zero Comments by Design)</h2>
       <div class="dispatch-prose">
         <p>
-          When we first sketched a home for RaggieSoft’s running update counter, we almost called it a blog—until Hallie and Jonah pointed out a simple truth over morning mugs of hot chocolate: the word <em>blog</em> makes visitors look for a comment box at the bottom of every post.
+          When we first set up our ledger desk in Cloudbrook Hollow, we almost called it a blog—until Hallie and Jonah pointed out a simple truth over steaming mugs of hot chocolate: the word <em>blog</em> makes visitors expect a comment box at the bottom of every post.
         </p>
         <ul>
-          <li><strong>No Comment Threads, Ever:</strong> Every entry on <strong>updates.raggiesoft.com</strong> is a signed, read-only studio release note—like illustrated version release notes for the entire creative universe. Nobody has to wonder why comments are missing.</li>
+          <li><strong>No Comment Threads, Ever:</strong> Every entry on <strong>updates.raggiesoft.com</strong> is a signed, read-only studio release dispatch written in Hallie &amp; Jonah’s own voices—nobody ever has to wonder why comments are missing.</li>
           <li><strong>Peaceful &amp; Safe by Design:</strong> Having zero comment forms, login boxes, or user-submitted text means zero spam, zero arguments, and zero open input surfaces anywhere on the site.</li>
-          <li><strong>Newest First, From Every Desk:</strong> Whether an update is crafted during a morning session on macOS or an evening build on Windows, it lands in chronological sequence from <strong>Update #1</strong> upward and displays newest-first right at the top of the page.</li>
+          <li><strong>Newest First, From Every Desk:</strong> Whether an update ships during a morning session on macOS or an evening build on Windows, it chimes across Vaeloria’s archways, receives its permanent sequence number from <strong>Update #1</strong> upward, and appears newest-first right at the top of the page.</li>
         </ul>
         <p>
-          Want to read more about Hallie and Jonah’s life together in Apartment 3B? Keep an eye on <a href="https://books.raggiesoft.com">Ocean View Archives</a> as their full story unfolds!
+          Want to read the full story of how Hallie and Jonah created Vaeloria and made their home together in Cloudbrook Hollow? Watch for their upcoming novel in <a href="https://books.raggiesoft.com">Ocean View Archives</a> alongside <a href="https://waystation.raggiesoft.com">The Uncharted Waystation</a>!
         </p>
       </div>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="/">Read the Latest Updates</a>
+        <a class="btn btn-primary" href="/">Read the Latest Dispatches</a>
+        <a class="btn btn-outline" href="https://waystation.raggiesoft.com">Visit The Uncharted Waystation</a>
         <a class="btn btn-outline" href="https://books.raggiesoft.com">Visit Ocean View Archives</a>
-        <a class="btn btn-outline" href="https://jessica.raggiesoft.com">Visit Jessica’s Guided Tour</a>
       </div>
     </section>`;
 }
 
-/**
- * Builds `/archive` (`Full Chronological Ledger Table`).
- */
 function buildArchiveMainHtml(newestFirst) {
   const rowsHtml = newestFirst
     .map(
@@ -897,10 +897,10 @@ function buildArchiveMainHtml(newestFirst) {
     .join('\n          ');
 
   return `<section class="story-section" aria-labelledby="archive-heading">
-      <span class="eyebrow-badge">Complete Studio Release Index</span>
-      <h1 id="archive-heading" class="hero-heading">Full Chronological Ledger (${newestFirst.length} Updates)</h1>
+      <span class="eyebrow-badge">Cloudbrook Hollow Ledger Index · Vaeloria</span>
+      <h1 id="archive-heading" class="hero-heading">Full Chronological Ledger (${newestFirst.length} Dispatches)</h1>
       <p class="hero-lead">
-        Every stamped update from Hallie Sutton &amp; Jonah Holbrook’s Apartment 3B Dispatch Desk, ordered newest on top down to Update #1.
+        Every stamped studio dispatch recorded by Hallie Sutton &amp; Jonah Holbrook in Cloudbrook Hollow, Vaeloria—ordered newest on top down to Update #1.
       </p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/">Back to Card Stream</a>
@@ -926,9 +926,6 @@ function buildArchiveMainHtml(newestFirst) {
     </div>`;
 }
 
-/**
- * Builds `/entry/<slug>` (`Permanent Single-Entry Page` + Previous/Newer Stepper).
- */
 function buildSingleEntryMainHtml(entry, totalCount, olderEntry, newerEntry) {
   const olderHtml = olderEntry
     ? `<a class="stepper-card" href="/entry/${escapeHtml(olderEntry.slug)}">
@@ -951,7 +948,7 @@ function buildSingleEntryMainHtml(entry, totalCount, olderEntry, newerEntry) {
       </a>`;
 
   return `<div class="dispatch-stream">
-      <p style="margin: 0;"><a href="/">&larr; All Studio Updates (${totalCount} Total)</a></p>
+      <p style="margin: 0;"><a href="/">&larr; All Studio Dispatches (${totalCount} Total)</a></p>
       ${renderDispatchCard(entry, totalCount, true)}
     </div>
     <nav class="entry-stepper" aria-label="Adjacent studio updates">
@@ -960,18 +957,15 @@ function buildSingleEntryMainHtml(entry, totalCount, olderEntry, newerEntry) {
     </nav>`;
 }
 
-/**
- * Builds `/404.html` (`noindex, follow` real HTTP 404 error page).
- */
 function build404MainHtml() {
   return `<section class="story-section" aria-labelledby="missing-heading">
       <span class="eyebrow-badge">HTTP 404 · Unlisted Dispatch Number</span>
-      <h1 id="missing-heading" class="hero-heading">That Dispatch Isn’t in Our Ledger Yet</h1>
+      <h1 id="missing-heading" class="hero-heading">That Dispatch Isn’t in Our Vaeloria Ledger Yet</h1>
       <p class="hero-lead">
-        Hallie checked the card tray and Jonah flipped all the way back to Update #1, but there isn’t an entry at that web address.
+        Hallie checked the leather ledger by the window and Jonah flipped all the way back to Update #1, but there isn’t an entry at that web address.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="/">Go to Latest Studio Updates</a>
+        <a class="btn btn-primary" href="/">Go to Latest Studio Dispatches</a>
         <a class="btn btn-outline" href="/archive">Browse Full Ledger</a>
         <a class="btn btn-outline" href="https://waystation.raggiesoft.com">Open The Uncharted Waystation</a>
       </div>
@@ -979,7 +973,7 @@ function build404MainHtml() {
 }
 
 // ----------------------------------------------------------------------------
-// 7. ATOM 1.0 XML FEED, JSON FEED 1.1, SITEMAP, & MAIN COMPILER PIPELINE
+// 8. ATOM 1.0 XML FEED, JSON FEED 1.1, SITEMAP, & MAIN COMPILER PIPELINE
 // ----------------------------------------------------------------------------
 function buildAtomFeedXml(newestFirst) {
   const updatedIso = newestFirst[0]?.utcIso || new Date().toISOString();
@@ -1005,7 +999,7 @@ function buildAtomFeedXml(newestFirst) {
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>${SITE_ORIGIN}/</id>
   <title>RaggieSoft Studio Updates</title>
-  <subtitle>Comment-free, timestamped studio release notes curated from Apartment 3B by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
+  <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="${SITE_ORIGIN}/feed.xml" rel="self" type="application/atom+xml" />
   <link href="${SITE_ORIGIN}/" rel="alternate" type="text/html" />
   <updated>${escapeXml(updatedIso)}</updated>
@@ -1021,7 +1015,7 @@ function buildJsonFeed(newestFirst) {
     home_page_url: `${SITE_ORIGIN}/`,
     feed_url: `${SITE_ORIGIN}/feed.json`,
     description:
-      'Read-only, reverse-chronological studio release notes curated from Apartment 3B by maternal cousins Hallie Sutton & Jonah Holbrook.',
+      'Read-only, reverse-chronological studio release dispatches curated from Cloudbrook Hollow, Vaeloria by maternal cousins Hallie Sutton & Jonah Holbrook.',
     language: 'en-US',
     authors: [{ name: 'Hallie Sutton & Jonah Holbrook', url: `${SITE_ORIGIN}/about` }],
     items: newestFirst.map((entry) => ({
@@ -1061,11 +1055,9 @@ function writeFileEnsuringDir(targetPath, contents) {
 function runBuild() {
   const startedMs = Date.now();
 
-  // Clean and recreate `dist/` so renamed or deleted entries never linger.
   fs.rmSync(distRoot, { recursive: true, force: true });
   fs.mkdirSync(path.join(distRoot, 'assets'), { recursive: true });
 
-  // Hash static CSS and JS bundles for 6-month immutable edge caching.
   const rawCss = fs.readFileSync(path.join(srcRoot, 'styles.css'), 'utf8');
   const rawJs = fs.readFileSync(path.join(srcRoot, 'client.js'), 'utf8');
   const cssHash = crypto.createHash('sha256').update(rawCss).digest('hex').slice(0, 8);
@@ -1079,7 +1071,6 @@ function runBuild() {
   const cssHref = `/assets/${cssFilename}`;
   const jsHref = `/assets/${jsFilename}`;
 
-  // Load, validate, and deterministically number every `.md` entry (`#1` .. `#N`).
   const mdFiles = collectMarkdownFiles(entriesRoot);
   if (mdFiles.length === 0) {
     throw new Error(`No Markdown dispatch entries found in ${entriesRoot}`);
@@ -1098,12 +1089,47 @@ function runBuild() {
     entry.number = index + 1;
   });
 
-  // Reverse order so the newest update (`#N`) is at index `0` (top of the blog!).
   const newestFirst = [...parsedAsc].reverse();
   const totalCount = newestFirst.length;
   const latestLastmod = newestFirst[0].isoDateOnly;
 
-  // Collect ordered filter areas (canonical list + any additional custom areas).
+  // Build custom 1200x630 OpenGraph cards for `/`, `/about`, `/archive`, AND every `/entry/<slug>`!
+  const ogManifest = [
+    {
+      fileSlug: 'og-home',
+      badge: `${totalCount} Dispatches · Cloudbrook Hollow`,
+      title: 'What’s New Across RaggieSoft',
+      subtitle: `Latest: Update #${newestFirst[0].number} · ${newestFirst[0].compactLabel}`,
+      areas: ['Books & Crossroads', 'Music & Engine Room', 'Websites'],
+      photo: 'desk'
+    },
+    {
+      fileSlug: 'og-about',
+      badge: 'Creators & Keepers of Vaeloria',
+      title: 'Meet Hallie Sutton & Jonah Holbrook',
+      subtitle: 'Same Oct 14 Birthday · One-Bedroom Flat in Cloudbrook Hollow',
+      areas: ['Vaeloria', 'Hot Chocolate Only', 'Zero Comments'],
+      photo: 'quilt'
+    },
+    {
+      fileSlug: 'og-archive',
+      badge: 'Chronological Vaeloria Ledger',
+      title: `Full Studio Release Archive (${totalCount} Dispatches)`,
+      subtitle: 'Ordered Newest First Down to Update #1',
+      areas: ['Complete Ledger', 'Atom & JSON Feeds'],
+      photo: 'desk'
+    },
+    ...newestFirst.map((entry) => ({
+      fileSlug: `og-entry-${entry.slug}`,
+      badge: `Update #${entry.number} · Cloudbrook Hollow`,
+      title: entry.title,
+      subtitle: entry.fullLabel,
+      areas: entry.areas,
+      photo: 'desk'
+    }))
+  ];
+  const hasCustomOgCards = ensureOpenGraphCards(ogManifest);
+
   const extraAreas = new Set();
   for (const e of newestFirst) {
     for (const a of e.areas) {
@@ -1119,11 +1145,13 @@ function runBuild() {
   writeFileEnsuringDir(
     path.join(distRoot, 'index.html'),
     renderDocumentShell({
-      pageTitle: 'RaggieSoft Studio Updates — Live From Apartment 3B',
+      pageTitle: 'RaggieSoft Studio Updates — Live From Vaeloria',
       metaDescription:
-        'Comment-free, timestamped release notes across RaggieSoft books, music, apps, and websites—curated newest-first by cousins Hallie Sutton & Jonah Holbrook.',
+        'Comment-free, timestamped dispatches across RaggieSoft books, music, apps, and sites—curated newest-first in Vaeloria by Hallie Sutton & Jonah Holbrook.',
       canonicalPath: '/',
       activeNav: '/',
+      ogImage: resolveOgUrl('og-home', hasCustomOgCards),
+      ogImageAlt: `RaggieSoft Studio Updates (${totalCount} Dispatches) curated from Cloudbrook Hollow, Vaeloria by cousins Hallie Sutton and Jonah Holbrook.`,
       cssHref,
       jsHref,
       jsonLdObject: {
@@ -1132,7 +1160,7 @@ function runBuild() {
         name: 'RaggieSoft Studio Updates',
         url: `${SITE_ORIGIN}/`,
         description:
-          'Read-only, reverse-chronological studio release notes curated from Apartment 3B by Hallie Sutton and Jonah Holbrook.',
+          'Read-only, reverse-chronological studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton and Jonah Holbrook.',
         publisher: {
           '@type': 'Organization',
           name: 'RaggieSoft',
@@ -1147,18 +1175,20 @@ function runBuild() {
   writeFileEnsuringDir(
     path.join(distRoot, 'about', 'index.html'),
     renderDocumentShell({
-      pageTitle: 'Meet Hallie & Jonah — RaggieSoft Studio Updates',
+      pageTitle: 'Meet Hallie & Jonah — Creators of Vaeloria',
       metaDescription:
-        'Meet maternal cousins Hallie Sutton & Jonah Holbrook (born Oct 14, 2002, 8 hours apart), keepers of RaggieSoft’s comment-free Apartment 3B dispatch ledger.',
+        'Meet maternal cousins Hallie Sutton & Jonah Holbrook (born Oct 14, 2002, 8 hours apart), creators of Vaeloria and keepers of RaggieSoft’s dispatch ledger.',
       canonicalPath: '/about',
       activeNav: '/about',
-      ogImage: QUILT_BEDROOM_IMAGE,
+      ogImage: resolveOgUrl('og-about', hasCustomOgCards),
+      ogImageAlt:
+        'Hallie Sutton and Jonah Holbrook cuddling under their patchwork quilt in their cozy one-bedroom Cloudbrook Hollow village flat in Vaeloria.',
       cssHref,
       jsHref,
       jsonLdObject: {
         '@context': 'https://schema.org',
         '@type': 'AboutPage',
-        name: 'Meet Hallie Sutton & Jonah Holbrook — Apartment 3B Dispatch Desk',
+        name: 'Meet Hallie Sutton & Jonah Holbrook — Creators & Keepers of Vaeloria',
         url: `${SITE_ORIGIN}/about`
       },
       mainHtml: buildAboutMainHtml(totalCount)
@@ -1171,9 +1201,11 @@ function runBuild() {
     renderDocumentShell({
       pageTitle: 'Full Chronological Ledger — RaggieSoft Updates',
       metaDescription:
-        'Complete reverse-chronological index of every stamped RaggieSoft studio update from Hallie Sutton and Jonah Holbrook’s Apartment 3B Dispatch Desk.',
+        'Complete reverse-chronological index of every stamped RaggieSoft studio dispatch from Hallie Sutton and Jonah Holbrook in Cloudbrook Hollow, Vaeloria.',
       canonicalPath: '/archive',
       activeNav: '/archive',
+      ogImage: resolveOgUrl('og-archive', hasCustomOgCards),
+      ogImageAlt: `Complete chronological index of ${totalCount} RaggieSoft Studio Updates from Cloudbrook Hollow, Vaeloria.`,
       cssHref,
       jsHref,
       jsonLdObject: {
@@ -1197,6 +1229,7 @@ function runBuild() {
     const olderEntry = ascIndex > 0 ? parsedAsc[ascIndex - 1] : null;
     const newerEntry = ascIndex < parsedAsc.length - 1 ? parsedAsc[ascIndex + 1] : null;
     const entryPath = `/entry/${entry.slug}`;
+    const entryOgUrl = resolveOgUrl(`og-entry-${entry.slug}`, hasCustomOgCards);
 
     writeFileEnsuringDir(
       path.join(distRoot, 'entry', entry.slug, 'index.html'),
@@ -1205,6 +1238,8 @@ function runBuild() {
         metaDescription: entry.summary || entry.title,
         canonicalPath: entryPath,
         ogType: 'article',
+        ogImage: entryOgUrl,
+        ogImageAlt: `Update #${entry.number} (${entry.compactLabel}): ${entry.title} — stamped in Cloudbrook Hollow, Vaeloria by Hallie Sutton & Jonah Holbrook.`,
         activeNav: '',
         cssHref,
         jsHref,
@@ -1212,6 +1247,7 @@ function runBuild() {
           '@context': 'https://schema.org',
           '@type': 'BlogPosting',
           headline: `Update #${entry.number}: ${entry.title}`,
+          image: [entryOgUrl],
           datePublished: entry.timestamp,
           dateModified: entry.timestamp,
           url: `${SITE_ORIGIN}${entryPath}`,
@@ -1237,8 +1273,9 @@ function runBuild() {
     path.join(distRoot, '404.html'),
     renderDocumentShell({
       pageTitle: 'Dispatch Not Found — RaggieSoft Studio Updates',
-      metaDescription: 'The requested studio dispatch could not be found in the Apartment 3B ledger.',
+      metaDescription: 'The requested studio dispatch could not be found in the Cloudbrook Hollow ledger.',
       canonicalPath: '/404.html',
+      ogImage: resolveOgUrl('og-home', hasCustomOgCards),
       robots: 'noindex, follow',
       activeNav: '',
       cssHref,
@@ -1281,12 +1318,12 @@ function runBuild() {
 
   const elapsedMs = Date.now() - startedMs;
   console.log(
-    `✅ [updates.raggiesoft.com] Built ${totalCount} updates (#${totalCount} newest on top) + ${sitemapRoutes.length} canonical routes in ${elapsedMs}ms.`
+    `✅ [updates.raggiesoft.com] Built ${totalCount} Vaeloria dispatches (#${totalCount} newest on top) + ${sitemapRoutes.length} canonical routes in ${elapsedMs}ms.`
   );
 }
 
 // ----------------------------------------------------------------------------
-// 8. OPTIONAL LOCAL STATIC PREVIEW SERVER (`node scripts/build.mjs --serve`)
+// 9. OPTIONAL LOCAL STATIC PREVIEW SERVER (`node scripts/build.mjs --serve`)
 // ----------------------------------------------------------------------------
 function startPreviewServer(port = 4325) {
   const mimeTypes = {
@@ -1323,7 +1360,7 @@ function startPreviewServer(port = 4325) {
   });
 
   server.listen(port, '127.0.0.1', () => {
-    console.log(`🏠 Apartment 3B Preview running at http://127.0.0.1:${port}`);
+    console.log(`🌙 Cloudbrook Hollow Preview running at http://127.0.0.1:${port}`);
   });
 }
 

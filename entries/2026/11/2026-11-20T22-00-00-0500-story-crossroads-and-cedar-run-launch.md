@@ -2,7 +2,7 @@
 timestamp: "2026-11-20T22:00:00-05:00"
 slug: "story-crossroads-and-cedar-run-launch"
 title: "RaggieSoft Story Crossroads & Cedar Run Open Their Doors"
-summary: "Rowan and Iris Hawthorne welcome readers to RaggieSoft Story Crossroads alongside the wilderness launchpad for Cedar Run."
+summary: "From our village window in Cloudbrook Hollow, Hallie and Jonah welcome Rowan and Iris Hawthorne's Story Crossroads imprint alongside Cedar Run."
 areas:
   - "Books & Crossroads"
   - "Websites"
@@ -13,10 +13,10 @@ links:
   - label: "Visit Cedar Run"
     url: "https://cedarrun.raggiesoft.com"
 ---
-Rowan and Iris Hawthorne opened the doors to **RaggieSoft Story Crossroads**, our dedicated interactive-fiction imprint where every signpost offers full, thoughtful story routes rather than trick endings.
+Jonah just lit the brass lamp on our oak desk here in Cloudbrook Hollow while I poured two steaming mugs of hot chocolate, because two bright new lanterns just lit up across the realm-threads for **Update #1** in our Vaeloria ledger!
 
-Right beside the imprint home, triplets Luke, Tessa, and Sadie welcomed visitors to the **Cedar Run** wilderness guide, giving readers an atmospheric companion portal before stepping onto the Pacific Northwest trails inside the Book Reader.
+Brother and sister Rowan and Iris Hawthorne officially opened the doors to **RaggieSoft Story Crossroads**, our dedicated interactive-fiction imprint where every signpost offers full, lived-in literary routes rather than sudden trick endings. Right beside them, triplets Luke, Tessa, and Sadie welcomed readers to the **Cedar Run** wilderness guide—giving travelers a warm, atmospheric trail map before stepping into the Pacific Northwest woods inside the Book Reader.
 
-- Added an interactive signpost preview so visitors can experience how route choices unfold at their own pace.
-- Introduced Story Crossroads 2-way and 3-way cover medallions across interactive editions.
-- Connected both portals into the top RaggieSoft network bar for effortless travel between worlds.
+- Added an interactive signpost preview on Story Crossroads so readers can explore how route choices unfold at their own unhurried pace.
+- Introduced circular 2-way and 3-way Story Crossroads cover medallions across interactive editions.
+- Connected both new homes into the top RaggieSoft network bar for effortless travel across every story world.

@@ -3,7 +3,7 @@
   "title": "RaggieSoft Studio Updates",
   "home_page_url": "https://updates.raggiesoft.com/",
   "feed_url": "https://updates.raggiesoft.com/feed.json",
-  "description": "Read-only, reverse-chronological studio release notes curated from Apartment 3B by maternal cousins Hallie Sutton & Jonah Holbrook.",
+  "description": "Read-only, reverse-chronological studio release dispatches curated from Cloudbrook Hollow, Vaeloria by maternal cousins Hallie Sutton & Jonah Holbrook.",
   "language": "en-US",
   "authors": [
     {
@@ -13,23 +13,70 @@
   ],
   "items": [
     {
-      "id": "https://updates.raggiesoft.com/entry/book-pages-mode-two-page-wide-screen-spreads-in-book-rea",
-      "url": "https://updates.raggiesoft.com/entry/book-pages-mode-two-page-wide-screen-spreads-in-book-rea",
-      "title": "Update #6: Book Pages Mode & Two-Page Wide-Screen Spreads in Book Reader",
-      "summary": "RaggieSoft Book Reader now opens chapters in Book Pages mode by default across the web, Windows, Mac, iPhone, and iPad—with Left and Right arrow page turns and automatic two-page spreads on wide screens.",
-      "content_html": "<p>Chapters in <strong>RaggieSoft Book Reader</strong> now read like an open physical book by default across the web, our Windows app, and Mac, iPhone, iPad, and Apple Vision Pro.</p>\n<ul><li><strong>Book Pages by Default:</strong> Turn pages effortlessly with the Left and Right arrow keys, Page Up and Page Down, the Space bar, tapping the left or right page margins, or swiping horizontally on touchscreens—with zero lines sliced in half at the bottom of the screen.</li><li><strong>Two Pages Side by Side on Wide Screens:</strong> Wide desktop, laptop, and landscape tablet windows automatically open a comfortable two-page spread with a subtle center spine line.</li><li><strong>Customizable Reading Comfort:</strong> Prefer a single centered page or classic continuous vertical scrolling? Switch anytime from Appearance &amp; Settings or the chapter header toggle without losing your exact paragraph spot.</li><li><strong>Portable Backup Sync:</strong> Your preferred reading mode and wide-screen layout now travel automatically inside your portable reading backup file.</li></ul>",
-      "date_published": "2026-12-03T10:14:49-05:00",
+      "id": "https://updates.raggiesoft.com/entry/beyond-words-teen-years-artwork-lifelong-friendships-two",
+      "url": "https://updates.raggiesoft.com/entry/beyond-words-teen-years-artwork-lifelong-friendships-two",
+      "title": "Update #10: Beyond Words: Teen-Years Artwork, Lifelong Friendships & Two Border-Shelf Endings",
+      "summary": "Expanded Beyond Words with eight new teen and high-school scene illustrations, deeper moments with lifelong friend Sarah Jenkins across the decades, and both unmarked United States ('Beanie') and Canadian ('Toque') final editions.",
+      "content_html": "<p>Jonah just set two warm ceramic mugs of stovetop hot chocolate down on our oak desk here in Cloudbrook Hollow as the twin moons climbed above the orchard ridge, and I reminded him—by full eight-hour-and-thirty-four-minute older-cousin authority—that I get first look at the new picture plates before we seal tonight&#39;s dispatch.</p>\n<p>Over on RaggieSoft Books, Beyond Words has grown even richer across Alex Miller, Megan Carter, and Chloé Mason&#39;s sixty-year journey. Eight new illustrated scenes now bring Alex&#39;s teen and high-school years vividly to life—from designing the Twin Barrows gravity racer in the family garage and enduring an awkward eighth-grade movie outing to laughing over brass arcade tokens at Chesapeake Bay Mall with Megan and her lifelong best friend Sarah Jenkins, meeting coppery-haired Chloé under the oak tree on Lisa Court, sharing Northwood High cafeteria justice, and snapping golden-hour Senior Prom send-off photos on the front lawn.</p>\n<p>Sarah&#39;s steady, trusted friendship with Megan and Alex now threads warmly through the decades—from childhood block towers and mall comic-shop walks all the way to Virginia Beach college nights and the wedding celebration in Stanstead.</p>\n<p>Finally, at the very end of the journey, Rowan and Iris added an eighth Story Crossroads signpost honoring the famous split-nation library along Rue Canusa: you can now pull either unmarked volume off the border shelf—the United States Edition, where Alex gets the final playful word on &#39;beanie,&#39; or the Canadian Edition, where the Eastern Townships claim eternal victory for &#39;toque.&#39;</p>",
+      "date_published": "2026-12-03T20:22:15-05:00",
       "tags": [
         "Books & Crossroads",
-        "Desktop & Mobile Apps"
+        "Websites"
       ]
     },
     {
-      "id": "https://updates.raggiesoft.com/entry/installer-studio-v0-10-visual-tour-convertible-layouts-c",
-      "url": "https://updates.raggiesoft.com/entry/installer-studio-v0-10-visual-tour-convertible-layouts-c",
-      "title": "Update #5: Installer Studio v0.10 Visual Tour: Convertible Layouts & Custom App Icons",
-      "summary": "Published a full visual tour and v0.10 release of RaggieSoft Installer Studio featuring three live-switchable toolbar and ribbon layouts alongside custom icons across every tool and project file.",
-      "content_html": "<p>We published RaggieSoft Installer Studio v0.10 along with a brand-new visual screenshot tour highlighting two big quality-of-life upgrades across the studio:</p>\n<ul><li>Three Live-Switchable Interface Layouts: Choose between a classic menu and icon toolbar, a slim compact bar with instant quick search, or categorized ribbon tabs—and apply your favorite style to one app or across every RaggieSoft Studio tool without restarting.</li><li>Custom Icons Everywhere: Every application window, desktop utility, and saved project file now carries its own crisp custom emblem so you can spot each tool and document at a glance.</li><li>Smoother Setup Screens: Refined setup progress and feature detail cards so descriptions and status updates always stay clear and easy to read.</li></ul>",
+      "id": "https://updates.raggiesoft.com/entry/summer-2003-chapters-seamless-story-crossroads-continuit",
+      "url": "https://updates.raggiesoft.com/entry/summer-2003-chapters-seamless-story-crossroads-continuit",
+      "title": "Update #9: Summer 2003 Chapters & Seamless Story Crossroads Continuity in The Rachel Narrative",
+      "summary": "Over evening mugs of hot chocolate in Cloudbrook Hollow, Hallie and Jonah welcome three new Summer 2003 chapters and smoother Story Crossroads continuity in The Rachel Narrative.",
+      "content_html": "<p>Jonah just poured our second round of hot chocolate at the oak desk here in Cloudbrook Hollow while twin moons rise outside the window, and a fresh manuscript bundle chimed across the archway for <strong>The Rachel Narrative</strong>!</p>\n<ul><li><strong>Three New Summer 2003 Chapters:</strong> Episode 13 now follows closing morning on Delaney Street, Michael&#39;s move into his ground-floor studio on Greenway Court in West Ghent, discovering childhood neighbors Katie and Nathaniel Prairie right across the hall, and celebrating Ashley&#39;s eighteenth birthday on Rich Court before she heads up to Shenandoah Valley University.</li><li><strong>Seamless Story Crossroads Continuity:</strong> On Story Crossroads routes where Michael and Ashley stay in unbroken contact, their return to Virginia Beach, weekday college bus routines, and family homecoming onto Canadian Arch and Moosewood Drive now flow seamlessly from start to finish.</li></ul>",
+      "date_published": "2026-12-03T20:01:42-05:00",
+      "tags": [
+        "Books & Crossroads"
+      ]
+    },
+    {
+      "id": "https://updates.raggiesoft.com/entry/rachel-narrative-story-crossroads-routes-and-backstage-update",
+      "url": "https://updates.raggiesoft.com/entry/rachel-narrative-story-crossroads-routes-and-backstage-update",
+      "title": "Update #8: Refined Story Crossroads Signposts & Standalone Endings in The Rachel Narrative",
+      "summary": "Hallie and Jonah stamp a major continuity update across The Rachel Narrative's interactive Story Crossroads routes, Backstage dossiers, and Lore Encyclopedia.",
+      "content_html": "<p>Right before we dimmed our desk lamp for the night here in Vaeloria, Rowan and Iris Hawthorne sent word across the archways with a major Story Crossroads continuity update for <strong>The Rachel Narrative</strong>—so I pulled my green cardigan tighter around my shoulders while Jonah checked every trail link across the Book Reader, Backstage, and the Lore Encyclopedia!</p>\n<ul><li><strong>Clearer Crossroads Signposts:</strong> Separated the <em>Morning Hell</em> and <em>Clarity Command Center</em> branching moments so each decision point unfolds at its natural emotional beat without crowding two major choices together.</li><li><strong>True Standalone Route Endings:</strong> Unbroken Ashley routes now conclude as complete, self-contained Story Crossroads horizons rather than unexpectedly looping back into mainline chapters whose history they never shared.</li><li><strong>Synchronized Backstage &amp; Lore Ties:</strong> Updated matching bonus dossiers in RaggieSoft Backstage and relationship links in the Lore Encyclopedia so every route stays faithful to the choices you made along the way.</li></ul>",
+      "date_published": "2026-12-03T19:45:00-05:00",
+      "tags": [
+        "Books & Crossroads",
+        "Backstage"
+      ]
+    },
+    {
+      "id": "https://updates.raggiesoft.com/entry/consistent-top-menus-customizable-layout-styles-in-book",
+      "url": "https://updates.raggiesoft.com/entry/consistent-top-menus-customizable-layout-styles-in-book",
+      "title": "Update #7: Consistent Top Menus & Unified View Controls in Book Reader",
+      "summary": "Over evening hot chocolate in Vaeloria, Jonah and Hallie log standardized top menu ordering and a unified View menu across RaggieSoft apps.",
+      "content_html": "<p>Dusk has settled softly over Cloudbrook Hollow&#39;s pear orchards, and Jonah just poured our evening mugs of hot chocolate while testing a thoughtful polish across <strong>RaggieSoft Book Reader</strong> and our companion apps. (Jonah loves when everything sits in its proper, predictable place almost as much as he loves keeping our ledger timestamps lined up to the second!)</p>\n<ul><li><strong>Familiar Menu Order on Every Screen:</strong> Top menu bars now follow one calm, consistent order everywhere—Library comes first on the left, View sits right alongside your reading controls, and Help is always anchored cleanly at the far right.</li><li><strong>Unified View Menu:</strong> Text size, reading color theme, page layout style, and distraction-free Reading Focus now live together inside a single easy-to-reach View menu.</li></ul>",
+      "date_published": "2026-12-03T19:32:20-05:00",
+      "tags": [
+        "Books & Crossroads",
+        "Websites"
+      ]
+    },
+    {
+      "id": "https://updates.raggiesoft.com/entry/book-pages-mode-two-page-wide-screen-spreads-in-book-rea",
+      "url": "https://updates.raggiesoft.com/entry/book-pages-mode-two-page-wide-screen-spreads-in-book-rea",
+      "title": "Update #6: Book Pages Mode & Two-Page Wide-Screen Spreads in Book Reader",
+      "summary": "From Cloudbrook Hollow, Hallie and Jonah test RaggieSoft Book Reader's new default Book Pages view and side-by-side wide-screen spreads.",
+      "content_html": "<p>Whenever Jonah and I prop up against the pillows under our patchwork quilt at night here in Cloudbrook Hollow to read together, we always love when a digital chapter feels like holding a real, unhurried hardcover open across our knees—so this morning&#39;s <strong>RaggieSoft Book Reader</strong> arrival made both of us smile right away!</p>\n<p>Chapters now open in <strong>Book Pages</strong> mode by default across the web, Windows, Mac, iPhone, iPad, and Apple Vision Pro:</p>\n<ul><li><strong>Turn Pages Like an Open Book:</strong> Flip pages smoothly with the Left and Right arrow keys, Page Up and Page Down, the Space bar, tapping the side margins, or swiping horizontally on touchscreens—with zero lines ever sliced in half at the bottom of the screen.</li><li><strong>Two Pages Side by Side on Wide Screens:</strong> Wide desktop, laptop, and landscape tablet windows automatically open a comfortable two-page spread with a gentle center spine line.</li><li><strong>Read Your Way Anytime:</strong> Prefer a single centered page or continuous vertical scrolling? Switch anytime from Appearance &amp; Settings or the chapter header without losing your exact paragraph, and your choice travels automatically inside your portable reading backup.</li></ul>",
+      "date_published": "2026-12-03T10:14:49-05:00",
+      "tags": [
+        "Books & Crossroads",
+        "Desktop Apps"
+      ]
+    },
+    {
+      "id": "https://updates.raggiesoft.com/entry/installer-studio-v0-1-visual-tour-convertible-layouts",
+      "url": "https://updates.raggiesoft.com/entry/installer-studio-v0-1-visual-tour-convertible-layouts",
+      "title": "Update #5: Installer Studio Version 0.1 Visual Tour: Convertible Layouts & Custom Icons",
+      "summary": "Hallie and Jonah log the clean Version 0.1 baseline and visual tour of RaggieSoft Installer Studio with three live-switchable layouts and custom icons.",
+      "content_html": "<p>Barely half an hour after we opened our village ledger here in Cloudbrook Hollow, the first morning bell rang across our oak desk! Jonah slid my mug of hot chocolate closer while we checked every screenshot in the fresh <strong>Version 0.1</strong> baseline and visual tour for <strong>RaggieSoft Installer Studio</strong>:</p>\n<ul><li><strong>Clean Version 0.1 Baseline &amp; Visual Tour:</strong> Every tool across the studio now shares a unified, human-paced <strong>Version 0.1</strong> starting line alongside a full screenshot gallery walking through the workspace.</li><li><strong>Three Live-Switchable Interface Layouts:</strong> Choose between a classic menu and icon toolbar, a slim compact bar with quick search, or categorized ribbon tabs—and apply your favorite style to one app or across the entire RaggieSoft Studio family without restarting.</li><li><strong>Custom Emblems Everywhere:</strong> Every application window, companion utility, and saved project file now carries its own crisp custom icon so you can spot each document at a glance.</li></ul>",
       "date_published": "2026-12-03T10:05:09-05:00",
       "tags": [
         "Desktop Apps",
@@ -39,9 +86,9 @@
     {
       "id": "https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-studio-updates",
       "url": "https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-studio-updates",
-      "title": "Update #4: Welcome to RaggieSoft Studio Updates — Live From Apartment 3B",
-      "summary": "Maternal cousins Hallie Sutton and Jonah Holbrook open updates.raggiesoft.com, our comment-free, timestamped studio release journal.",
-      "content_html": "<p>Good morning from our sunlit oak desk in <strong>Apartment 3B</strong>! We&#39;re <strong>Hallie Sutton</strong> and <strong>Jonah Holbrook</strong>—maternal cousins who share an October 14 birthday (Hallie still reminds Jonah every morning that arriving at 6:18 AM instead of 2:52 PM makes her the boss of the hot chocolate saucepan), share our cozy one-bedroom apartment, and do everything side by side.</p>\n<p>Starting today, <strong>updates.raggiesoft.com</strong> is RaggieSoft&#39;s official, running studio release ledger:</p>\n<ul><li><strong>Newest First, Counted Forever:</strong> Every meaningful update crafted across RaggieSoft—no matter which workstation desk it ships from—receives an exact Eastern Time date-and-clock stamp and a permanent sequence number, stacked newest on top so you can always see what just arrived.</li><li><strong>Updates Only, Zero Comment Boxes:</strong> We named our home <em>Updates</em> rather than a blog on purpose. Every entry here is a signed, read-only release note with zero comment threads or noisy forms—just a clear, peaceful window into what is new across our books, music, apps, and websites.</li><li><strong>Follow Along Your Way:</strong> Filter dispatches by area, search across the full archive in real time, switch between Daylight Desk and Evening Lamp palettes, or subscribe via our standard feed links.</li></ul>",
+      "title": "Update #4: Welcome to RaggieSoft Studio Updates — Live From Vaeloria",
+      "summary": "Vaeloria creators and maternal cousins Hallie Sutton and Jonah Holbrook open updates.raggiesoft.com from their one-bedroom flat in Cloudbrook Hollow.",
+      "content_html": "<p>Good morning from our sunlit oak desk in <strong>Cloudbrook Hollow, Vaeloria</strong>! We&#39;re <strong>Hallie Sutton</strong> and <strong>Jonah Holbrook</strong>—maternal cousins who share an October 14 birthday (though I still remind Jonah every single morning that arriving at 6:18 AM instead of 2:52 PM makes me the rightful boss of the hot chocolate saucepan), created twin-moon Vaeloria together, and live side by side in the cozy small one-bedroom flat that was available down here in the village.</p>\n<p>Starting today, <strong>updates.raggiesoft.com</strong> is open as RaggieSoft&#39;s official, running studio release ledger:</p>\n<ul><li><strong>Newest First, Counted Forever:</strong> Whenever a meaningful update ships from Michael&#39;s macOS or Windows desks, it chimes across Vaeloria&#39;s archways, receives an exact Earth Eastern Time date-and-minute stamp plus a permanent sequence number, and lands newest on top.</li><li><strong>Updates Only, Zero Comment Boxes:</strong> We named our home <em>Updates</em> rather than a blog on purpose. Every entry here is a signed, read-only studio dispatch written in our own voices—with zero comment threads or noisy forms anywhere on the page.</li><li><strong>Follow Along Your Way:</strong> Filter dispatches by studio area, search the full ledger in real time, switch between Daylight Desk and Evening Lamp palettes, or subscribe through our Atom and JSON feeds.</li></ul>",
       "date_published": "2026-12-03T09:30:00-05:00",
       "tags": [
         "Websites",
@@ -52,8 +99,8 @@
       "id": "https://updates.raggiesoft.com/entry/december-stories-backstage-dossiers-and-lore-atlas",
       "url": "https://updates.raggiesoft.com/entry/december-stories-backstage-dossiers-and-lore-atlas",
       "title": "Update #3: December Story Additions, Backstage Dossiers, & Lore Atlas Refresh",
-      "summary": "Expanded winter narrative chapters, updated interactive Lore Encyclopedia connections, and added fresh bonus dossiers in RaggieSoft Backstage.",
-      "content_html": "<p>As the holiday season snow ribbon settled across the RaggieSoft network, we shipped a sweeping round of winter story updates, bonus correspondence, and visual refinements across our reading and listening rooms.</p>\n<ul><li>Published new chapters and Story Crossroads scenes in the Ocean View Archives Book Reader alongside matching behind-the-scenes dossiers in RaggieSoft Backstage.</li><li>Refreshed the interactive character and world map inside the Lore Encyclopedia so newly introduced cast members connect cleanly across series.</li><li>Polished single-row mobile navigation headers across the network so browsing on phones feels calm, uncluttered, and effortless in both Daylight and Evening color modes.</li></ul>",
+      "summary": "Hallie and Jonah stay up under Vaeloria's twin moons to log winter story chapters, fresh Backstage dossiers, and an expanded Lore Encyclopedia.",
+      "content_html": "<p>Both the Ivory and Rose-Amber twin moons are high above Cloudbrook Hollow tonight, and Jonah whisked a late-night saucepan of hot chocolate before we curl up under our patchwork quilt so we could stamp this big December bundle into the ledger together.</p>\n<p>As the yearly holiday snowfall ribbon settled softly across the RaggieSoft network, Michael shipped a sweeping round of winter story chapters, bonus correspondence, and mobile reading refinements:</p>\n<ul><li>Published new chapters and Story Crossroads scenes in the Ocean View Archives Book Reader alongside matching behind-the-scenes dossiers in RaggieSoft Backstage.</li><li>Refreshed the interactive character and world constellation map inside the Lore Encyclopedia so newly introduced cast members connect cleanly across series.</li><li>Streamlined single-row mobile navigation headers across the entire network so browsing on phones feels calm, uncluttered, and comfortable in both Daylight and Evening palettes.</li></ul>",
       "date_published": "2026-12-02T23:30:00-05:00",
       "tags": [
         "Books & Crossroads",
@@ -65,8 +112,8 @@
       "id": "https://updates.raggiesoft.com/entry/uncharted-waystation-and-jessica-guided-tour",
       "url": "https://updates.raggiesoft.com/entry/uncharted-waystation-and-jessica-guided-tour",
       "title": "Update #2: The Uncharted Waystation & Jessica's Guided Studio Tour Arrive",
-      "summary": "Nolan, Gwen, and Mallory light the hearth at The Uncharted Waystation while Jessica opens her guided tour of every RaggieSoft room.",
-      "content_html": "<p>Two welcoming guideposts joined the RaggieSoft family to make exploring the network feel warm and intuitive from any doorway.</p>\n<p>At <strong>Jessica — Keeper of the House</strong>, Jessica shares the November 2006 story behind her brother Michael&#39;s studio, how their youngest sister Rachel tests every chapter and song cue, and a room-by-room reading list for first-time visitors. Over at <strong>The Uncharted Waystation</strong>, Nolan, Gwen, and Mallory tend a cozy universe compass that helps travelers find any book, album, or archive—even if they wander onto an uncharted web address.</p>\n<ul><li>Opened Jessica&#39;s interactive studio room directory, seed-story timeline, and curated starter reading list.</li><li>Launched The Uncharted Waystation directory with instant search and category filters across every creative world.</li></ul>",
+      "summary": "Nolan, Gwen, and Mallory wake Keepers' Hall up above our village in Vaeloria while Jessica opens her guided tour of every RaggieSoft room.",
+      "content_html": "<p>This evening&#39;s chime across Vaeloria made both of us look straight up from our one-bedroom flat in Cloudbrook Hollow toward the cliffs above the valley—because we finally have neighbors up at Keepers&#39; Hall!</p>\n<p>Over at <strong>The Uncharted Waystation</strong>, Nolan, Gwen, and Mallory now tend a welcoming universe compass that helps travelers find any book, album, or archive across RaggieSoft (even if someone wanders onto an uncharted web address). And right alongside them at <strong>Jessica — Keeper of the House</strong>, Jessica opened a heartfelt room-by-room tour sharing the November 2006 story behind her brother Michael&#39;s studio and how their youngest sister Rachel tests every chapter and song cue beside him.</p>\n<ul><li>Opened Jessica&#39;s interactive studio room directory, November 2006 seed-story timeline, and curated starter reading list for first-time guests.</li><li>Launched The Uncharted Waystation directory with instant search and category filters across every creative world—making Jonah grin from ear to ear over his mug of hot chocolate now that Vaeloria has company.</li></ul>",
       "date_published": "2026-11-25T20:05:00-05:00",
       "tags": [
         "Websites",
@@ -77,8 +124,8 @@
       "id": "https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch",
       "url": "https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch",
       "title": "Update #1: RaggieSoft Story Crossroads & Cedar Run Open Their Doors",
-      "summary": "Rowan and Iris Hawthorne welcome readers to RaggieSoft Story Crossroads alongside the wilderness launchpad for Cedar Run.",
-      "content_html": "<p>Rowan and Iris Hawthorne opened the doors to <strong>RaggieSoft Story Crossroads</strong>, our dedicated interactive-fiction imprint where every signpost offers full, thoughtful story routes rather than trick endings.</p>\n<p>Right beside the imprint home, triplets Luke, Tessa, and Sadie welcomed visitors to the <strong>Cedar Run</strong> wilderness guide, giving readers an atmospheric companion portal before stepping onto the Pacific Northwest trails inside the Book Reader.</p>\n<ul><li>Added an interactive signpost preview so visitors can experience how route choices unfold at their own pace.</li><li>Introduced Story Crossroads 2-way and 3-way cover medallions across interactive editions.</li><li>Connected both portals into the top RaggieSoft network bar for effortless travel between worlds.</li></ul>",
+      "summary": "From our village window in Cloudbrook Hollow, Hallie and Jonah welcome Rowan and Iris Hawthorne's Story Crossroads imprint alongside Cedar Run.",
+      "content_html": "<p>Jonah just lit the brass lamp on our oak desk here in Cloudbrook Hollow while I poured two steaming mugs of hot chocolate, because two bright new lanterns just lit up across the realm-threads for <strong>Update #1</strong> in our Vaeloria ledger!</p>\n<p>Brother and sister Rowan and Iris Hawthorne officially opened the doors to <strong>RaggieSoft Story Crossroads</strong>, our dedicated interactive-fiction imprint where every signpost offers full, lived-in literary routes rather than sudden trick endings. Right beside them, triplets Luke, Tessa, and Sadie welcomed readers to the <strong>Cedar Run</strong> wilderness guide—giving travelers a warm, atmospheric trail map before stepping into the Pacific Northwest woods inside the Book Reader.</p>\n<ul><li>Added an interactive signpost preview on Story Crossroads so readers can explore how route choices unfold at their own unhurried pace.</li><li>Introduced circular 2-way and 3-way Story Crossroads cover medallions across interactive editions.</li><li>Connected both new homes into the top RaggieSoft network bar for effortless travel across every story world.</li></ul>",
       "date_published": "2026-11-20T22:00:00-05:00",
       "tags": [
         "Books & Crossroads",

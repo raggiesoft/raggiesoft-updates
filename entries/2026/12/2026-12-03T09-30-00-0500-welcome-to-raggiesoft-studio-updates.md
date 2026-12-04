@@ -1,8 +1,8 @@
 ---
 timestamp: "2026-12-03T09:30:00-05:00"
 slug: "welcome-to-raggiesoft-studio-updates"
-title: "Welcome to RaggieSoft Studio Updates — Live From Apartment 3B"
-summary: "Maternal cousins Hallie Sutton and Jonah Holbrook open updates.raggiesoft.com, our comment-free, timestamped studio release journal."
+title: "Welcome to RaggieSoft Studio Updates — Live From Vaeloria"
+summary: "Vaeloria creators and maternal cousins Hallie Sutton and Jonah Holbrook open updates.raggiesoft.com from their one-bedroom flat in Cloudbrook Hollow."
 areas:
   - "Websites"
   - "Books & Crossroads"
@@ -13,10 +13,10 @@ links:
   - label: "Visit RaggieSoft Home"
     url: "https://raggiesoft.com"
 ---
-Good morning from our sunlit oak desk in **Apartment 3B**! We're **Hallie Sutton** and **Jonah Holbrook**—maternal cousins who share an October 14 birthday (Hallie still reminds Jonah every morning that arriving at 6:18 AM instead of 2:52 PM makes her the boss of the hot chocolate saucepan), share our cozy one-bedroom apartment, and do everything side by side.
+Good morning from our sunlit oak desk in **Cloudbrook Hollow, Vaeloria**! We're **Hallie Sutton** and **Jonah Holbrook**—maternal cousins who share an October 14 birthday (though I still remind Jonah every single morning that arriving at 6:18 AM instead of 2:52 PM makes me the rightful boss of the hot chocolate saucepan), created twin-moon Vaeloria together, and live side by side in the cozy small one-bedroom flat that was available down here in the village.
 
-Starting today, **updates.raggiesoft.com** is RaggieSoft's official, running studio release ledger:
+Starting today, **updates.raggiesoft.com** is open as RaggieSoft's official, running studio release ledger:
 
-- **Newest First, Counted Forever:** Every meaningful update crafted across RaggieSoft—no matter which workstation desk it ships from—receives an exact Eastern Time date-and-clock stamp and a permanent sequence number, stacked newest on top so you can always see what just arrived.
-- **Updates Only, Zero Comment Boxes:** We named our home *Updates* rather than a blog on purpose. Every entry here is a signed, read-only release note with zero comment threads or noisy forms—just a clear, peaceful window into what is new across our books, music, apps, and websites.
-- **Follow Along Your Way:** Filter dispatches by area, search across the full archive in real time, switch between Daylight Desk and Evening Lamp palettes, or subscribe via our standard feed links.
+- **Newest First, Counted Forever:** Whenever a meaningful update ships from Michael's macOS or Windows desks, it chimes across Vaeloria's archways, receives an exact Earth Eastern Time date-and-minute stamp plus a permanent sequence number, and lands newest on top.
+- **Updates Only, Zero Comment Boxes:** We named our home *Updates* rather than a blog on purpose. Every entry here is a signed, read-only studio dispatch written in our own voices—with zero comment threads or noisy forms anywhere on the page.
+- **Follow Along Your Way:** Filter dispatches by studio area, search the full ledger in real time, switch between Daylight Desk and Evening Lamp palettes, or subscribe through our Atom and JSON feeds.
