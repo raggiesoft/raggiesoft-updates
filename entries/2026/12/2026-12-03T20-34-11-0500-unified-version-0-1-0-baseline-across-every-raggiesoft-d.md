@@ -1,0 +1,20 @@
+---
+timestamp: "2026-12-03T20:34:11-05:00"
+slug: "unified-version-0-1-0-baseline-across-every-raggiesoft-d"
+title: "Unified Version 0.1.0 Baseline Across Every RaggieSoft Desktop & Studio App"
+summary: "Standardized every RaggieSoft Studio and Consumer desktop application onto a clean Version 0.1.0 baseline with fresh tours and downloads."
+areas:
+  - "Desktop Apps"
+  - "Websites"
+byline: "Hallie Sutton & Jonah Holbrook"
+links:
+  - label: "Visit RaggieSoft Studio"
+    url: "https://raggiesoftstudio.com"
+  - label: "Explore RaggieSoft Launcher"
+    url: "https://launcher.raggiesoft.com"
+---
+Jonah just ladled two steaming mugs of stovetop hot chocolate across our oak desk here in Cloudbrook Hollow as the twin moons climbed over Vaeloria, and Hallie immediately pulled her eight-hour-and-thirty-four-minute older-cousin rank to ink tonight's clean slate into our release ledger.
+
+Starting tonight, every single application across both RaggieSoft Studio and our everyday RaggieSoft desktop family—including RaggieSoft Launcher, Book Reader, The Listening Room, RaggieSoft Backstage, StoreTrainer, and our full creative and software studio lineup—has been unified onto one honest, crystal-clear Version 0.1.0 baseline.
+
+Instead of rushing through big version numbers while we polish every menu, icon, layout switcher, and help guide to perfection, every app now shares the same calm Version 0.1.0 starting line and will grow step by step through thoughtful 0.1.1 and 0.1.2 refinements until each tool truly earns Version 1.0.
