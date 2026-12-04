@@ -546,8 +546,17 @@ function renderDocumentShell({
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <nav class="rs-network-bar" aria-label="RaggieSoft Ecosystem Network">
-    <div class="rs-network-inner">
-      <a class="rs-network-brand" href="https://raggiesoft.com">RaggieSoft</a>
+    <div class="rs-network-bar-inner">
+      <span class="rs-network-label">✦ RaggieSoft Network:</span>
+      <ul class="rs-network-links">
+        <li><a href="https://raggiesoft.com">🌐 Hub</a></li>
+        <li><a href="https://updates.raggiesoft.com" aria-current="page" class="is-active">📰 Updates</a></li>
+        <li><a href="https://jessica.raggiesoft.com">🛡️ Jessica</a></li>
+        <li><a href="https://books.raggiesoft.com">📚 Books</a></li>
+        <li><a href="https://music.raggiesoft.com">🎧 Music</a></li>
+        <li><a href="https://lore.raggiesoft.com">🧭 Lore</a></li>
+        <li><a href="https://waystation.raggiesoft.com">🔮 Waystation</a></li>
+      </ul>
     </div>
   </nav>
 
