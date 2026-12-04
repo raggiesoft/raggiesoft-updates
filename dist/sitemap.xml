@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://updates.raggiesoft.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/about</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/archive</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch</loc>
@@ -67,5 +67,9 @@
   <url>
     <loc>https://updates.raggiesoft.com/entry/introducing-raggiesoft-home-a-cleaner-two-column-product</loc>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://updates.raggiesoft.com/entry/january-1996-base-camp-illustrations-added-to-the-rachel</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>
