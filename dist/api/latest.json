@@ -1,10 +1,12 @@
 {
   "totalUpdates": 30,
+  "perPage": 10,
+  "totalPages": 3,
   "latest": {
     "number": 30,
     "slug": "illustrated-dispatch-galleries-full-size-plate-zoom-on-r",
-    "title": "Illustrated Dispatch Galleries & Full-Size Plate Zoom on RaggieSoft Updates",
-    "summary": "Dispatches on updates.raggiesoft.com now display cover art, chapter illustrations, floor plans, and workspace screenshots whenever provided—complete with a full-size plate viewer, feed images, and custom social preview cards.",
+    "title": "Illustrated Dispatch Galleries, Full-Size Plate Zoom & Ten-Per-Page Stream",
+    "summary": "Dispatches on updates.raggiesoft.com now display cover art, chapter illustrations, floor plans, and screenshots with a full-size plate viewer, while keeping the home page fast at ten dispatches per page.",
     "timestamp": "2026-12-06T06:23:07-05:00",
     "formattedEastern": "Dec 6, 2026, 6:23 AM EST",
     "url": "https://updates.raggiesoft.com/entry/illustrated-dispatch-galleries-full-size-plate-zoom-on-r",

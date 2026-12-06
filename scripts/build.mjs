@@ -64,6 +64,10 @@ const QUILT_BEDROOM_IMAGE = `${CDN_ORIGIN}/raggiesoft-updates/images/hallie-jona
 const OG_FALLBACK_IMAGE = `${CDN_ORIGIN}/raggiesoft-updates/images/og-updates.jpg`;
 const LEDGER_EMBLEM_SVG = `${CDN_ORIGIN}/raggiesoft-updates/images/dispatch-ledger-emblem.svg`;
 
+// Cap `/` and `/page/2`, `/page/3`, ... at 10 dispatches per page (~70 KB HTML)
+// so home-page DOM weight and image requests stay fast forever as the ledger grows!
+const DISPATCHES_PER_PAGE = 10;
+
 const CANONICAL_AREAS = [
   'Websites',
   'Books & Crossroads',
@@ -785,6 +789,8 @@ function renderDocumentShell({
   pageTitle,
   metaDescription,
   canonicalPath,
+  prevPath = '',
+  nextPath = '',
   ogType = 'website',
   ogImage = OG_FALLBACK_IMAGE,
   ogImageAlt = 'RaggieSoft Studio Updates social preview card featuring maternal cousins Hallie Sutton and Jonah Holbrook in Cloudbrook Hollow, Vaeloria.',
@@ -798,6 +804,12 @@ function renderDocumentShell({
   const safeTitle = clampMetaText(pageTitle, 60);
   const safeDesc = clampMetaText(metaDescription, 155);
   const canonicalUrl = `${SITE_ORIGIN}${canonicalPath}`;
+  const prevLinkHtml = prevPath
+    ? `\n  <link rel="prev" href="${escapeHtml(`${SITE_ORIGIN}${prevPath}`)}" />`
+    : '';
+  const nextLinkHtml = nextPath
+    ? `\n  <link rel="next" href="${escapeHtml(`${SITE_ORIGIN}${nextPath}`)}" />`
+    : '';
   const jsonLdHtml = jsonLdObject
     ? `<script type="application/ld+json">${JSON.stringify(jsonLdObject)}</script>`
     : '';
@@ -824,7 +836,7 @@ function renderDocumentShell({
   <title>${escapeHtml(safeTitle)}</title>
   <meta name="description" content="${escapeHtml(safeDesc)}" />
   <meta name="robots" content="${escapeHtml(robots)}" />
-  <link rel="canonical" href="${escapeHtml(canonicalUrl)}" />
+  <link rel="canonical" href="${escapeHtml(canonicalUrl)}" />${prevLinkHtml}${nextLinkHtml}
   <link rel="icon" type="image/svg+xml" href="${escapeHtml(LEDGER_EMBLEM_SVG)}" />
   <link rel="alternate" type="application/atom+xml" title="RaggieSoft Studio Updates (Atom Feed)" href="${SITE_ORIGIN}/feed.xml" />
   <link rel="alternate" type="application/feed+json" title="RaggieSoft Studio Updates (JSON Feed)" href="${SITE_ORIGIN}/feed.json" />
@@ -1107,7 +1119,7 @@ function renderFeedMediaHtml(entry) {
   return `${figures}\n`;
 }
 
-function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
+function renderDispatchCard(entry, totalCount, isPermalinkPage = false, eagerMedia = false) {
   const isLatest = entry.number === totalCount;
   const latestBadgeHtml = isLatest ? `<span class="latest-pill">Newest Dispatch</span>` : '';
   const plateCountBadgeHtml =
@@ -1115,22 +1127,17 @@ function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
       ? `<span class="plate-count-pill">${entry.images.length} ${entry.images.length === 1 ? 'Plate' : 'Plates'}</span>`
       : '';
   const areasPipe = entry.areas.join('|');
-  const searchBlob = [
-    `#${entry.number}`,
-    `Update #${entry.number}`,
-    entry.title,
-    entry.summary,
-    entry.areas.join(' '),
-    entry.fullLabel,
-    entry.bodyMarkdown,
-    ...entry.images.map((img) => `${img.alt} ${img.caption}`)
-  ].join(' ');
+  const filterAttrs = isPermalinkPage
+    ? ''
+    : `\n      data-dispatch-card\n      data-areas="${escapeHtml(areasPipe)}"\n      data-search-text="${escapeHtml(
+        [`#${entry.number}`, `Update #${entry.number}`, entry.title, entry.summary, entry.areas.join(' ')].join(' ')
+      )}"`;
 
   const areaTagsHtml = entry.areas
     .map((area) => `<span class="area-tag">${escapeHtml(area)}</span>`)
     .join('');
 
-  const mediaHtml = renderDispatchMediaHtml(entry, isPermalinkPage || isLatest);
+  const mediaHtml = renderDispatchMediaHtml(entry, isPermalinkPage || eagerMedia);
 
   const linksHtml =
     entry.links.length > 0
@@ -1157,10 +1164,7 @@ function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
 
   return `<article
       class="dispatch-card"
-      id="update-${entry.number}"
-      data-dispatch-card
-      data-areas="${escapeHtml(areasPipe)}"
-      data-search-text="${escapeHtml(searchBlob)}"
+      id="update-${entry.number}"${filterAttrs}
     >
       <div class="dispatch-meta-top">
         <span class="update-number-badge">Update #${entry.number}</span>
@@ -1181,9 +1185,120 @@ function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
     </article>`;
 }
 
-function buildHomeMainHtml(newestFirst, allAreas) {
+/**
+ * Returns the canonical URL path for 1-indexed stream page `pageNum`
+ * (`/` for Page 1; `/page/2`, `/page/3`, ... for subsequent pages).
+ */
+function getStreamPagePath(pageNum) {
+  return pageNum <= 1 ? '/' : `/page/${pageNum}`;
+}
+
+/**
+ * Computes windowed page items (`[1, 'ellipsis', 4, 5, 6, 'ellipsis', 12]`)
+ * so pagination controls stay compact on mobile even across dozens of pages.
+ */
+function getWindowedPageTokens(currentPage, totalPages) {
+  if (totalPages <= 7) {
+    return Array.from({ length: totalPages }, (_, i) => i + 1);
+  }
+  const pages = new Set([1, totalPages, currentPage, currentPage - 1, currentPage + 1]);
+  if (currentPage <= 3) {
+    pages.add(2);
+    pages.add(3);
+    pages.add(4);
+  }
+  if (currentPage >= totalPages - 2) {
+    pages.add(totalPages - 1);
+    pages.add(totalPages - 2);
+    pages.add(totalPages - 3);
+  }
+  const sorted = Array.from(pages)
+    .filter((p) => p >= 1 && p <= totalPages)
+    .sort((a, b) => a - b);
+
+  const tokens = [];
+  for (let i = 0; i < sorted.length; i++) {
+    if (i > 0 && sorted[i] - sorted[i - 1] > 1) {
+      tokens.push('ellipsis');
+    }
+    tokens.push(sorted[i]);
+  }
+  return tokens;
+}
+
+/**
+ * Renders the accessible `<nav class="pagination-nav">` bar for navigating
+ * `/`, `/page/2`, `/page/3`, ... when `totalPages > 1`.
+ */
+function renderPaginationNav({
+  currentPage,
+  totalPages,
+  pageEntries,
+  totalCount,
+  position = 'bottom'
+}) {
+  if (totalPages <= 1 || pageEntries.length === 0) {
+    return '';
+  }
+
+  const highNum = pageEntries[0].number;
+  const lowNum = pageEntries[pageEntries.length - 1].number;
+  const prevHref = currentPage > 1 ? getStreamPagePath(currentPage - 1) : '';
+  const nextHref = currentPage < totalPages ? getStreamPagePath(currentPage + 1) : '';
+
+  const prevControlHtml = prevHref
+    ? `<a class="page-btn page-btn--step" href="${escapeHtml(prevHref)}" rel="prev" aria-label="Newer dispatches, Page ${currentPage - 1}">&larr; Newer</a>`
+    : `<span class="page-btn page-btn--step is-disabled" aria-disabled="true">&larr; Newer</span>`;
+
+  const nextControlHtml = nextHref
+    ? `<a class="page-btn page-btn--step" href="${escapeHtml(nextHref)}" rel="next" aria-label="Older dispatches, Page ${currentPage + 1}">Older &rarr;</a>`
+    : `<span class="page-btn page-btn--step is-disabled" aria-disabled="true">Older &rarr;</span>`;
+
+  const numberTokensHtml = getWindowedPageTokens(currentPage, totalPages)
+    .map((tok) => {
+      if (tok === 'ellipsis') {
+        return `<span class="page-ellipsis" aria-hidden="true">&hellip;</span>`;
+      }
+      const href = getStreamPagePath(tok);
+      const isCurrent = tok === currentPage;
+      return isCurrent
+        ? `<a class="page-btn is-current" href="${escapeHtml(href)}" aria-current="page" aria-label="Page ${tok}, current page">${tok}</a>`
+        : `<a class="page-btn" href="${escapeHtml(href)}" aria-label="Go to page ${tok}">${tok}</a>`;
+    })
+    .join('\n          ');
+
+  const navLabel =
+    position === 'top' ? 'Studio dispatch pages (top)' : 'Studio dispatch pages';
+
+  return `<nav class="pagination-nav pagination-nav--${position}" aria-label="${navLabel}" data-pagination-nav>
+      <div class="pagination-summary">
+        Showing <strong>Updates #${highNum}&ndash;#${lowNum}</strong> of ${totalCount} &middot; Page ${currentPage} of ${totalPages}
+      </div>
+      <div class="pagination-controls">
+        ${prevControlHtml}
+        <div class="pagination-pages">
+          ${numberTokensHtml}
+        </div>
+        ${nextControlHtml}
+      </div>
+    </nav>`;
+}
+
+function buildStreamMainHtml({
+  newestFirst,
+  pageEntries,
+  allAreas,
+  currentPage,
+  totalPages
+}) {
   const totalCount = newestFirst.length;
   const latest = newestFirst[0];
+  const highNum = pageEntries[0].number;
+  const lowNum = pageEntries[pageEntries.length - 1].number;
+  const defaultStatusText =
+    totalPages > 1
+      ? `Showing Updates #${highNum}–#${lowNum} of ${totalCount} (Page ${currentPage} of ${totalPages})`
+      : `Showing all ${totalCount} studio updates (newest first)`;
 
   const areaPillsHtml = [
     `<button type="button" class="area-pill" data-area-pill="all" aria-pressed="true">All Areas (${totalCount})</button>`,
@@ -1193,11 +1308,13 @@ function buildHomeMainHtml(newestFirst, allAreas) {
     })
   ].join('\n        ');
 
-  const streamHtml = newestFirst
-    .map((entry) => renderDispatchCard(entry, totalCount, false))
+  const streamHtml = pageEntries
+    .map((entry, idx) => renderDispatchCard(entry, totalCount, false, idx === 0))
     .join('\n\n    ');
 
-  return `<section class="hero-panel" aria-labelledby="hero-heading">
+  const topIntroHtml =
+    currentPage === 1
+      ? `<section class="hero-panel" aria-labelledby="hero-heading">
       <div class="hero-grid">
         <div>
           <span class="eyebrow-badge">Cloudbrook Hollow, Vaeloria · Newest First</span>
@@ -1233,7 +1350,7 @@ function buildHomeMainHtml(newestFirst, allAreas) {
         <div class="stat-tile">
           <div class="stat-label">Running Update Count</div>
           <div class="stat-value">${totalCount} Dispatches</div>
-          <div class="stat-sub">Counted sequentially from Update #1</div>
+          <div class="stat-sub">${DISPATCHES_PER_PAGE} per page · ${totalPages} ${totalPages === 1 ? 'page' : 'pages'} total</div>
         </div>
         <div class="stat-tile">
           <div class="stat-label">Latest Timestamp</div>
@@ -1251,23 +1368,65 @@ function buildHomeMainHtml(newestFirst, allAreas) {
           <div class="stat-sub"><a href="/feed.xml">Atom XML</a> · <a href="/feed.json">JSON Feed</a></div>
         </div>
       </div>
-    </section>
+    </section>`
+      : `<section class="page-banner" aria-labelledby="page-banner-heading">
+      <div class="page-banner-inner">
+        <div>
+          <span class="eyebrow-badge">Cloudbrook Hollow Ledger · Page ${currentPage} of ${totalPages}</span>
+          <h1 id="page-banner-heading" class="page-banner-heading">Earlier Studio Dispatches (Updates #${highNum}&ndash;#${lowNum})</h1>
+          <p class="page-banner-sub">
+            Browsing Page ${currentPage} of ${totalPages} in Hallie Sutton &amp; Jonah Holbrook’s chronological Vaeloria release ledger (${DISPATCHES_PER_PAGE} dispatches per page, ${totalCount} total).
+          </p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/">&larr; Newest Dispatches (Page 1)</a>
+          <a class="btn btn-outline" href="/archive">Full Ledger Table</a>
+        </div>
+      </div>
+    </section>`;
+
+  const topPaginationHtml =
+    currentPage > 1
+      ? renderPaginationNav({
+          currentPage,
+          totalPages,
+          pageEntries,
+          totalCount,
+          position: 'top'
+        })
+      : '';
+
+  const bottomPaginationHtml = renderPaginationNav({
+    currentPage,
+    totalPages,
+    pageEntries,
+    totalCount,
+    position: 'bottom'
+  });
+
+  return `${topIntroHtml}
 
     <search class="filter-toolbar" aria-label="Filter studio updates">
       <div class="search-row">
         <div class="search-input-wrap">
-          <label class="search-label" for="dispatch-search-input">Search Dispatches:</label>
+          <label class="search-label" for="dispatch-search-input">Search All ${totalCount} Dispatches:</label>
           <input
             id="dispatch-search-input"
             class="search-input"
             type="search"
-            placeholder="Search by title, story world, or #number..."
+            placeholder="Search across all ${totalPages} pages by title, story world, or #number..."
             autocomplete="off"
           />
         </div>
         <button id="dispatch-clear-btn" type="button" class="btn btn-outline hidden">Reset Filter</button>
-        <div id="dispatch-filter-status" class="filter-status" aria-live="polite">
-          Showing all ${totalCount} studio updates (newest first)
+        <div
+          id="dispatch-filter-status"
+          class="filter-status"
+          data-default-status="${escapeHtml(defaultStatusText)}"
+          data-total-updates="${totalCount}"
+          aria-live="polite"
+        >
+          ${escapeHtml(defaultStatusText)}
         </div>
       </div>
       <div class="area-pills" role="group" aria-label="Filter by studio area">
@@ -1275,12 +1434,19 @@ function buildHomeMainHtml(newestFirst, allAreas) {
       </div>
     </search>
 
+    ${topPaginationHtml}
+
     <section id="dispatch-stream" class="dispatch-stream" aria-label="Reverse-chronological studio updates">
-      ${streamHtml}
-      <div id="dispatch-empty-state" class="empty-state hidden">
-        <p><strong>No dispatches matched that filter.</strong> Try clearing your search box or selecting <em>All Areas</em>.</p>
+      <div id="dispatch-page-cards" class="dispatch-stream-cards">
+        ${streamHtml}
       </div>
-    </section>`;
+      <div id="dispatch-crosspage-results" class="dispatch-stream-cards hidden" aria-live="polite"></div>
+      <div id="dispatch-empty-state" class="empty-state hidden">
+        <p><strong>No dispatches matched that filter across our ${totalCount}-entry ledger.</strong> Try clearing your search box or selecting <em>All Areas</em>.</p>
+      </div>
+    </section>
+
+    ${bottomPaginationHtml}`;
 }
 
 function buildAboutMainHtml(totalCount) {
@@ -1590,9 +1756,20 @@ function runBuild() {
 
   const newestFirst = [...parsedAsc].reverse();
   const totalCount = newestFirst.length;
+  const totalPages = Math.max(1, Math.ceil(totalCount / DISPATCHES_PER_PAGE));
   const latestLastmod = newestFirst[0].isoDateOnly;
 
-  // Build custom 1200x630 OpenGraph cards for `/`, `/about`, `/archive`, AND every `/entry/<slug>`!
+  // Slice `newestFirst` into fixed 10-dispatch pages (`page 1` = `/`, `page 2` = `/page/2`, ...).
+  const streamPages = [];
+  for (let p = 1; p <= totalPages; p++) {
+    const startIdx = (p - 1) * DISPATCHES_PER_PAGE;
+    streamPages.push({
+      pageNum: p,
+      entries: newestFirst.slice(startIdx, startIdx + DISPATCHES_PER_PAGE)
+    });
+  }
+
+  // Build custom 1200x630 OpenGraph cards for `/`, `/page/2`+, `/about`, `/archive`, AND every `/entry/<slug>`!
   const ogManifest = [
     {
       fileSlug: 'og-home',
@@ -1602,6 +1779,14 @@ function runBuild() {
       areas: ['Books & Crossroads', 'Music & Engine Room', 'Websites'],
       photo: 'desk'
     },
+    ...streamPages.slice(1).map((sp) => ({
+      fileSlug: `og-page-${sp.pageNum}`,
+      badge: `Page ${sp.pageNum} of ${totalPages} · Cloudbrook Hollow`,
+      title: `Studio Dispatches (Updates #${sp.entries[0].number}–#${sp.entries[sp.entries.length - 1].number})`,
+      subtitle: `${totalCount} Total Dispatches · ${DISPATCHES_PER_PAGE} Per Page`,
+      areas: ['Chronological Ledger', 'Vaeloria'],
+      photo: 'desk'
+    })),
     {
       fileSlug: 'og-about',
       badge: 'Creators & Keepers of Vaeloria',
@@ -1643,35 +1828,84 @@ function runBuild() {
     ...Array.from(extraAreas).sort()
   ];
 
-  // 1. Emit `/` (`dist/index.html`)
-  writeFileEnsuringDir(
-    path.join(distRoot, 'index.html'),
-    renderDocumentShell({
-      pageTitle: 'RaggieSoft Studio Updates — Live From Vaeloria',
-      metaDescription:
-        'Comment-free, timestamped dispatches across RaggieSoft books, music, apps, and sites—curated newest-first in Vaeloria by Hallie Sutton & Jonah Holbrook.',
-      canonicalPath: '/',
-      activeNav: '/',
-      ogImage: resolveOgUrl('og-home', hasCustomOgCards),
-      ogImageAlt: `RaggieSoft Studio Updates (${totalCount} Dispatches) curated from Cloudbrook Hollow, Vaeloria by cousins Hallie Sutton and Jonah Holbrook.`,
-      cssHref,
-      jsHref,
-      jsonLdObject: {
-        '@context': 'https://schema.org',
-        '@type': 'Blog',
-        name: 'RaggieSoft Studio Updates',
-        url: `${SITE_ORIGIN}/`,
-        description:
-          'Read-only, reverse-chronological studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton and Jonah Holbrook.',
-        publisher: {
-          '@type': 'Organization',
-          name: 'RaggieSoft',
-          url: 'https://raggiesoft.com'
-        }
-      },
-      mainHtml: buildHomeMainHtml(newestFirst, allAreas)
-    })
-  );
+  // 1. Emit `/` (`dist/index.html`) AND paginated `/page/2`, `/page/3`, ... (`dist/page/<N>/index.html`)
+  const paginatedSitemapRoutes = [];
+  for (const sp of streamPages) {
+    const p = sp.pageNum;
+    const pagePath = getStreamPagePath(p);
+    const prevPath = p > 1 ? getStreamPagePath(p - 1) : '';
+    const nextPath = p < totalPages ? getStreamPagePath(p + 1) : '';
+    const highNum = sp.entries[0].number;
+    const lowNum = sp.entries[sp.entries.length - 1].number;
+
+    const outHtmlPath =
+      p === 1
+        ? path.join(distRoot, 'index.html')
+        : path.join(distRoot, 'page', String(p), 'index.html');
+
+    const pageTitle =
+      p === 1
+        ? 'RaggieSoft Studio Updates — Live From Vaeloria'
+        : `Dispatches — Page ${p} of ${totalPages} · RaggieSoft Updates`;
+
+    const metaDescription =
+      p === 1
+        ? 'Comment-free, timestamped dispatches across RaggieSoft books, music, apps, and sites—curated newest-first in Vaeloria by Hallie Sutton & Jonah Holbrook.'
+        : `Page ${p} of ${totalPages} in Hallie Sutton & Jonah Holbrook’s Vaeloria release ledger (Updates #${highNum} down to #${lowNum} of ${totalCount} total).`;
+
+    const ogSlug = p === 1 ? 'og-home' : `og-page-${p}`;
+
+    writeFileEnsuringDir(
+      outHtmlPath,
+      renderDocumentShell({
+        pageTitle,
+        metaDescription,
+        canonicalPath: pagePath,
+        prevPath,
+        nextPath,
+        activeNav: p === 1 ? '/' : '',
+        ogImage: resolveOgUrl(ogSlug, hasCustomOgCards),
+        ogImageAlt:
+          p === 1
+            ? `RaggieSoft Studio Updates (${totalCount} Dispatches) curated from Cloudbrook Hollow, Vaeloria by cousins Hallie Sutton and Jonah Holbrook.`
+            : `Page ${p} of ${totalPages} (Updates #${highNum}–#${lowNum}) in RaggieSoft Studio Updates from Cloudbrook Hollow, Vaeloria.`,
+        cssHref,
+        jsHref,
+        jsonLdObject:
+          p === 1
+            ? {
+                '@context': 'https://schema.org',
+                '@type': 'Blog',
+                name: 'RaggieSoft Studio Updates',
+                url: `${SITE_ORIGIN}/`,
+                description:
+                  'Read-only, reverse-chronological studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton and Jonah Holbrook.',
+                publisher: {
+                  '@type': 'Organization',
+                  name: 'RaggieSoft',
+                  url: 'https://raggiesoft.com'
+                }
+              }
+            : {
+                '@context': 'https://schema.org',
+                '@type': 'CollectionPage',
+                name: `RaggieSoft Studio Updates — Page ${p} of ${totalPages}`,
+                url: `${SITE_ORIGIN}${pagePath}`
+              },
+        mainHtml: buildStreamMainHtml({
+          newestFirst,
+          pageEntries: sp.entries,
+          allAreas,
+          currentPage: p,
+          totalPages
+        })
+      })
+    );
+
+    if (p > 1) {
+      paginatedSitemapRoutes.push({ path: pagePath, lastmod: sp.entries[0].isoDateOnly });
+    }
+  }
 
   // 2. Emit `/about` (`dist/about/index.html`)
   writeFileEnsuringDir(
@@ -1723,6 +1957,7 @@ function runBuild() {
   // 4. Emit `/entry/<slug>` (`dist/entry/<slug>/index.html`) for every update
   const sitemapRoutes = [
     { path: '/', lastmod: latestLastmod },
+    ...paginatedSitemapRoutes,
     { path: '/about', lastmod: latestLastmod },
     { path: '/archive', lastmod: latestLastmod }
   ];
@@ -1797,6 +2032,8 @@ function runBuild() {
     JSON.stringify(
       {
         totalUpdates: totalCount,
+        perPage: DISPATCHES_PER_PAGE,
+        totalPages,
         latest: {
           number: newestFirst[0].number,
           slug: newestFirst[0].slug,
@@ -1818,6 +2055,54 @@ function runBuild() {
       null,
       2
     ) + '\n'
+  );
+
+  // Emit lightweight `/api/search-index.json` fetched lazily on demand ONLY when
+  // a visitor types into the search box or clicks an Area pill—allowing `/` and
+  // `/page/N` to search all dispatches across every page while shipping only 10 cards in HTML!
+  writeFileEnsuringDir(
+    path.join(distRoot, 'api', 'search-index.json'),
+    JSON.stringify({
+      totalUpdates: totalCount,
+      perPage: DISPATCHES_PER_PAGE,
+      totalPages,
+      entries: newestFirst.map((entry, idx) => ({
+        number: entry.number,
+        page: Math.floor(idx / DISPATCHES_PER_PAGE) + 1,
+        slug: entry.slug,
+        title: entry.title,
+        summary: entry.summary,
+        byline: entry.byline,
+        timestamp: entry.timestamp,
+        fullLabel: entry.fullLabel,
+        isLatest: idx === 0,
+        areas: entry.areas,
+        plateCount: entry.images.length,
+        leadImage: entry.images[0]
+          ? {
+              url: entry.images[0].url,
+              alt: entry.images[0].alt,
+              caption: entry.images[0].caption,
+              width: entry.images[0].width,
+              height: entry.images[0].height,
+              orientation: entry.images[0].orientation
+            }
+          : null,
+        links: entry.links,
+        searchText: [
+          `#${entry.number}`,
+          `update #${entry.number}`,
+          entry.title,
+          entry.summary,
+          entry.areas.join(' '),
+          entry.fullLabel,
+          entry.bodyMarkdown,
+          ...entry.images.map((img) => `${img.alt} ${img.caption}`)
+        ]
+          .join(' ')
+          .toLowerCase()
+      }))
+    }) + '\n'
   );
   writeFileEnsuringDir(path.join(distRoot, 'sitemap.xml'), buildSitemapXml(sitemapRoutes));
   writeFileEnsuringDir(
@@ -1848,6 +2133,11 @@ function startPreviewServer(port = 4325) {
 
   const server = http.createServer((req, res) => {
     const cleanUrl = (req.url || '/').split('?')[0];
+    if (cleanUrl === '/page/1' || cleanUrl === '/page/1/') {
+      res.writeHead(301, { Location: '/' });
+      res.end();
+      return;
+    }
     let candidate = path.join(distRoot, cleanUrl);
     if (fs.existsSync(candidate) && fs.statSync(candidate).isDirectory()) {
       candidate = path.join(candidate, 'index.html');

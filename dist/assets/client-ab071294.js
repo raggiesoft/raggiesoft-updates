@@ -97,14 +97,169 @@
   }
 
   /**
-   * Wires up instant client-side keyword search and area pill filtering on the
-   * main reverse-chronological dispatch stream (`/`).
+   * Escapes unsafe HTML characters (`&`, `<`, `>`, `"`, `'`) before inserting
+   * dynamic search result strings into the DOM.
+   */
+  function escapeHtmlClient(val) {
+    return String(val == null ? '' : val)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  /**
+   * Renders one matched dispatch card from `/api/search-index.json` when the
+   * visitor searches or filters across all paginated pages (`/`, `/page/2`, ...).
+   */
+  function renderCrossPageMatchCard(item) {
+    var pageHref = item.page <= 1 ? '/' : '/page/' + item.page;
+    var entryHref = '/entry/' + encodeURIComponent(item.slug);
+    var latestBadge = item.isLatest ? '<span class="latest-pill">Newest Dispatch</span>' : '';
+    var plateBadge =
+      item.plateCount > 0
+        ? '<span class="plate-count-pill">' +
+          item.plateCount +
+          (item.plateCount === 1 ? ' Plate' : ' Plates') +
+          '</span>'
+        : '';
+    var pageBadge =
+      '<a class="plate-count-pill" href="' +
+      escapeHtmlClient(pageHref) +
+      '">Page ' +
+      item.page +
+      '</a>';
+
+    var areasHtml = (item.areas || [])
+      .map(function (area) {
+        return '<span class="area-tag">' + escapeHtmlClient(area) + '</span>';
+      })
+      .join('');
+
+    var mediaHtml = '';
+    if (item.leadImage && item.leadImage.url) {
+      var img = item.leadImage;
+      var orient = img.orientation || 'landscape';
+      var zoomText =
+        item.plateCount > 1
+          ? 'Lead Plate (1 of ' + item.plateCount + ') · Expand'
+          : 'Expand Plate';
+      var capHtml = img.caption
+        ? '<figcaption class="dispatch-figcaption">' + escapeHtmlClient(img.caption) + '</figcaption>'
+        : '';
+      mediaHtml =
+        '<div class="dispatch-media dispatch-media--single">' +
+        '<figure class="dispatch-figure dispatch-figure--' +
+        escapeHtmlClient(orient) +
+        '">' +
+        '<button type="button" class="dispatch-lightbox-trigger" data-lightbox-open' +
+        ' data-lightbox-group="search-hit-' +
+        item.number +
+        '" data-lightbox-index="0"' +
+        ' data-lightbox-src="' +
+        escapeHtmlClient(img.url) +
+        '" data-lightbox-alt="' +
+        escapeHtmlClient(img.alt || item.title) +
+        '" data-lightbox-caption="' +
+        escapeHtmlClient(img.caption || img.alt || item.title) +
+        '" data-lightbox-width="' +
+        (img.width || 1280) +
+        '" data-lightbox-height="' +
+        (img.height || 720) +
+        '" aria-label="Enlarge plate for Update #' +
+        item.number +
+        '">' +
+        '<img src="' +
+        escapeHtmlClient(img.url) +
+        '" width="' +
+        (img.width || 1280) +
+        '" height="' +
+        (img.height || 720) +
+        '" alt="' +
+        escapeHtmlClient(img.alt || item.title) +
+        '" loading="lazy" decoding="async" />' +
+        '<span class="dispatch-zoom-pill" aria-hidden="true">' +
+        escapeHtmlClient(zoomText) +
+        '</span></button>' +
+        capHtml +
+        '</figure></div>';
+    }
+
+    var actionLinks = [];
+    if (item.links && item.links.length) {
+      for (var i = 0; i < item.links.length; i++) {
+        var lnk = item.links[i];
+        actionLinks.push(
+          '<a class="btn ' +
+            (i === 0 ? 'btn-primary' : 'btn-outline') +
+            '" href="' +
+            escapeHtmlClient(lnk.url) +
+            '">' +
+            escapeHtmlClient(lnk.label) +
+            ' &rarr;</a>'
+        );
+      }
+    }
+    actionLinks.push(
+      '<a class="btn btn-outline" href="' +
+        escapeHtmlClient(entryHref) +
+        '">Read Full Dispatch (#' +
+        item.number +
+        ')</a>'
+    );
+
+    return (
+      '<article class="dispatch-card">' +
+      '<div class="dispatch-meta-top">' +
+      '<span class="update-number-badge">Update #' +
+      item.number +
+      '</span>' +
+      latestBadge +
+      plateBadge +
+      pageBadge +
+      '<time class="dispatch-timestamp" datetime="' +
+      escapeHtmlClient(item.timestamp) +
+      '">' +
+      escapeHtmlClient(item.fullLabel) +
+      '</time>' +
+      '</div>' +
+      '<h2 class="dispatch-title"><a href="' +
+      escapeHtmlClient(entryHref) +
+      '">' +
+      escapeHtmlClient(item.title) +
+      '</a></h2>' +
+      '<p class="dispatch-byline">Stamped in Cloudbrook Hollow, Vaeloria by <strong>' +
+      escapeHtmlClient(item.byline) +
+      '</strong></p>' +
+      '<div class="dispatch-areas" aria-label="Updated areas">' +
+      areasHtml +
+      '</div>' +
+      mediaHtml +
+      '<div class="dispatch-prose"><p>' +
+      escapeHtmlClient(item.summary) +
+      '</p></div>' +
+      '<div class="dispatch-links">' +
+      actionLinks.join('') +
+      '</div>' +
+      '</article>'
+    );
+  }
+
+  /**
+   * Wires up instant client-side keyword search and area pill filtering across
+   * ALL studio dispatches (`/` and `/page/2`, `/page/3`, ...), lazily fetching
+   * `/api/search-index.json` only when the visitor activates a filter so initial
+   * page loads stay capped at 10 lightweight cards!
    */
   function initDispatchFilter() {
     var searchInput = document.getElementById('dispatch-search-input');
     var clearBtn = document.getElementById('dispatch-clear-btn');
     var statusEl = document.getElementById('dispatch-filter-status');
     var emptyEl = document.getElementById('dispatch-empty-state');
+    var pageCardsWrap = document.getElementById('dispatch-page-cards');
+    var crossPageWrap = document.getElementById('dispatch-crosspage-results');
+    var paginationNavs = document.querySelectorAll('[data-pagination-nav]');
     var cards = document.querySelectorAll('[data-dispatch-card]');
     var areaPills = document.querySelectorAll('[data-area-pill]');
 
@@ -114,24 +269,40 @@
     }
 
     var activeArea = 'all';
+    var defaultStatus = statusEl
+      ? statusEl.getAttribute('data-default-status') || statusEl.textContent.trim()
+      : '';
+    var totalAllPages = statusEl
+      ? parseInt(statusEl.getAttribute('data-total-updates') || String(cards.length), 10)
+      : cards.length;
+
+    var cachedSearchIndex = null;
+    var indexFetchPromise = null;
+
+    function setPaginationVisible(visible) {
+      for (var p = 0; p < paginationNavs.length; p++) {
+        paginationNavs[p].classList.toggle('hidden', !visible);
+      }
+    }
 
     /**
-     * Evaluates every `<article data-dispatch-card>` against both `activeArea`
-     * and the lowercase search query, toggling `.hidden` and updating `statusEl`.
+     * Fallback local DOM filter if `/api/search-index.json` cannot be reached.
      */
-    function applyFilters() {
-      var rawQuery = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    function applyLocalDomFallback(rawQuery) {
       var visibleCount = 0;
-      var totalCount = cards.length;
-
+      if (crossPageWrap) {
+        crossPageWrap.classList.add('hidden');
+        crossPageWrap.innerHTML = '';
+      }
+      if (pageCardsWrap) {
+        pageCardsWrap.classList.remove('hidden');
+      }
       for (var i = 0; i < cards.length; i++) {
         var card = cards[i];
         var cardAreas = (card.getAttribute('data-areas') || '').toLowerCase().split('|');
         var searchable = (card.getAttribute('data-search-text') || '').toLowerCase();
-
         var matchesArea = activeArea === 'all' || cardAreas.indexOf(activeArea) !== -1;
         var matchesQuery = !rawQuery || searchable.indexOf(rawQuery) !== -1;
-
         if (matchesArea && matchesQuery) {
           card.classList.remove('hidden');
           visibleCount++;
@@ -139,31 +310,126 @@
           card.classList.add('hidden');
         }
       }
-
       if (statusEl) {
-        if (activeArea === 'all' && !rawQuery) {
-          statusEl.textContent = 'Showing all ' + totalCount + ' studio updates (newest first)';
-        } else {
-          statusEl.textContent =
-            'Showing ' + visibleCount + ' of ' + totalCount + ' studio updates';
-        }
+        statusEl.textContent = 'Showing ' + visibleCount + ' matching updates on this page';
       }
-
       if (emptyEl) {
-        if (visibleCount === 0) {
-          emptyEl.classList.remove('hidden');
-        } else {
-          emptyEl.classList.add('hidden');
-        }
+        emptyEl.classList.toggle('hidden', visibleCount !== 0);
       }
+    }
+
+    function ensureSearchIndexLoaded() {
+      if (cachedSearchIndex) {
+        return Promise.resolve(cachedSearchIndex);
+      }
+      if (indexFetchPromise) {
+        return indexFetchPromise;
+      }
+      if (typeof window.fetch !== 'function') {
+        return Promise.resolve(null);
+      }
+      indexFetchPromise = window
+        .fetch('/api/search-index.json', { credentials: 'same-origin' })
+        .then(function (res) {
+          if (!res.ok) return null;
+          return res.json();
+        })
+        .then(function (data) {
+          if (data && Array.isArray(data.entries)) {
+            cachedSearchIndex = data.entries;
+            return cachedSearchIndex;
+          }
+          return null;
+        })
+        .catch(function () {
+          return null;
+        });
+      return indexFetchPromise;
+    }
+
+    /**
+     * Evaluates filters: restores the current page's 10 static cards & pagination
+     * when idle, or searches across all pages via `/api/search-index.json` when active.
+     */
+    function applyFilters() {
+      var rawQuery = searchInput ? searchInput.value.trim().toLowerCase() : '';
+      var isFiltering = activeArea !== 'all' || rawQuery.length > 0;
 
       if (clearBtn) {
-        if (activeArea !== 'all' || rawQuery.length > 0) {
-          clearBtn.classList.remove('hidden');
-        } else {
-          clearBtn.classList.add('hidden');
-        }
+        clearBtn.classList.toggle('hidden', !isFiltering);
       }
+
+      if (!isFiltering) {
+        for (var i = 0; i < cards.length; i++) {
+          cards[i].classList.remove('hidden');
+        }
+        if (pageCardsWrap) {
+          pageCardsWrap.classList.remove('hidden');
+        }
+        if (crossPageWrap) {
+          crossPageWrap.classList.add('hidden');
+          crossPageWrap.innerHTML = '';
+        }
+        if (emptyEl) {
+          emptyEl.classList.add('hidden');
+        }
+        setPaginationVisible(true);
+        if (statusEl) {
+          statusEl.textContent = defaultStatus;
+        }
+        return;
+      }
+
+      setPaginationVisible(false);
+
+      if (!crossPageWrap) {
+        applyLocalDomFallback(rawQuery);
+        return;
+      }
+
+      ensureSearchIndexLoaded().then(function (entries) {
+        /* Guard in case the visitor cleared the filter while the JSON was loading. */
+        var latestQuery = searchInput ? searchInput.value.trim().toLowerCase() : '';
+        if (activeArea === 'all' && !latestQuery) {
+          return;
+        }
+
+        if (!entries) {
+          applyLocalDomFallback(latestQuery);
+          return;
+        }
+
+        var matched = [];
+        for (var idx = 0; idx < entries.length; idx++) {
+          var item = entries[idx];
+          var lowerAreas = (item.areas || []).map(function (a) {
+            return String(a).toLowerCase();
+          });
+          var areaOk = activeArea === 'all' || lowerAreas.indexOf(activeArea) !== -1;
+          var queryOk = !latestQuery || (item.searchText || '').indexOf(latestQuery) !== -1;
+          if (areaOk && queryOk) {
+            matched.push(item);
+          }
+        }
+
+        if (pageCardsWrap) {
+          pageCardsWrap.classList.add('hidden');
+        }
+        crossPageWrap.innerHTML = matched.map(renderCrossPageMatchCard).join('');
+        crossPageWrap.classList.toggle('hidden', matched.length === 0);
+
+        if (emptyEl) {
+          emptyEl.classList.toggle('hidden', matched.length !== 0);
+        }
+        if (statusEl) {
+          statusEl.textContent =
+            'Showing ' +
+            matched.length +
+            ' of ' +
+            (entries.length || totalAllPages) +
+            ' studio updates across all pages';
+        }
+      });
     }
 
     /* Listen for clicks on Area filter pills (`All`, `Websites`, `Books & Crossroads`, etc.). */
