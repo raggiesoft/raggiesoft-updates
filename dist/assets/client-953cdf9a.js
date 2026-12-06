@@ -14,6 +14,10 @@
  *     2. Instant live filtering across dispatch cards by Area pill (`data-area-pill`)
  *        and keyword search (`#dispatch-search-input`), announcing the live
  *        match count cleanly through an `aria-live="polite"` status region!
+ *     3. Accessible full-resolution `<dialog>` plate viewer (`#dispatch-lightbox`)
+ *        for inspecting dispatch illustrations, cover art, architectural floor
+ *        plans, and app screenshots with keyboard `ArrowLeft`/`ArrowRight` stepping
+ *        and automatic focus return on `Escape` or close.
  *
  * 100-LEVEL JAVASCRIPT & ACCESSIBILITY CONCEPTS TAUGHT HERE:
  *   - Progressive Enhancement: Never hide server-rendered content by default.
@@ -197,14 +201,163 @@
     }
   }
 
-  /* Boot both enhancements as soon as the HTML DOM is parsed. */
+  /**
+   * Wires up the native HTML `<dialog id="dispatch-lightbox">` modal viewer so
+   * visitors can inspect any dispatch plate uncropped at full resolution and
+   * step forward/backward across multi-plate galleries using buttons or arrow keys.
+   */
+  function initDispatchLightbox() {
+    var dialog = document.getElementById('dispatch-lightbox');
+    var imgEl = document.getElementById('dispatch-lightbox-img');
+    var captionEl = document.getElementById('dispatch-lightbox-caption');
+    var counterEl = document.getElementById('dispatch-lightbox-counter');
+    var closeBtn = document.getElementById('dispatch-lightbox-close');
+    var prevBtn = document.getElementById('dispatch-lightbox-prev');
+    var nextBtn = document.getElementById('dispatch-lightbox-next');
+
+    if (!dialog || !imgEl || typeof dialog.showModal !== 'function') {
+      return;
+    }
+
+    var activeGroupTriggers = [];
+    var activeIndex = 0;
+    var lastFocusedTrigger = null;
+
+    /**
+     * Loads the plate at `index` inside `activeGroupTriggers` into the `<dialog>`.
+     */
+    function showSlide(index) {
+      if (!activeGroupTriggers.length) {
+        return;
+      }
+      var count = activeGroupTriggers.length;
+      activeIndex = ((index % count) + count) % count;
+      var trigger = activeGroupTriggers[activeIndex];
+
+      var src = trigger.getAttribute('data-lightbox-src') || '';
+      var alt = trigger.getAttribute('data-lightbox-alt') || '';
+      var caption = trigger.getAttribute('data-lightbox-caption') || alt;
+      var width = trigger.getAttribute('data-lightbox-width');
+      var height = trigger.getAttribute('data-lightbox-height');
+
+      imgEl.setAttribute('src', src);
+      imgEl.setAttribute('alt', alt);
+      if (width && height) {
+        imgEl.setAttribute('width', width);
+        imgEl.setAttribute('height', height);
+      }
+
+      if (captionEl) {
+        captionEl.textContent = caption;
+      }
+      if (counterEl) {
+        counterEl.textContent =
+          count > 1 ? 'Plate ' + (activeIndex + 1) + ' of ' + count : 'Dispatch Plate';
+      }
+
+      var hasMultiple = count > 1;
+      if (prevBtn) {
+        prevBtn.classList.toggle('hidden', !hasMultiple);
+      }
+      if (nextBtn) {
+        nextBtn.classList.toggle('hidden', !hasMultiple);
+      }
+    }
+
+    /**
+     * Opens the modal `<dialog>` for the clicked `[data-lightbox-open]` button.
+     */
+    function openFromTrigger(trigger) {
+      lastFocusedTrigger = trigger;
+      var groupName = trigger.getAttribute('data-lightbox-group') || '';
+      if (groupName) {
+        var nodes = document.querySelectorAll(
+          '[data-lightbox-open][data-lightbox-group="' + groupName.replace(/"/g, '\\"') + '"]'
+        );
+        activeGroupTriggers = Array.prototype.slice.call(nodes);
+        var foundIdx = activeGroupTriggers.indexOf(trigger);
+        activeIndex = foundIdx >= 0 ? foundIdx : 0;
+      } else {
+        activeGroupTriggers = [trigger];
+        activeIndex = 0;
+      }
+
+      showSlide(activeIndex);
+      if (!dialog.open) {
+        dialog.showModal();
+      }
+      if (closeBtn) {
+        closeBtn.focus();
+      }
+    }
+
+    /* Delegate clicks from any `.dispatch-lightbox-trigger` button on the page. */
+    document.addEventListener('click', function (event) {
+      var trigger = event.target.closest ? event.target.closest('[data-lightbox-open]') : null;
+      if (trigger) {
+        event.preventDefault();
+        openFromTrigger(trigger);
+      }
+    });
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function () {
+        dialog.close();
+      });
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', function () {
+        showSlide(activeIndex - 1);
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function () {
+        showSlide(activeIndex + 1);
+      });
+    }
+
+    /* Clicking the dark backdrop outside `.dispatch-lightbox-frame` closes cleanly. */
+    dialog.addEventListener('click', function (event) {
+      if (event.target === dialog) {
+        dialog.close();
+      }
+    });
+
+    /* Support Left / Right keyboard arrow stepping while the lightbox is open. */
+    dialog.addEventListener('keydown', function (event) {
+      if (activeGroupTriggers.length <= 1) {
+        return;
+      }
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        showSlide(activeIndex - 1);
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        showSlide(activeIndex + 1);
+      }
+    });
+
+    /* Return keyboard focus to the exact plate button the reader opened from. */
+    dialog.addEventListener('close', function () {
+      imgEl.removeAttribute('src');
+      if (lastFocusedTrigger && typeof lastFocusedTrigger.focus === 'function') {
+        lastFocusedTrigger.focus();
+      }
+    });
+  }
+
+  /* Boot enhancements as soon as the HTML DOM is parsed. */
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function () {
       initLampSwitcher();
       initDispatchFilter();
+      initDispatchLightbox();
     });
   } else {
     initLampSwitcher();
     initDispatchFilter();
+    initDispatchLightbox();
   }
 })();

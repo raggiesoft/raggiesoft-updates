@@ -7,6 +7,13 @@ areas:
   - "Websites"
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/nolan_and_gwen_waystation_hero.jpg"
+    alt: "Inside Keepers' Hall above Vaeloria, Nolan and Gwen welcome travelers beneath the glowing amber rift of The Uncharted Waystation."
+    caption: "Nolan and Gwen welcoming travelers up at Keepers' Hall in The Uncharted Waystation."
+  - url: "https://assets.raggiesoft.com/raggiesoft-jessica/images/jessica-sanctuary-hero.jpg"
+    alt: "Jessica smiles warmly inside her sunlit study doorway welcoming visitors to her guided tour of the RaggieSoft rooms."
+    caption: "Jessica's room-by-room guided tour of the studio."
 links:
   - label: "Step Into The Waystation"
     url: "https://waystation.raggiesoft.com"

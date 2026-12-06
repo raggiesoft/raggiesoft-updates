@@ -48,11 +48,9 @@ const srcRoot = path.join(projectRoot, 'src');
 const distRoot = path.join(projectRoot, 'dist');
 const ogScriptPath = path.join(__dirname, 'generate-og-cards.py');
 
-// Locate `raggiesoft-assets/raggiesoft-updates/images/` relative to `subdomains/updates/`.
-const assetsImagesDir = path.resolve(
-  projectRoot,
-  '../../../raggiesoft-assets/raggiesoft-updates/images'
-);
+// Locate `raggiesoft-assets/` and `raggiesoft-assets/raggiesoft-updates/images/` relative to `subdomains/updates/`.
+const assetsRoot = path.resolve(projectRoot, '../../../raggiesoft-assets');
+const assetsImagesDir = path.join(assetsRoot, 'raggiesoft-updates/images');
 const assetsOgDir = path.join(assetsImagesDir, 'og');
 
 const SITE_ORIGIN = 'https://updates.raggiesoft.com';
@@ -163,8 +161,210 @@ function formatEasternTimestamp(isoString) {
 }
 
 // ----------------------------------------------------------------------------
-// 3. RECURSIVE MARKDOWN ENTRY DISCOVERY & FRONTMATTER PARSER
+// 3. RECURSIVE MARKDOWN ENTRY DISCOVERY, IMAGE INSPECTOR & FRONTMATTER PARSER
 // ----------------------------------------------------------------------------
+/**
+ * Reads exact pixel dimensions (`{ width, height }`) directly from local PNG,
+ * JPEG, WebP, or SVG headers inside `raggiesoft-assets/` using pure Node.js
+ * `Buffer` byte offsets (zero third-party image libraries needed!).
+ *
+ * WHY THIS MATTERS (100-LEVEL CORE WEB VITALS):
+ *   Providing explicit `width="..."` and `height="..."` attributes on `<img>`
+ *   lets the browser reserve the exact aspect-ratio box BEFORE the image bytes
+ *   finish downloading over the network—eliminating layout jumps (`CLS = 0`)
+ *   and letting us frame `2:3` portrait book covers differently from `16:9`
+ *   widescreen chapter illustrations or application screenshots!
+ */
+function readImageDimensions(localFilePath) {
+  if (!localFilePath || !fs.existsSync(localFilePath)) {
+    return null;
+  }
+  const ext = path.extname(localFilePath).toLowerCase();
+  try {
+    const buf = fs.readFileSync(localFilePath);
+
+    // 1. PNG: Signature (8 bytes) + `IHDR` chunk length/type (8 bytes) + big-endian width (4B) & height (4B).
+    if (
+      buf.length >= 24 &&
+      buf[0] === 0x89 &&
+      buf[1] === 0x50 &&
+      buf[2] === 0x4e &&
+      buf[3] === 0x47
+    ) {
+      return {
+        width: buf.readUInt32BE(16),
+        height: buf.readUInt32BE(20)
+      };
+    }
+
+    // 2. JPEG: Walk marker segments (`0xFF <marker> <lenHigh> <lenLow>`) until a Start-Of-Frame (`SOFn`) marker.
+    if (buf.length >= 4 && buf[0] === 0xff && buf[1] === 0xd8) {
+      let offset = 2;
+      while (offset + 9 < buf.length) {
+        if (buf[offset] !== 0xff) {
+          offset++;
+          continue;
+        }
+        let marker = buf[offset + 1];
+        while (marker === 0xff && offset + 2 < buf.length) {
+          offset++;
+          marker = buf[offset + 1];
+        }
+        // Standalone markers without a length payload (`SOI`, `EOI`, `TEM`, `RST0..RST7`)
+        if (marker === 0xd8 || marker === 0xd9 || marker === 0x01 || (marker >= 0xd0 && marker <= 0xd7)) {
+          offset += 2;
+          continue;
+        }
+        if (offset + 4 >= buf.length) break;
+        const segLen = buf.readUInt16BE(offset + 2);
+        if (segLen < 2) break;
+
+        const isSofMarker =
+          (marker >= 0xc0 && marker <= 0xc3) ||
+          (marker >= 0xc5 && marker <= 0xc7) ||
+          (marker >= 0xc9 && marker <= 0xcb) ||
+          (marker >= 0xcd && marker <= 0xcf);
+        if (isSofMarker && offset + 9 <= buf.length) {
+          return {
+            height: buf.readUInt16BE(offset + 5),
+            width: buf.readUInt16BE(offset + 7)
+          };
+        }
+        offset += 2 + segLen;
+      }
+    }
+
+    // 3. WebP (`RIFF....WEBP` container supporting `VP8 `, `VP8L`, and `VP8X` headers).
+    if (
+      buf.length >= 30 &&
+      buf.toString('ascii', 0, 4) === 'RIFF' &&
+      buf.toString('ascii', 8, 12) === 'WEBP'
+    ) {
+      const chunkType = buf.toString('ascii', 12, 16);
+      if (chunkType === 'VP8X' && buf.length >= 30) {
+        return {
+          width: 1 + buf.readUIntLE(24, 3),
+          height: 1 + buf.readUIntLE(27, 3)
+        };
+      }
+      if (chunkType === 'VP8 ' && buf.length >= 30) {
+        return {
+          width: buf.readUInt16LE(26) & 0x3fff,
+          height: buf.readUInt16LE(28) & 0x3fff
+        };
+      }
+      if (chunkType === 'VP8L' && buf.length >= 25) {
+        const bits = buf.readUInt32LE(21);
+        return {
+          width: (bits & 0x3fff) + 1,
+          height: ((bits >> 14) & 0x3fff) + 1
+        };
+      }
+    }
+
+    // 4. SVG: Inspect `viewBox="minX minY width height"` or numeric `width`/`height` attributes.
+    if (ext === '.svg') {
+      const svgText = buf.toString('utf8');
+      const vbMatch = svgText.match(/viewBox=["']\s*[-\d.]+\s+[-\d.]+\s+([\d.]+)\s+([\d.]+)\s*["']/i);
+      if (vbMatch) {
+        return {
+          width: Math.round(Number(vbMatch[1])) || 800,
+          height: Math.round(Number(vbMatch[2])) || 600
+        };
+      }
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+/**
+ * Normalizes a dispatch image item (`string` URL or `{ url, alt, caption, href }`),
+ * enforces the immutable September 11, 2001 zero-images guardrail, verifies that
+ * any `https://assets.raggiesoft.com/...` image exists on disk when `raggiesoft-assets`
+ * is present locally, and measures its pixel dimensions and orientation.
+ */
+function normalizeDispatchImage(rawItem, fallbackAlt, entryIsoTimestamp, filePath) {
+  const itemObj =
+    typeof rawItem === 'string'
+      ? { url: rawItem }
+      : rawItem && typeof rawItem === 'object'
+        ? rawItem
+        : null;
+  if (!itemObj || !itemObj.url) {
+    return null;
+  }
+
+  let url = String(itemObj.url).trim();
+  // Automatically upgrade workspace-relative `raggiesoft-assets/...` paths to our public CDN origin.
+  if (url.startsWith('raggiesoft-assets/')) {
+    url = `${CDN_ORIGIN}/${url.slice('raggiesoft-assets/'.length)}`;
+  } else if (url.startsWith('/raggiesoft-assets/')) {
+    url = `${CDN_ORIGIN}/${url.slice('/raggiesoft-assets/'.length)}`;
+  }
+
+  if (!/^https?:\/\//i.test(url) && !url.startsWith('/')) {
+    throw new Error(
+      `Invalid image URL "${url}" in ${path.basename(filePath)} — expected https://... or root-relative /... path.`
+    );
+  }
+
+  // Enforce the workspace-wide Immutable 2001-09-11 Zero-Images Fatal Rule.
+  const sept11Check = `${entryIsoTimestamp} ${url} ${itemObj.alt || ''} ${itemObj.caption || ''}`;
+  if (/2001-09-11|20010911|september\s+11,?\s+2001/i.test(sept11Check)) {
+    throw new Error(
+      `FATAL [2001-09-11 Zero-Images Rule]: Images are strictly prohibited on September 11, 2001 content (${path.basename(filePath)}).`
+    );
+  }
+
+  const caption = String(itemObj.caption || '').trim();
+  const alt = String(itemObj.alt || caption || fallbackAlt || 'RaggieSoft Studio dispatch artwork').trim();
+  const href = itemObj.href ? String(itemObj.href).trim() : '';
+
+  let localPath = '';
+  let width = Number(itemObj.width) || 0;
+  let height = Number(itemObj.height) || 0;
+
+  if (url.startsWith(`${CDN_ORIGIN}/`) && fs.existsSync(assetsRoot)) {
+    const relAsset = decodeURIComponent(url.slice(`${CDN_ORIGIN}/`.length).split('?')[0]);
+    const candidateLocal = path.join(assetsRoot, relAsset);
+    if (!fs.existsSync(candidateLocal)) {
+      throw new Error(
+        `Missing CDN image on disk for ${path.basename(filePath)}: "${url}" (expected at ${candidateLocal}).`
+      );
+    }
+    localPath = candidateLocal;
+    if (!width || !height) {
+      const dims = readImageDimensions(candidateLocal);
+      if (dims) {
+        width = dims.width;
+        height = dims.height;
+      }
+    }
+  }
+
+  let orientation = 'landscape';
+  if (width > 0 && height > 0) {
+    if (height > width * 1.05) {
+      orientation = 'portrait';
+    } else if (Math.abs(width - height) <= Math.max(width, height) * 0.08) {
+      orientation = 'square';
+    }
+  }
+
+  return {
+    url,
+    alt,
+    caption,
+    href,
+    localPath,
+    width: width || 1280,
+    height: height || 720,
+    orientation
+  };
+}
+
 function collectMarkdownFiles(dir) {
   if (!fs.existsSync(dir)) {
     return [];
@@ -209,22 +409,36 @@ function parseEntryMarkdown(filePath) {
     title: '',
     summary: '',
     byline: 'Hallie Sutton & Jonah Holbrook',
+    image: '',
+    image_alt: '',
+    image_caption: '',
+    image_href: '',
     areas: [],
-    links: []
+    links: [],
+    images: []
   };
 
   let currentListKey = null;
   let pendingLink = null;
+  let pendingImage = null;
+
+  function flushPendingItems() {
+    if (pendingLink && pendingLink.label && pendingLink.url) {
+      meta.links.push(pendingLink);
+    }
+    pendingLink = null;
+    if (pendingImage && pendingImage.url) {
+      meta.images.push(pendingImage);
+    }
+    pendingImage = null;
+  }
 
   for (const line of yamlLines) {
     if (!line.trim() || line.trim().startsWith('#')) continue;
 
     const topMatch = line.match(/^([a-zA-Z0-9_]+):\s*(.*)$/);
     if (topMatch) {
-      if (pendingLink && pendingLink.label && pendingLink.url) {
-        meta.links.push(pendingLink);
-        pendingLink = null;
-      }
+      flushPendingItems();
       const key = topMatch[1];
       const rest = topMatch[2].trim();
 
@@ -234,6 +448,10 @@ function parseEntryMarkdown(filePath) {
       }
       if (key === 'links' && !rest) {
         currentListKey = 'links';
+        continue;
+      }
+      if (key === 'images' && !rest) {
+        currentListKey = 'images';
         continue;
       }
       if (key === 'areas' && rest.startsWith('[') && rest.endsWith(']')) {
@@ -269,11 +487,41 @@ function parseEntryMarkdown(filePath) {
       if (linkProp && pendingLink) {
         pendingLink[linkProp[1]] = unquoteYaml(linkProp[2]);
       }
+    } else if (currentListKey === 'images') {
+      const imgObjStart = line.match(/^\s*-\s+([a-zA-Z0-9_]+):\s*(.+)$/);
+      if (imgObjStart) {
+        if (pendingImage && pendingImage.url) {
+          meta.images.push(pendingImage);
+        }
+        pendingImage = { [imgObjStart[1]]: unquoteYaml(imgObjStart[2]) };
+        continue;
+      }
+      const imgScalar = line.match(/^\s*-\s+(.+)$/);
+      if (imgScalar && !imgObjStart) {
+        if (pendingImage && pendingImage.url) {
+          meta.images.push(pendingImage);
+          pendingImage = null;
+        }
+        meta.images.push({ url: unquoteYaml(imgScalar[1]) });
+        continue;
+      }
+      const imgProp = line.match(/^\s+([a-zA-Z0-9_]+):\s*(.+)$/);
+      if (imgProp && pendingImage) {
+        pendingImage[imgProp[1]] = unquoteYaml(imgProp[2]);
+      }
     }
   }
 
-  if (pendingLink && pendingLink.label && pendingLink.url) {
-    meta.links.push(pendingLink);
+  flushPendingItems();
+
+  // Support singular `image:` frontmatter shorthand alongside `images:` arrays.
+  if (meta.image) {
+    meta.images.unshift({
+      url: meta.image,
+      alt: meta.image_alt || '',
+      caption: meta.image_caption || '',
+      href: meta.image_href || ''
+    });
   }
 
   if (!meta.slug) {
@@ -296,7 +544,18 @@ function parseEntryMarkdown(filePath) {
     meta.areas = ['Websites'];
   }
 
-  const combinedText = `${meta.title}\n${meta.summary}\n${bodyMarkdown}`;
+  const normalizedImages = meta.images
+    .map((img) => normalizeDispatchImage(img, meta.title, meta.timestamp, filePath))
+    .filter(Boolean);
+
+  // Strip raw `(https://...)` URL targets before consumer-prose scanning so file paths
+  // never trigger false positives, while checking 100% of titles, summaries, prose, alt text, and captions!
+  const proseWithoutRawUrls = bodyMarkdown.replace(
+    /(!?\[[^\]]*\])\((?:https?:\/\/[^\s)"]+|\/[^\s)"]*)(?:\s+"([^"]*)")?\)/g,
+    (_, bracketPart, titleCaption) => `${bracketPart} ${titleCaption || ''}`
+  );
+  const imageTextBlob = normalizedImages.map((img) => `${img.alt}\n${img.caption}`).join('\n');
+  const combinedText = `${meta.title}\n${meta.summary}\n${proseWithoutRawUrls}\n${imageTextBlob}`;
   const jargonHit = combinedText.match(BANNED_CONSUMER_JARGON_REGEX);
   if (jargonHit) {
     throw new Error(
@@ -325,17 +584,23 @@ function parseEntryMarkdown(filePath) {
     filePath,
     epochMs,
     ...meta,
+    images: normalizedImages,
     ...formatEasternTimestamp(meta.timestamp),
     bodyMarkdown,
-    bodyHtml: renderMarkdownToHtml(bodyMarkdown)
+    bodyHtml: renderMarkdownToHtml(bodyMarkdown, meta.title, meta.timestamp, filePath, meta.slug)
   };
 }
 
 // ----------------------------------------------------------------------------
-// 4. SAFE INLINE & BLOCK MARKDOWN-TO-HTML RENDERER
+// 4. SAFE INLINE & BLOCK MARKDOWN-TO-HTML RENDERER (WITH INLINE PLATES)
 // ----------------------------------------------------------------------------
 function renderInlineMarkdown(text) {
   let safe = escapeHtml(text);
+  // Render inline Markdown images `![alt](url)` BEFORE `[label](url)` links so `!` never leaks!
+  safe = safe.replace(
+    /!\[([^\]]*)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g,
+    (_, alt, src) => `<img class="dispatch-inline-img" src="${src}" alt="${alt}" loading="lazy" decoding="async" />`
+  );
   safe = safe.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g, (_, label, href) => {
     return `<a href="${href}">${label}</a>`;
   });
@@ -344,12 +609,19 @@ function renderInlineMarkdown(text) {
   return safe;
 }
 
-function renderMarkdownToHtml(markdown) {
+function renderMarkdownToHtml(
+  markdown,
+  fallbackAlt = '',
+  entryIsoTimestamp = '',
+  filePath = '',
+  entrySlug = 'inline'
+) {
   const lines = markdown.split('\n');
   const blocks = [];
   let paragraphBuf = [];
   let listBuf = [];
   let quoteBuf = [];
+  let inlineImgIndex = 0;
 
   function flushParagraph() {
     if (paragraphBuf.length > 0) {
@@ -379,6 +651,60 @@ function renderMarkdownToHtml(markdown) {
       flushParagraph();
       flushList();
       flushQuote();
+      continue;
+    }
+
+    // Standalone Markdown image block: `![Accessible alt text](https://... "Optional visible caption")`
+    const blockImgMatch = line.match(
+      /^!\[([^\]]*)\]\((https?:\/\/[^\s)"]+|\/[^\s)"]*)(?:\s+"([^"]*)")?\)$/
+    );
+    if (blockImgMatch) {
+      flushParagraph();
+      flushList();
+      flushQuote();
+      const imgInfo = normalizeDispatchImage(
+        {
+          url: blockImgMatch[2],
+          alt: blockImgMatch[1],
+          caption: blockImgMatch[3] || ''
+        },
+        fallbackAlt,
+        entryIsoTimestamp,
+        filePath
+      );
+      if (imgInfo) {
+        const captionHtml = imgInfo.caption
+          ? `<figcaption class="dispatch-figcaption">${renderInlineMarkdown(imgInfo.caption)}</figcaption>`
+          : '';
+        blocks.push(
+          `<figure class="dispatch-figure dispatch-inline-figure dispatch-figure--${imgInfo.orientation}">
+            <button
+              type="button"
+              class="dispatch-lightbox-trigger"
+              data-lightbox-open
+              data-lightbox-group="inline-${escapeHtml(entrySlug)}"
+              data-lightbox-index="${inlineImgIndex++}"
+              data-lightbox-src="${escapeHtml(imgInfo.url)}"
+              data-lightbox-alt="${escapeHtml(imgInfo.alt)}"
+              data-lightbox-caption="${escapeHtml(imgInfo.caption || imgInfo.alt)}"
+              data-lightbox-width="${imgInfo.width}"
+              data-lightbox-height="${imgInfo.height}"
+              aria-label="Enlarge illustration: ${escapeHtml(clampMetaText(imgInfo.caption || imgInfo.alt, 90))}"
+            >
+              <img
+                src="${escapeHtml(imgInfo.url)}"
+                width="${imgInfo.width}"
+                height="${imgInfo.height}"
+                alt="${escapeHtml(imgInfo.alt)}"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="dispatch-zoom-pill" aria-hidden="true">Expand Plate</span>
+            </button>
+            ${captionHtml}
+          </figure>`
+        );
+      }
       continue;
     }
 
@@ -637,6 +963,46 @@ function renderDocumentShell({
     </div>
   </footer>
 
+  <dialog
+    id="dispatch-lightbox"
+    class="dispatch-lightbox"
+    aria-labelledby="dispatch-lightbox-caption"
+  >
+    <div class="dispatch-lightbox-frame">
+      <div class="dispatch-lightbox-topbar">
+        <span id="dispatch-lightbox-counter" class="dispatch-lightbox-counter">Plate 1 of 1</span>
+        <button
+          id="dispatch-lightbox-close"
+          type="button"
+          class="dispatch-lightbox-close"
+          aria-label="Close enlarged illustration"
+        >
+          Close &times;
+        </button>
+      </div>
+      <div class="dispatch-lightbox-stage">
+        <button
+          id="dispatch-lightbox-prev"
+          type="button"
+          class="dispatch-lightbox-nav hidden"
+          aria-label="Previous illustration in this dispatch"
+        >
+          &larr;
+        </button>
+        <img id="dispatch-lightbox-img" class="dispatch-lightbox-img" src="" alt="" />
+        <button
+          id="dispatch-lightbox-next"
+          type="button"
+          class="dispatch-lightbox-nav hidden"
+          aria-label="Next illustration in this dispatch"
+        >
+          &rarr;
+        </button>
+      </div>
+      <p id="dispatch-lightbox-caption" class="dispatch-lightbox-caption"></p>
+    </div>
+  </dialog>
+
   <script src="${escapeHtml(jsHref)}" defer></script>
   <script src="${CDN_ORIGIN}/common/js/raggiesoft-network.js?v=${NETWORK_ASSET_VERSION}" defer></script>
 </body>
@@ -645,11 +1011,109 @@ function renderDocumentShell({
 }
 
 // ----------------------------------------------------------------------------
-// 7. INDIVIDUAL DISPATCH CARD & PAGE TEMPLATES
+// 7. INDIVIDUAL DISPATCH CARD, MEDIA GALLERY, & PAGE TEMPLATES
 // ----------------------------------------------------------------------------
+/**
+ * Renders optional frontmatter `images:` as a museum-style single plate or
+ * multi-plate gallery inside a Dispatch card. When no images are provided on
+ * a dispatch, returns `''` so text-only updates stay crisp and compact.
+ */
+function renderDispatchMediaHtml(entry, eagerFirstImage = false) {
+  if (!Array.isArray(entry.images) || entry.images.length === 0) {
+    return '';
+  }
+
+  const count = entry.images.length;
+  const layoutClass =
+    count === 1
+      ? 'dispatch-media--single'
+      : `dispatch-media--gallery dispatch-media--count-${Math.min(count, 4)}`;
+  const groupAttrs =
+    count > 1
+      ? ` role="group" aria-label="Dispatch artwork gallery (${count} plates)"`
+      : '';
+
+  const figuresHtml = entry.images
+    .map((img, idx) => {
+      const isLeadFeatured = count === 3 && idx === 0;
+      const figClasses = [
+        'dispatch-figure',
+        `dispatch-figure--${img.orientation}`,
+        isLeadFeatured ? 'dispatch-figure--lead' : ''
+      ]
+        .filter(Boolean)
+        .join(' ');
+
+      const loadingMode = eagerFirstImage && idx === 0 ? 'eager' : 'lazy';
+      const zoomLabel =
+        count > 1 ? `Plate ${idx + 1} of ${count} · Expand` : 'Expand Plate';
+      const captionInner = img.caption ? renderInlineMarkdown(img.caption) : '';
+      const hrefLinkHtml = img.href
+        ? ` <a class="dispatch-figcaption-link" href="${escapeHtml(img.href)}">Open Scene &rarr;</a>`
+        : '';
+      const figcaptionHtml =
+        captionInner || hrefLinkHtml
+          ? `<figcaption class="dispatch-figcaption">${captionInner}${hrefLinkHtml}</figcaption>`
+          : '';
+
+      return `<figure class="${figClasses}">
+          <button
+            type="button"
+            class="dispatch-lightbox-trigger"
+            data-lightbox-open
+            data-lightbox-group="update-${entry.number}"
+            data-lightbox-index="${idx}"
+            data-lightbox-src="${escapeHtml(img.url)}"
+            data-lightbox-alt="${escapeHtml(img.alt)}"
+            data-lightbox-caption="${escapeHtml(img.caption || img.alt)}"
+            data-lightbox-width="${img.width}"
+            data-lightbox-height="${img.height}"
+            aria-label="Enlarge plate ${idx + 1} of ${count}: ${escapeHtml(clampMetaText(img.caption || img.alt, 90))}"
+          >
+            <img
+              src="${escapeHtml(img.url)}"
+              width="${img.width}"
+              height="${img.height}"
+              alt="${escapeHtml(img.alt)}"
+              loading="${loadingMode}"
+              decoding="async"
+            />
+            <span class="dispatch-zoom-pill" aria-hidden="true">${escapeHtml(zoomLabel)}</span>
+          </button>
+          ${figcaptionHtml}
+        </figure>`;
+    })
+    .join('\n        ');
+
+  return `<div class="dispatch-media ${layoutClass}"${groupAttrs}>
+        ${figuresHtml}
+      </div>`;
+}
+
+/**
+ * Renders static `<figure>` plates for Atom XML and JSON Feed readers (where
+ * interactive `<button>`/`<dialog>` lightboxes do not execute).
+ */
+function renderFeedMediaHtml(entry) {
+  if (!Array.isArray(entry.images) || entry.images.length === 0) {
+    return '';
+  }
+  const figures = entry.images
+    .map((img) => {
+      const cap = img.caption ? `<figcaption>${renderInlineMarkdown(img.caption)}</figcaption>` : '';
+      return `<figure><img src="${escapeHtml(img.url)}" width="${img.width}" height="${img.height}" alt="${escapeHtml(img.alt)}" />${cap}</figure>`;
+    })
+    .join('\n');
+  return `${figures}\n`;
+}
+
 function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
   const isLatest = entry.number === totalCount;
   const latestBadgeHtml = isLatest ? `<span class="latest-pill">Newest Dispatch</span>` : '';
+  const plateCountBadgeHtml =
+    entry.images.length > 0
+      ? `<span class="plate-count-pill">${entry.images.length} ${entry.images.length === 1 ? 'Plate' : 'Plates'}</span>`
+      : '';
   const areasPipe = entry.areas.join('|');
   const searchBlob = [
     `#${entry.number}`,
@@ -658,12 +1122,15 @@ function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
     entry.summary,
     entry.areas.join(' '),
     entry.fullLabel,
-    entry.bodyMarkdown
+    entry.bodyMarkdown,
+    ...entry.images.map((img) => `${img.alt} ${img.caption}`)
   ].join(' ');
 
   const areaTagsHtml = entry.areas
     .map((area) => `<span class="area-tag">${escapeHtml(area)}</span>`)
     .join('');
+
+  const mediaHtml = renderDispatchMediaHtml(entry, isPermalinkPage || isLatest);
 
   const linksHtml =
     entry.links.length > 0
@@ -698,6 +1165,7 @@ function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
       <div class="dispatch-meta-top">
         <span class="update-number-badge">Update #${entry.number}</span>
         ${latestBadgeHtml}
+        ${plateCountBadgeHtml}
         <time class="dispatch-timestamp" datetime="${escapeHtml(entry.timestamp)}">${escapeHtml(entry.fullLabel)}</time>
       </div>
       ${headingHtml}
@@ -705,6 +1173,7 @@ function renderDispatchCard(entry, totalCount, isPermalinkPage = false) {
       <div class="dispatch-areas" aria-label="Updated areas">
         ${areaTagsHtml}
       </div>
+      ${mediaHtml}
       <div class="dispatch-prose">
         ${entry.bodyHtml}
       </div>
@@ -892,17 +1361,32 @@ function buildAboutMainHtml(totalCount) {
 
 function buildArchiveMainHtml(newestFirst) {
   const rowsHtml = newestFirst
-    .map(
-      (entry) => `<tr>
+    .map((entry) => {
+      const thumbHtml =
+        entry.images.length > 0
+          ? `<a class="ledger-thumb-link" href="/entry/${escapeHtml(entry.slug)}" tabindex="-1" aria-hidden="true">
+                <img class="ledger-thumb-img" src="${escapeHtml(entry.images[0].url)}" width="96" height="54" alt="" loading="lazy" decoding="async" />
+              </a>`
+          : '';
+      const platesNote =
+        entry.images.length > 0
+          ? ` <span class="plate-count-pill">${entry.images.length} ${entry.images.length === 1 ? 'Plate' : 'Plates'}</span>`
+          : '';
+      return `<tr>
             <td><span class="update-number-badge">#${entry.number}</span></td>
             <td><time datetime="${escapeHtml(entry.timestamp)}">${escapeHtml(entry.compactLabel)}</time></td>
             <td>
-              <strong><a href="/entry/${escapeHtml(entry.slug)}">${escapeHtml(entry.title)}</a></strong>
-              <div class="stat-sub">${escapeHtml(entry.summary)}</div>
+              <div class="ledger-entry-cell">
+                ${thumbHtml}
+                <div>
+                  <strong><a href="/entry/${escapeHtml(entry.slug)}">${escapeHtml(entry.title)}</a></strong>${platesNote}
+                  <div class="stat-sub">${escapeHtml(entry.summary)}</div>
+                </div>
+              </div>
             </td>
             <td>${entry.areas.map((a) => `<span class="area-tag">${escapeHtml(a)}</span>`).join(' ')}</td>
-          </tr>`
-    )
+          </tr>`;
+    })
     .join('\n          ');
 
   return `<section class="story-section" aria-labelledby="archive-heading">
@@ -999,7 +1483,7 @@ function buildAtomFeedXml(newestFirst) {
       <name>${escapeXml(entry.byline)}</name>
     </author>
     <summary>${escapeXml(entry.summary || entry.title)}</summary>
-    <content type="html">${escapeXml(entry.bodyHtml)}</content>
+    <content type="html">${escapeXml(`${renderFeedMediaHtml(entry)}${entry.bodyHtml}`)}</content>
   </entry>`;
     })
     .join('\n');
@@ -1027,15 +1511,21 @@ function buildJsonFeed(newestFirst) {
       'Read-only, reverse-chronological studio release dispatches curated from Cloudbrook Hollow, Vaeloria by maternal cousins Hallie Sutton & Jonah Holbrook.',
     language: 'en-US',
     authors: [{ name: 'Hallie Sutton & Jonah Holbrook', url: `${SITE_ORIGIN}/about` }],
-    items: newestFirst.map((entry) => ({
-      id: `${SITE_ORIGIN}/entry/${entry.slug}`,
-      url: `${SITE_ORIGIN}/entry/${entry.slug}`,
-      title: `Update #${entry.number}: ${entry.title}`,
-      summary: entry.summary || entry.title,
-      content_html: entry.bodyHtml,
-      date_published: entry.timestamp,
-      tags: entry.areas
-    }))
+    items: newestFirst.map((entry) => {
+      const item = {
+        id: `${SITE_ORIGIN}/entry/${entry.slug}`,
+        url: `${SITE_ORIGIN}/entry/${entry.slug}`,
+        title: `Update #${entry.number}: ${entry.title}`,
+        summary: entry.summary || entry.title,
+        content_html: `${renderFeedMediaHtml(entry)}${entry.bodyHtml}`,
+        date_published: entry.timestamp,
+        tags: entry.areas
+      };
+      if (entry.images.length > 0) {
+        item.image = entry.images[0].url;
+      }
+      return item;
+    })
   };
 }
 
@@ -1134,7 +1624,10 @@ function runBuild() {
       title: entry.title,
       subtitle: entry.fullLabel,
       areas: entry.areas,
-      photo: 'desk'
+      photo: 'desk',
+      customPhotoPath:
+        entry.images.find((img) => img.localPath && !img.localPath.toLowerCase().endsWith('.svg'))
+          ?.localPath || ''
     }))
   ];
   const hasCustomOgCards = ensureOpenGraphCards(ogManifest);
@@ -1256,7 +1749,7 @@ function runBuild() {
           '@context': 'https://schema.org',
           '@type': 'BlogPosting',
           headline: `Update #${entry.number}: ${entry.title}`,
-          image: [entryOgUrl],
+          image: [entryOgUrl, ...entry.images.map((img) => img.url)],
           datePublished: entry.timestamp,
           dateModified: entry.timestamp,
           url: `${SITE_ORIGIN}${entryPath}`,
@@ -1311,7 +1804,15 @@ function runBuild() {
           summary: newestFirst[0].summary,
           timestamp: newestFirst[0].timestamp,
           formattedEastern: newestFirst[0].compactLabel,
-          url: `${SITE_ORIGIN}/entry/${newestFirst[0].slug}`
+          url: `${SITE_ORIGIN}/entry/${newestFirst[0].slug}`,
+          image: newestFirst[0].images[0]?.url || null,
+          images: newestFirst[0].images.map(({ url, alt, caption, width, height }) => ({
+            url,
+            alt,
+            caption,
+            width,
+            height
+          }))
         }
       },
       null,

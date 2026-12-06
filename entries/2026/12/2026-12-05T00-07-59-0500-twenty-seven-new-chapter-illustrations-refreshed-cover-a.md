@@ -6,6 +6,16 @@ summary: "From Cloudbrook Hollow, Hallie and Jonah welcome refreshed cover art, 
 areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/library-hero/nichole.jpg"
+    alt: "Widescreen cover artwork for Nichole celebrating fraternal twins Nichole and Patrick Bennett."
+    caption: "Refreshed widescreen library artwork celebrating fraternal twins Nichole and Patrick Bennett."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c002-p001-project-alpha-keyboard.jpg"
+    alt: "Ten-year-old Patrick wires his handmade black cutting-board Travel Keyboard beside Nichole at the workbench."
+    caption: "Childhood inventions: Patrick's handmade cutting-board Travel Keyboard."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e010-c001-p001-braxton-commencement.jpg"
+    alt: "Nichole and Patrick celebrate side by side in caps and gowns at their joint Braxton commencement."
+    caption: "Crossing the stage together at Braxton commencement."
 links:
   - label: "Read Nichole in Ocean View"
     url: "https://books.raggiesoft.com/nichole"

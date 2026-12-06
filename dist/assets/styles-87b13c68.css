@@ -736,6 +736,21 @@
     letter-spacing: 0.04em;
   }
 
+  /* Subtle pill noting how many visual plates accompany an illustrated dispatch. */
+  .plate-count-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background-color: var(--bg-elevated);
+    color: var(--ink-secondary);
+    border: 1px solid var(--border-strong);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    vertical-align: middle;
+  }
+
   .dispatch-timestamp {
     font-size: 0.88rem;
     font-weight: 600;
@@ -781,6 +796,280 @@
     background-color: var(--bg-elevated);
     color: var(--ink-secondary);
     border: 1px solid var(--border-subtle);
+  }
+
+  /* ==========================================================================
+   * DISPATCH ARTWORK PLATES, MULTI-IMAGE GALLERIES, & INLINE MARKDOWN FIGURES
+   * ==========================================================================
+   * 100-LEVEL RESPONSIVE MEDIA CONCEPTS:
+   *   - Portrait vs. Landscape Framing: Book covers have a tall `2:3` aspect
+   *     ratio, whereas chapter paintings and desktop screenshots are wide `16:9`.
+   *     Forcing `object-fit: cover` on a `2:3` book cover would slice off titles
+   *     and faces! Instead, `.dispatch-figure--portrait` centers the full cover
+   *     with `object-fit: contain` over a soft matted backdrop (`--bg-subtle`).
+   *   - Multi-Plate Grids: 2-plate and 4-plate dispatches arrange into a clean
+   *     two-column grid on tablets/desktops (`>= 640px`), while 3-plate dispatches
+   *     feature a full-width lead showcase plate above two side-by-side plates.
+   */
+  .dispatch-media {
+    margin: 0 0 1.3rem;
+  }
+
+  .dispatch-media--gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+    align-items: stretch;
+  }
+
+  @media (max-width: 639.98px) {
+    .dispatch-media--gallery {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .dispatch-figure {
+    margin: 0;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-elevated);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  @media (min-width: 640px) {
+    .dispatch-figure--lead {
+      grid-column: 1 / -1;
+    }
+  }
+
+  .dispatch-inline-figure {
+    margin: 1.25rem 0;
+  }
+
+  .dispatch-inline-img {
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-subtle);
+    margin: 0.75rem 0;
+  }
+
+  /* Accessible `<button>` wrapper letting keyboard & pointer users open the full-size plate. */
+  .dispatch-lightbox-trigger {
+    appearance: none;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: var(--bg-subtle);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-in;
+    overflow: hidden;
+  }
+
+  .dispatch-lightbox-trigger img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.22s ease;
+  }
+
+  .dispatch-lightbox-trigger:hover img,
+  .dispatch-lightbox-trigger:focus-visible img {
+    transform: scale(1.015);
+  }
+
+  /* Keep secondary multi-plate gallery tiles aligned to a consistent 16:9 shelf height. */
+  .dispatch-media--gallery .dispatch-figure:not(.dispatch-figure--lead) .dispatch-lightbox-trigger img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  /* Never crop heads or typography on tall `2:3` portrait book covers or square emblems! */
+  .dispatch-figure--portrait .dispatch-lightbox-trigger,
+  .dispatch-figure--square .dispatch-lightbox-trigger {
+    padding: 0.85rem;
+    background: radial-gradient(circle at 50% 35%, var(--bg-elevated), var(--bg-subtle));
+  }
+
+  .dispatch-figure--portrait .dispatch-lightbox-trigger img,
+  .dispatch-media--gallery .dispatch-figure--portrait:not(.dispatch-figure--lead) .dispatch-lightbox-trigger img {
+    width: auto;
+    max-width: 100%;
+    max-height: 25rem;
+    aspect-ratio: auto;
+    object-fit: contain;
+    border-radius: 6px;
+    box-shadow: 0 8px 22px -8px rgba(0, 0, 0, 0.38);
+  }
+
+  .dispatch-media--gallery .dispatch-figure--portrait:not(.dispatch-figure--lead) .dispatch-lightbox-trigger {
+    min-height: 13.5rem;
+  }
+
+  .dispatch-media--gallery .dispatch-figure--portrait:not(.dispatch-figure--lead) .dispatch-lightbox-trigger img {
+    max-height: 14.5rem;
+  }
+
+  .dispatch-zoom-pill {
+    position: absolute;
+    right: 0.65rem;
+    bottom: 0.65rem;
+    padding: 0.24rem 0.62rem;
+    border-radius: 999px;
+    background-color: rgba(12, 41, 38, 0.86);
+    color: #fef3c7;
+    border: 1px solid rgba(251, 191, 36, 0.55);
+    font-family: var(--font-sans);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    pointer-events: none;
+  }
+
+  .dispatch-figcaption {
+    padding: 0.68rem 0.92rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--ink-secondary);
+    border-top: 1px solid var(--border-subtle);
+    background-color: var(--bg-elevated);
+    flex: 1 1 auto;
+  }
+
+  .dispatch-figcaption-link {
+    display: inline-block;
+    margin-left: 0.35rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  /* Native HTML `<dialog>` Full-Resolution Plate Lightbox */
+  .dispatch-lightbox {
+    border: 1px solid #3d5a62;
+    border-radius: var(--radius-lg);
+    padding: 0;
+    margin: auto;
+    max-width: min(95vw, 78rem);
+    max-height: 92vh;
+    width: fit-content;
+    background-color: #0d1618;
+    color: #f5f2eb;
+    box-shadow: 0 25px 60px -12px rgba(0, 0, 0, 0.75);
+  }
+
+  .dispatch-lightbox::backdrop {
+    background-color: rgba(8, 16, 18, 0.86);
+    backdrop-filter: blur(4px);
+  }
+
+  .dispatch-lightbox-frame {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: clamp(0.85rem, 2vw, 1.25rem);
+    max-height: 91vh;
+  }
+
+  .dispatch-lightbox-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .dispatch-lightbox-counter {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #fbbf24;
+  }
+
+  .dispatch-lightbox-close {
+    appearance: none;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #f8fafc;
+    font-family: inherit;
+    font-size: 0.88rem;
+    font-weight: 700;
+    padding: 0.45rem 0.9rem;
+    min-height: 2.75rem;
+    min-width: 2.75rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+  }
+
+  .dispatch-lightbox-close:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+  }
+
+  .dispatch-lightbox-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    min-height: 12rem;
+  }
+
+  .dispatch-lightbox-img {
+    max-width: min(88vw, 70rem);
+    max-height: 70vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: var(--radius-sm);
+    background-color: #081012;
+  }
+
+  .dispatch-lightbox-nav {
+    appearance: none;
+    border: 1px solid rgba(251, 191, 36, 0.55);
+    background-color: rgba(12, 53, 48, 0.92);
+    color: #fef3c7;
+    font-family: inherit;
+    font-size: 1.25rem;
+    font-weight: 800;
+    width: 2.85rem;
+    height: 2.85rem;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .dispatch-lightbox-nav:hover {
+    background-color: #145950;
+  }
+
+  @media (max-width: 639.98px) {
+    .dispatch-lightbox-stage {
+      flex-wrap: wrap;
+    }
+    .dispatch-lightbox-img {
+      max-width: 88vw;
+      max-height: 62vh;
+      order: -1;
+      width: 100%;
+    }
+  }
+
+  .dispatch-lightbox-caption {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: #e2e8f0;
+    max-width: 66rem;
+    text-align: center;
+    align-self: center;
   }
 
   .dispatch-prose {
@@ -926,6 +1215,34 @@
     color: var(--ink-secondary);
   }
 
+  .ledger-entry-cell {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+
+  .ledger-thumb-link {
+    flex-shrink: 0;
+    display: block;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-subtle);
+  }
+
+  .ledger-thumb-img {
+    width: 6rem;
+    height: 3.375rem;
+    object-fit: cover;
+    display: block;
+  }
+
+  @media (max-width: 560px) {
+    .ledger-thumb-link {
+      display: none;
+    }
+  }
+
   .empty-state {
     text-align: center;
     padding: 2.5rem 1.5rem;
@@ -980,6 +1297,8 @@
   /* Windows High-Contrast Mode maps borders and active states to OS system colors. */
   @media (forced-colors: active) {
     .dispatch-card,
+    .dispatch-figure,
+    .dispatch-lightbox,
     .hero-panel,
     .filter-toolbar,
     .stat-tile,

@@ -7,6 +7,13 @@ areas:
   - "Books & Crossroads"
   - "Websites"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/orchard-light/e001-c001-p001-orchard-district-homecoming.jpg"
+    alt: "Handcrafted stop-motion miniature scene of Alex Miller, Chloé Mason, and Megan Carter arriving at their sunlit Blossom Crescent home overlooking apple blossoms in The Orchard District."
+    caption: "Orchard Light opens on The Great Beyond shelf with eleven handcrafted stop-motion miniature illustrations."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_beat5_three_way_reunion_hug.jpg"
+    alt: "Inside the stained-glass Main Lobby of Grand Concourse Zero, Alex, Chloé, and Megan share a joyous three-way reunion embrace."
+    caption: "Reunion inside Grand Concourse Zero before boarding the Orchard streetcar."
 links:
   - label: "Read Orchard Light"
     url: "https://books.raggiesoft.com/orchard-light"

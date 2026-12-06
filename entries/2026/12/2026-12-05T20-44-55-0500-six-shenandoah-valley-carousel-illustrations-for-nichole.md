@@ -6,6 +6,16 @@ summary: "Added six 16:9 chapter carousel illustrations and signpost card artwor
 areas:
   - "Books"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-svu-bluestone-quad.jpg"
+    alt: "Nichole and Patrick roll effortlessly across Shenandoah Valley University's level limestone-and-bluestone quad alongside Aunt Sherry beneath Massanutten Mountain."
+    caption: "Touring Shenandoah Valley University's level bluestone quad beneath Massanutten Mountain."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/shenandoah-e008-c001-p001-barnaby-sage-study.jpg"
+    alt: "Inside the sunlit sage-green oak study of the West Pasture Wing, Nichole works at her desk with Barnaby nearby while Patrick solders their haptic wristband."
+    caption: "Barnaby's sunlit sage-green oak study inside the West Pasture Wing."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/shenandoah-e008-c001-p001-apple-tree-graduation.jpg"
+    alt: "Wearing commencement caps and gowns under the farmhouse apple trees, Nichole and Patrick feed twenty-two-year-old guard donkey Otis a crisp Gala apple."
+    caption: "Graduation afternoon under the farmhouse apple trees with twenty-two-year-old Otis."
 links:
   - label: "Start Shenandoah Route at Sherry's Table"
     url: "https://books.raggiesoft.com/nichole/college-tours/the-institution/part-4-the-morning-report-sherry-s-table"

@@ -6,6 +6,13 @@ summary: "From Cloudbrook Hollow, Hallie and Jonah welcome two new winter 1996 B
 areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b003/blizzard_first_embrace_since_august_1996.jpg"
+    alt: "By crackling hearthlight during the January 6, 1996 blizzard, ten-year-old Michael and eight-year-old Rachel share a gentle two-armed sibling hug under their royal-blue fleece throw and patchwork quilt while Baby and one-eyed Archie watch."
+    caption: "January 6, 1996: Bear and Bug's first embrace since August during the Blizzard of '96."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b003/keeping_base_camp_stairs_1996.jpg"
+    alt: "Ten-year-old Michael and eight-year-old Rachel hold hands at the bottom newel post of the stairs while their parents carry Michael's starry lamp and wooden supply caddy downstairs to keep Base Camp open in the living room."
+    caption: "January 26, 1996: Thirteen Steps & Keeping Base Camp."
 links:
   - label: "View The First Embrace Since August"
     url: "https://books.raggiesoft.com/rachel/base-camp/the-blizzard-of-96-the-ultimate-cuddle-saturday-january-6-1996/part-2-the-first-embrace-since-august"

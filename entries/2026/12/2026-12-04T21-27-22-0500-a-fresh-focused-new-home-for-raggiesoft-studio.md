@@ -7,6 +7,10 @@ areas:
   - "Websites"
   - "Desktop Apps"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-studio/keyart/keyart-raggiesoft-studio-suite.jpg"
+    alt: "RaggieSoft Studio family showcase artwork presenting the desktop authoring workstations side by side."
+    caption: "The redesigned RaggieSoft Studio portal showcasing our desktop authoring family."
 links:
   - label: "Visit RaggieSoft Studio"
     url: "https://raggiesoftstudio.com"

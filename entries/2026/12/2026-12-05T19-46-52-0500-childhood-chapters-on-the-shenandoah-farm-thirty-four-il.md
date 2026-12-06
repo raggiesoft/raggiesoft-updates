@@ -6,6 +6,13 @@ summary: "From Cloudbrook Hollow, Hallie and Jonah share two new childhood chapt
 areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c001-p001-childhood-farm-ramp.jpg"
+    alt: "In June 1990 on Aunt Carol and Sherry's Shenandoah Valley farm, five-year-old Patrick pushes Nichole smoothly up the newly built pine porch ramp."
+    caption: "June 1990: Five-year-old Patrick and Nichole testing Aunt Carol and Sherry's newly built pine porch ramp."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e001-c002-p001-maggie-puppies-otis-1993.jpg"
+    alt: "In August 1993 in the sunlit white clover meadow, eight-year-old Nichole holds tiny orange kitten Barnaby while elder sheepdog Maggie guides puppies Buster and Scout beside gray donkey Otis."
+    caption: "August 1993: Elder sheepdog Maggie, puppies Buster and Scout, tiny barn kitten Barnaby, and Otis."
 links:
   - label: "Start Reading Nichole in 1990"
     url: "https://books.raggiesoft.com/nichole/e001/c001/p001"

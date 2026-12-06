@@ -7,6 +7,10 @@ areas:
   - "Books & Crossroads"
   - "Websites"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crossroads/rowan_and_iris_hawthorne_signpost_architects.jpg"
+    alt: "Brother and sister Story Crossroads Architects Rowan and Iris Hawthorne examine branching route signposts together in their warm workshop."
+    caption: "Brother and sister Architects Rowan and Iris Hawthorne opening RaggieSoft Story Crossroads."
 links:
   - label: "Explore Story Crossroads"
     url: "https://crossroads.raggiesoft.com"

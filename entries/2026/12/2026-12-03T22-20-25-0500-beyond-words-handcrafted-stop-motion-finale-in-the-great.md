@@ -6,6 +6,16 @@ summary: "Reimagined the Beyond Words epilogue at Grand Concourse Zero and The O
 areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-greatbeyond/images/departures-promenade-cocoa.jpg"
+    alt: "Handcrafted stop-motion miniature diorama on the District Departures Promenade where reunited travelers clink steaming ceramic mugs of hot chocolate beside the level-boarding Orchard streetcar."
+    caption: "Sharing hot chocolate beside the Orchard streetcar on the District Departures Promenade."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_orchard_district_us_beanie.jpg"
+    alt: "Handcrafted miniature plate for the United States Edition in The Orchard District featuring the playful beanie celebration."
+    caption: "United States ('Beanie') Edition miniature plate."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/orchard-light/2057_great_beyond_orchard_district_canadian_toque.jpg"
+    alt: "Handcrafted miniature plate for the Canadian Edition in The Orchard District celebrating eternal victory for toque."
+    caption: "Canadian ('Toque') Edition miniature plate."
 links:
   - label: "Read the Epilogue on RaggieSoft Books"
     url: "https://books.raggiesoft.com/alex-chloe/the-final-chapter/forever-yours/part-3-epilogue-the-timekeeper-s-ledger"

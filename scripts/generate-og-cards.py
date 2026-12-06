@@ -15,9 +15,11 @@ WHAT THIS FILE IS:
 WHAT INPUTS FEED INTO IT:
   - A JSON manifest passed on `stdin` from `scripts/build.mjs` listing every
     page and Dispatch card (`slug`, `badge`, `title`, `subtitle`, `areas`,
-    and `photo` choice: `'desk'` or `'quilt'`).
+    `photo` choice `'desk'` or `'quilt'`, and optional `customPhotoPath` when
+    a Dispatch provides its own featured artwork!).
   - Hallie Sutton & Jonah Holbrook's verified baseline photographs inside
-    `raggiesoft-servers/raggiesoft-assets/raggiesoft-updates/images/`.
+    `raggiesoft-servers/raggiesoft-assets/raggiesoft-updates/images/`, plus
+    any featured Dispatch illustration or screenshot inside `raggiesoft-assets/`.
 
 WHAT VISIBLE OUTPUT IT PRODUCES:
   - Writes exact `1200x630` progressive JPEGs (`quality=86`) into
@@ -32,7 +34,7 @@ import json
 import os
 import sys
 import textwrap
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 
 # ----------------------------------------------------------------------------
@@ -90,31 +92,76 @@ def center_crop_resize(img, target_w, target_h):
     return resized.crop((left, top, left + target_w, top + target_h))
 
 
-def render_og_card(card, images_dir, og_dir, fonts):
-    """Renders one 1200x630 OpenGraph card JPEG unless already fresh on disk."""
-    out_path = os.path.join(og_dir, f"{card['fileSlug']}.jpg")
+def fit_dispatch_artwork(raw_img, target_w, target_h):
+    """
+    Frames a Dispatch's custom artwork cleanly inside the `(target_w, target_h)`
+    right-hand OpenGraph portrait box:
+      - Portrait / near-square artwork (`w <= h * 1.15`, such as `2:3` book
+        covers) fills the frame via `center_crop_resize`.
+      - Widescreen `16:9` chapter paintings, architectural floor plans, and app
+        screenshots (`w > h * 1.15`) composite the 100% uncropped widescreen
+        plate centered vertically over a softly blurred, darkened ambient
+        backdrop of the same artwork—so edge characters and UI columns are
+        NEVER sliced off!
+    """
+    rgb = raw_img.convert("RGB")
+    src_w, src_h = rgb.size
+    if src_w <= src_h * 1.15:
+        return center_crop_resize(rgb, target_w, target_h)
 
-    # Content-hash fingerprint file avoids re-encoding unchanged JPEGs on repeat builds!
-    sig_str = json.dumps(card, sort_keys=True)
+    # Create a rich darkened ambient backdrop from the artwork itself
+    ambient = center_crop_resize(rgb, target_w, target_h)
+    ambient = ambient.filter(ImageFilter.GaussianBlur(radius=18))
+    ambient = ImageEnhance.Brightness(ambient).enhance(0.38)
+
+    # Scale the full widescreen artwork to `target_w` with zero horizontal cropping
+    plate_h = max(1, min(target_h, int(round(src_h * (target_w / src_w)))))
+    plate = rgb.resize((target_w, plate_h), Image.Resampling.LANCZOS)
+    y_top = (target_h - plate_h) // 2
+
+    ambient.paste(plate, (0, y_top))
+    accent_draw = ImageDraw.Draw(ambient)
+    if y_top > 2:
+        accent_draw.rectangle((0, y_top - 2, target_w, y_top), fill=(245, 182, 66))
+    if y_top + plate_h < target_h - 2:
+        accent_draw.rectangle((0, y_top + plate_h, target_w, y_top + plate_h + 2), fill=(245, 182, 66))
+    return ambient
+
+
+def render_og_card(card, images_dir, og_dir, fonts):
+    """Renders one 1200x630 OpenGraph card JPEG."""
+    out_path = os.path.join(og_dir, f"{card['fileSlug']}.jpg")
     W, H = 1200, 630
 
     # Deep Vaeloria Pine background (`#0C2926`) for >= 8:1 WCAG AAA contrast with cream ink.
     canvas = Image.new("RGB", (W, H), (12, 41, 38))
     draw = ImageDraw.Draw(canvas)
 
-    # Paste right-side Cloudbrook Hollow portrait (`470 x 566` rounded frame).
-    photo_name = (
-        "hallie-jonah-apartment-quilt.jpg"
-        if card.get("photo") == "quilt"
-        else "hallie-jonah-dispatch-desk.jpg"
-    )
-    photo_path = os.path.join(images_dir, photo_name)
+    # Prefer the Dispatch's own primary artwork when given; otherwise fall back to
+    # Hallie & Jonah's Cloudbrook Hollow desk or patchwork-quilt portrait!
+    custom_photo_path = card.get("customPhotoPath") or ""
+    if custom_photo_path and os.path.isfile(custom_photo_path):
+        photo_path = custom_photo_path
+        use_custom_fit = True
+    else:
+        photo_name = (
+            "hallie-jonah-apartment-quilt.jpg"
+            if card.get("photo") == "quilt"
+            else "hallie-jonah-dispatch-desk.jpg"
+        )
+        photo_path = os.path.join(images_dir, photo_name)
+        use_custom_fit = False
+
     if os.path.isfile(photo_path):
         with Image.open(photo_path) as raw_photo:
-            cropped = center_crop_resize(raw_photo.convert("RGB"), 452, 550)
-            # Warm brass border frame behind portrait
+            framed = (
+                fit_dispatch_artwork(raw_photo, 452, 550)
+                if use_custom_fit
+                else center_crop_resize(raw_photo.convert("RGB"), 452, 550)
+            )
+            # Warm brass border frame behind portrait / dispatch plate
             draw.rounded_rectangle((708, 36, 1168, 594), radius=22, fill=(180, 118, 36))
-            canvas.paste(cropped, (712, 40))
+            canvas.paste(framed, (712, 40))
 
     # Subtle decorative top & bottom brass ledger rule on the left column
     draw.rectangle((48, 42, 668, 46), fill=(245, 182, 66))

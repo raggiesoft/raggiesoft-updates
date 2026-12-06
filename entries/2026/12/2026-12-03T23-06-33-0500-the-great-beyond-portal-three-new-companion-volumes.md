@@ -9,6 +9,13 @@ areas:
   - "Backstage"
   - "Desktop Apps"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-greatbeyond/images/main-lobby-cathedral-wide.jpg"
+    alt: "Handcrafted stop-motion miniature panorama of the vaulted stained-glass Main Lobby and circular mahogany Check-In Pavilion inside Grand Concourse Zero."
+    caption: "Grand Concourse Zero's stained-glass Main Lobby and Check-In Pavilion."
+  - url: "https://assets.raggiesoft.com/raggiesoft-greatbeyond/images/harbor-and-hearthwood-quarters.jpg"
+    alt: "Handcrafted stop-motion miniature diorama of the sunlit Harbor Quarter ferry slips alongside bioluminescent Hearthwood boardwalks."
+    caption: "The Harbor Quarter and Hearthwood Star-Moss Glades."
 links:
   - label: "Visit Grand Concourse Zero"
     url: "https://greatbeyond.raggiesoft.com"

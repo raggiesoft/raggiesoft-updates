@@ -7,6 +7,13 @@ areas:
   - "Books & Crossroads"
   - "Backstage & Lore"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/e006-c002-p003-farmhouse-scoop-carry.jpg"
+    alt: "Inside Aunt Sherry's Shenandoah farmhouse after supper, eighteen-year-old Patrick effortlessly cradles Nichole in his arms beside her purple manual wheelchair toward the narrow 1920s powder-room doorway."
+    caption: "Floor Plan I (1990–2003 Visits): Why the 24-inch 1920s under-stair doorway inspired the West Pasture Wing renovation."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-west-pasture-wing.jpg"
+    alt: "At golden-hour sunset on the step-free cedar deck outside the West Pasture Wing's open French doors, Nichole pets orange tabby Barnaby on her lap tray beside Patrick while Uncle Mark, Aunt Carol with her red-twine brass key, and Sherry smile from the doorway."
+    caption: "Floor Plan II (August 2003–2058): The step-free West Pasture Wing cedar deck overlooking Otis's pasture."
 links:
   - label: "Open Nichole Companion Hub on Backstage"
     url: "https://backstage.raggiesoft.com/books/nichole"

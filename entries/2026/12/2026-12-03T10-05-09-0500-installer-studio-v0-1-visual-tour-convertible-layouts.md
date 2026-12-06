@@ -7,6 +7,13 @@ areas:
   - "Desktop Apps"
   - "Websites"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/desktop-apps/windows/apps/installer-studio/screenshots/v0100-ide-ribbon-ui.png"
+    alt: "RaggieSoft Installer Studio Version 0.1 main workspace displaying categorized ribbon tabs, project tree, and clean setup authoring panes."
+    caption: "RaggieSoft Installer Studio Version 0.1 workspace in categorized Ribbon layout."
+  - url: "https://assets.raggiesoft.com/desktop-apps/windows/apps/installer-studio/screenshots/v0100-ui-switcher-dialog.png"
+    alt: "Interface Layout Switcher dialog showing Classic Menu & Toolbar, Slim Compact Bar, and Categorized Ribbon options."
+    caption: "Live-switchable layout chooser across Classic, Compact, and Ribbon styles."
 links:
   - label: "Take the Version 0.1 Visual Tour"
     url: "https://raggiesoftstudio.com/installer-studio/screenshots"

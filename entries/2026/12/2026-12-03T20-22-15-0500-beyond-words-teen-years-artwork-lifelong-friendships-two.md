@@ -7,6 +7,13 @@ areas:
   - "Books & Crossroads"
   - "Websites"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/1998_chesapeake_mall_arcade_megan_sarah_rescue.jpg"
+    alt: "Inside the Chesapeake Bay Mall arcade in 1998, Alex laughs beside Megan Carter and best friend Sarah Jenkins with brass game tokens in hand."
+    caption: "1998 at Chesapeake Bay Mall: Brass arcade tokens with Megan Carter and lifelong friend Sarah Jenkins."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_senior_prom_sendoff_megan_sarah.jpg"
+    alt: "In golden-hour sunlight on the front lawn of Lisa Court in 2003, Alex, Chloé, Megan, and Sarah pose happily for Senior Prom send-off photos."
+    caption: "2003 on Lisa Court: Golden-hour Senior Prom send-off photos."
 links:
   - label: "Read Beyond Words on RaggieSoft Books"
     url: "https://books.raggiesoft.com/alex-chloe"

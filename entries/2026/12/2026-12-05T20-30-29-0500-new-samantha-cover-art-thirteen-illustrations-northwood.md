@@ -6,6 +6,16 @@ summary: "Added five-person cover art, eighteen chapter illustrations, aligned t
 areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/library-hero/samantha.jpg"
+    alt: "Inside Grandmother Eleanor Whitmore's warm Virginia Beach living room on Rueger Street, twelve-year-old Toby Mercer sits safely in his custom manual wheelchair beside his older sister Samantha, flanked by cousins Abbey and Sarah Callahan and Grandmother Eleanor."
+    caption: "New Samantha series artwork gathering Toby, Samantha, Grandmother Eleanor, Abbey, and Sarah in their Rueger Street living room."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e001-c001-p001-cellar-two-by-four-snap.jpg"
+    alt: "Six-foot-four Abbey Callahan stands protectively in the Fern Lake cellar holding the two snapped halves of a solid framing two-by-four at chest height."
+    caption: "Book 1 cellar stand-off illustration in Appalachia."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e004-c001-p001-northwood-pit-captain-samantha-morning-2001.jpg"
+    alt: "On the sunlit Northwood High School front-ensemble sideline on August 13, 2001, Senior Pit Captain Samantha Mercer stands beside Toby's wheelchair near the marimbas."
+    caption: "Book 4 (August 13, 2001): Senior Pit Captain Samantha and Toby at Northwood High Band Camp."
 links:
   - label: "Explore Samantha in Ocean View Archives"
     url: "https://books.raggiesoft.com/samantha"

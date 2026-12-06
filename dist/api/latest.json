@@ -1,12 +1,22 @@
 {
-  "totalUpdates": 29,
+  "totalUpdates": 30,
   "latest": {
-    "number": 29,
-    "slug": "samantha-backstage-archive-cellar-lumber-physics-nine-ho",
-    "title": "Samantha Backstage Archive: Cellar Lumber Physics, Nine-Hour Relay & Story Arc",
-    "summary": "Added a dedicated RaggieSoft Backstage companion archive and 15-stop Story Arc for Samantha—covering Abbey's zero-fulcrum 2x4 physics, the nine-hour overnight drive across Virginia, and Fairlawn Pool.",
-    "timestamp": "2026-12-05T22:52:58-05:00",
-    "formattedEastern": "Dec 5, 2026, 10:52 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/samantha-backstage-archive-cellar-lumber-physics-nine-ho"
+    "number": 30,
+    "slug": "illustrated-dispatch-galleries-full-size-plate-zoom-on-r",
+    "title": "Illustrated Dispatch Galleries & Full-Size Plate Zoom on RaggieSoft Updates",
+    "summary": "Dispatches on updates.raggiesoft.com now display cover art, chapter illustrations, floor plans, and workspace screenshots whenever provided—complete with a full-size plate viewer, feed images, and custom social preview cards.",
+    "timestamp": "2026-12-06T06:23:07-05:00",
+    "formattedEastern": "Dec 6, 2026, 6:23 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/illustrated-dispatch-galleries-full-size-plate-zoom-on-r",
+    "image": "https://assets.raggiesoft.com/raggiesoft-updates/images/hallie-jonah-dispatch-desk.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-updates/images/hallie-jonah-dispatch-desk.jpg",
+        "alt": "Hallie Sutton leaning warmly against her cousin Jonah Holbrook's shoulder at their sunlit oak dispatch desk in Cloudbrook Hollow, Vaeloria beside two steaming ceramic mugs of hot chocolate and their open leather release ledger.",
+        "caption": "Morning light at our Cloudbrook Hollow dispatch desk, where visual dispatches now mount their picture plates right inside the ledger.",
+        "width": 1376,
+        "height": 768
+      }
+    ]
   }
 }
