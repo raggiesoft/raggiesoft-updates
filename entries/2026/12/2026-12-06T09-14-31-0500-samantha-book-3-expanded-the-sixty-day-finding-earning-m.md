@@ -20,8 +20,8 @@ images:
 links:
   - label: "Read Book 3, Chapter 2: The Sixty-Day Finding"
     url: "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-2-the-sixty-day-finding-thursday-july-13-2000/the-sixty-day-finding"
-  - label: "Read Book 3, Chapter 3: Ten Feet of Quiet Air"
-    url: "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-3-ten-feet-of-quiet-air-july-18-august-3-2000/part-1-the-open-loading-bay-three-clicks-on-the-ratchet"
+  - label: "Read Book 3, Chapter 4: Ten Feet of Quiet Air"
+    url: "https://books.raggiesoft.com/samantha/book-3-the-environmental-doctrine/chapter-4-ten-feet-of-quiet-air-july-18-august-3-2000/part-1-the-open-loading-bay-three-clicks-on-the-ratchet"
   - label: "Explore Backstage: The $42,151 Rooftop Flagpole"
     url: "https://backstage.raggiesoft.com/books/samantha/the-forty-two-thousand-dollar-flagpole-truth-stranger-than-fiction"
 ---
