@@ -1,44 +1,23 @@
 {
-  "totalUpdates": 34,
+  "totalUpdates": 35,
   "perPage": 10,
   "totalPages": 4,
   "latest": {
-    "number": 34,
-    "slug": "illustrated-shenandoah-farmhouse-floor-plans-four-new-fa",
-    "title": "Illustrated Shenandoah Farmhouse Floor Plans & Four New Farm Plates in Nichole",
-    "summary": "Added museum-parchment illustrated architectural floor plans for Sherry's Shenandoah Valley farmhouse (1990–2003 Visits vs. the West Pasture Wing) on Backstage alongside four new farmhouse scenes for Patrick and Nichole in Book Reader.",
-    "timestamp": "2026-12-06T17:49:54-05:00",
-    "formattedEastern": "Dec 6, 2026, 5:49 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/illustrated-shenandoah-farmhouse-floor-plans-four-new-fa",
-    "image": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/nichole-shenandoah-farmhouse-floorplan-west-pasture-wing.jpg",
+    "number": 35,
+    "slug": "samantha-the-custom-ten-foot-rueger-street-bedframe-shar",
+    "title": "Samantha: The Custom Ten-Foot Rueger Street Bedframe & Shared Sanctuary Care",
+    "summary": "Expanded the Rueger Street family lore, chapters, Backstage notes, and Book 2 bedroom artwork in Samantha to trace how Toby, Samantha, Abbey, and Sarah move from their living-room mattress camp onto a custom ten-foot solid-timber bedframe together.",
+    "timestamp": "2026-12-06T18:15:22-05:00",
+    "formattedEastern": "Dec 6, 2026, 6:15 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/samantha-the-custom-ten-foot-rueger-street-bedframe-shar",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c003-p002-certified-counteroffer-samantha.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/nichole-shenandoah-farmhouse-floorplan-west-pasture-wing.jpg",
-        "alt": "Illustrated architectural floor plan on cream parchment showing Sherry's Shenandoah farmhouse joined via a forty-two-inch zero-lip arch to Patrick and Nichole's barrier-free West Pasture Wing, Covered Cedar Deck, Paved Orchard Lane, and 2008 Cedar Barn Studio.",
-        "caption": "Renovated West Pasture Wing & 2008 Cedar Barn Studio Floor Plan (August 2003 – February 2058)",
-        "width": 1376,
-        "height": 768
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/nichole-shenandoah-farmhouse-floorplan-1990-2003.jpg",
-        "alt": "Illustrated architectural floor plan on cream parchment showing Sherry's Shenandoah farmhouse during the 1990, 1993, and June 2003 visits, including the single 1990 pine ramp, narrow twenty-four-inch powder room, scarred oak kitchen table, and Carol's west rooms.",
-        "caption": "Original Farmhouse Layout Before Move-In (1990, 1993 & June 2003 Visits)",
-        "width": 1376,
-        "height": 768
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-framing-west-wing.jpg",
-        "alt": "Eighteen-year-old Nichole in her purple wheelchair holding the floorplan in the widened forty-two-inch archway while Aunt Carol and Ellen paint the sage-green study, Patrick and Uncle Mark check a four-foot level beside the curbless slate shower, Barnaby inspects a tape measure, and Sherry brings lemonade.",
-        "caption": "Six Golden Weeks: Uncle Mark, Aunt Carol, Ellen, Sherry & Patrick Framing the West Pasture Wing",
-        "width": 1376,
-        "height": 768
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/shenandoah-e012-c001-p001-cedar-barn-studio.jpg",
-        "alt": "Twenty-seven-year-old Nichole and Patrick inside Bennett Dynamics' sunlit cedar-and-glass West Barn Studio as silver-haired Sherry arrives at the zero-threshold doorway carrying a freshly baked lattice cherry pie beside her Border Collie and the autumn orchard.",
-        "caption": "One Pie a Month: Sherry Visiting Patrick & Nichole at Bennett Dynamics' West Cedar Barn Studio",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c003-p002-certified-counteroffer-samantha.jpg",
+        "alt": "In the warm bedside-lamp glow of their fortified bedroom beneath closed dark-navy blackout curtains on a rainy May evening, fourteen-year-old Toby Mercer sits propped against the center pillows of Abbey and Sarah's custom-built ten-foot double-queen timber bedframe tapping his angled speech board while sixteen-year-old Samantha sits cross-legged on the patchwork quilt beside her open percussion binder.",
+        "caption": "Book 2, Chapter 3, Part 2 ('The Certified Counteroffer'): Toby and Samantha talking late in the evening atop the custom ten-foot carriage-bolted double-queen timber bedframe Abbey and Sarah built inside their Rueger Street bedroom.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
