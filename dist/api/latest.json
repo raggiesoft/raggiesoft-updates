@@ -1,28 +1,35 @@
 {
-  "totalUpdates": 31,
+  "totalUpdates": 32,
   "perPage": 10,
   "totalPages": 4,
   "latest": {
-    "number": 31,
-    "slug": "samantha-book-2-expanded-number-one-in-the-city-the-14-0",
-    "title": "Samantha Book 2 Expanded: Number One in the City & The $14,000 Magnet Showdown",
-    "summary": "Expanded Book 2 of Samantha with Toby's K–12 #1 citywide standing, a new Chapter 3 Part 2 counteroffer scene, the 3:39 PM Morrison conference showdown, two new illustrations, and a Backstage dossier.",
-    "timestamp": "2026-12-06T07:29:21-05:00",
-    "formattedEastern": "Dec 6, 2026, 7:29 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/samantha-book-2-expanded-number-one-in-the-city-the-14-0",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg",
+    "number": 32,
+    "slug": "samantha-book-3-expanded-the-sixty-day-finding-earning-m",
+    "title": "Samantha Book 3 Expanded & Backstage: The $42,151 Flagpole Truth",
+    "summary": "Added two Summer 2000 chapters to Book 3 of Samantha—covering the 60-day audit ruling and Mr. Panoff's slow-trust bridge—plus a Backstage dossier on Ocean Lakes High's real 1994 rooftop flagpole.",
+    "timestamp": "2026-12-06T09:14:31-05:00",
+    "formattedEastern": "Dec 6, 2026, 9:14 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/samantha-book-3-expanded-the-sixty-day-finding-earning-m",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c003-p002-panoff-terray-ten-foot-buffer.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg",
-        "alt": "Dr. Richard Wallace leaning earnestly across the Morrison Middle School conference table toward fourteen-year-old Toby Mercer in his wheelchair flanked by Grandmother Eleanor, Samantha, and six-foot-four twins Abbey and Sarah Callahan.",
-        "caption": "May 11, 2000 (3:39 PM) — Dr. Richard Wallace makes one last desperate pitch across the Morrison Middle School conference table before crashing into Toby's unmovable rule.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c003-p002-panoff-terray-ten-foot-buffer.jpg",
+        "alt": "Toby Mercer seated calmly behind a lowered silver vibraphone beside Samantha at the copper timpani near Northwood High's open loading-bay doors while Band Director Mr. Steven Panoff and Assistant Director Mr. David Terray work quietly ten feet back.",
+        "caption": "August 3, 2000 — In 'Measure Twelve & Nothing Special,' Mr. Panoff and Mr. Terray earn Toby's trust across ten feet of quiet air by treating him simply like a percussionist.",
         "width": 1200,
         "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c003-p002-certified-counteroffer-samantha.jpg",
-        "alt": "Toby Mercer propped against pillows on a patchwork quilt tapping his speech board while Samantha sits cross-legged beside her open marching-band percussion binder wiping a relieved tear.",
-        "caption": "May 5, 2000 (7:45 PM) — In 'The Certified Counteroffer,' Toby shuts down Samantha's fear of holding him back and locks Northwood High School in stone.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c002-p001-sixty-day-vdoe-finding.jpg",
+        "alt": "Grandmother Eleanor Whitmore reading the Virginia Department of Education Letter of Findings at the Rueger Street dining table flanked by Abbey and Sarah while Samantha and Toby review his highlighted Northwood schedule.",
+        "caption": "July 13, 2000 — Richmond's 60-day Letter of Findings arrives on Rueger Street alongside Toby's highlighted Locker 118 freshman schedule.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/samantha-ocean-lakes-flagpole-crane-1994.jpg",
+        "alt": "A yellow hydraulic bucket-crane truck parked behind orange cones outside Ocean Lakes High School lifting two maintenance technicians up to untangle a frayed flag jammed inside a motorized flagpole mounted atop a glass pyramid skylight.",
+        "caption": "RaggieSoft Backstage — Uncovered on July 1994 newspaper microfilm, Ocean Lakes High School's $42,151 rooftop skylight flagpole really did jam in coastal winds.",
         "width": 1200,
         "height": 675
       }
