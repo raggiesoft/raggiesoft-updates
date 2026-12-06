@@ -1,23 +1,30 @@
 {
-  "totalUpdates": 30,
+  "totalUpdates": 31,
   "perPage": 10,
-  "totalPages": 3,
+  "totalPages": 4,
   "latest": {
-    "number": 30,
-    "slug": "illustrated-dispatch-galleries-full-size-plate-zoom-on-r",
-    "title": "Illustrated Dispatch Galleries, Full-Size Plate Zoom & Ten-Per-Page Stream",
-    "summary": "Dispatches on updates.raggiesoft.com now display cover art, chapter illustrations, floor plans, and screenshots with a full-size plate viewer, while keeping the home page fast at ten dispatches per page.",
-    "timestamp": "2026-12-06T06:23:07-05:00",
-    "formattedEastern": "Dec 6, 2026, 6:23 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/illustrated-dispatch-galleries-full-size-plate-zoom-on-r",
-    "image": "https://assets.raggiesoft.com/raggiesoft-updates/images/hallie-jonah-dispatch-desk.jpg",
+    "number": 31,
+    "slug": "samantha-book-2-expanded-number-one-in-the-city-the-14-0",
+    "title": "Samantha Book 2 Expanded: Number One in the City & The $14,000 Magnet Showdown",
+    "summary": "Expanded Book 2 of Samantha with Toby's K–12 #1 citywide standing, a new Chapter 3 Part 2 counteroffer scene, the 3:39 PM Morrison conference showdown, two new illustrations, and a Backstage dossier.",
+    "timestamp": "2026-12-06T07:29:21-05:00",
+    "formattedEastern": "Dec 6, 2026, 7:29 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/samantha-book-2-expanded-number-one-in-the-city-the-14-0",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-updates/images/hallie-jonah-dispatch-desk.jpg",
-        "alt": "Hallie Sutton leaning warmly against her cousin Jonah Holbrook's shoulder at their sunlit oak dispatch desk in Cloudbrook Hollow, Vaeloria beside two steaming ceramic mugs of hot chocolate and their open leather release ledger.",
-        "caption": "Morning light at our Cloudbrook Hollow dispatch desk, where visual dispatches now mount their picture plates right inside the ledger.",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c004-p001-wallace-desperate-plea-339pm.jpg",
+        "alt": "Dr. Richard Wallace leaning earnestly across the Morrison Middle School conference table toward fourteen-year-old Toby Mercer in his wheelchair flanked by Grandmother Eleanor, Samantha, and six-foot-four twins Abbey and Sarah Callahan.",
+        "caption": "May 11, 2000 (3:39 PM) — Dr. Richard Wallace makes one last desperate pitch across the Morrison Middle School conference table before crashing into Toby's unmovable rule.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e002-c003-p002-certified-counteroffer-samantha.jpg",
+        "alt": "Toby Mercer propped against pillows on a patchwork quilt tapping his speech board while Samantha sits cross-legged beside her open marching-band percussion binder wiping a relieved tear.",
+        "caption": "May 5, 2000 (7:45 PM) — In 'The Certified Counteroffer,' Toby shuts down Samantha's fear of holding him back and locks Northwood High School in stone.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
