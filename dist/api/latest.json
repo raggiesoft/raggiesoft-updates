@@ -1,23 +1,30 @@
 {
-  "totalUpdates": 36,
+  "totalUpdates": 37,
   "perPage": 10,
   "totalPages": 4,
   "latest": {
-    "number": 36,
-    "slug": "bernards-building-principal-bernard-morgan-across-northw",
-    "title": "Bernard's Building: Principal Bernard Morgan Across Northwood High & Samantha Book 3, Chapter 5",
-    "summary": "Added Book 3, Chapter 5 ('Bernard's Building') and new artwork to Samantha, uniting Founding Principal Bernard Morgan (1992–2003) and Northwood High School's shared student hallways across every Northwood novel.",
-    "timestamp": "2026-12-06T18:45:29-05:00",
-    "formattedEastern": "Dec 6, 2026, 6:45 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/bernards-building-principal-bernard-morgan-across-northw",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c005-p001-bernard-morgan-northwood-office.jpg",
+    "number": 37,
+    "slug": "mallory-walsh-joins-nolan-gwen-across-the-uncharted-ways",
+    "title": "Mallory Walsh Joins Nolan & Gwen Across The Uncharted Waystation",
+    "summary": "Updated waystation.raggiesoft.com and cross-site guides so all three Keepers—Nolan Lennox, Gwen Lennox, and Mallory Walsh—welcome lost travelers together across Vaeloria and Ghent.",
+    "timestamp": "2026-12-06T19:02:43-05:00",
+    "formattedEastern": "Dec 6, 2026, 7:02 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/mallory-walsh-joins-nolan-gwen-across-the-uncharted-ways",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/nolan_and_gwen_waystation_hero.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e003-c005-p001-bernard-morgan-northwood-office.jpg",
-        "alt": "Inside Principal Bernard Morgan's warm walnut-paneled office at Northwood High School with the wooden hallway door propped open to sunlit blue lockers, veteran principal Bernard Morgan smiles warmly across his desk beside his ceramic mug as fourteen-year-old Toby Mercer sits calmly in his manual wheelchair tapping his angled speech board, flanked by sixteen-year-old Samantha, silver-haired Grandmother Eleanor Whitmore, and six-foot-four twins Abbey and Sarah Callahan.",
-        "caption": "Book 3, Chapter 5 ('Bernard's Building'): Founding Principal Bernard Morgan welcoming Toby, Samantha, Grandmother Eleanor, Abbey, and Sarah after shutting down Central Office's unannounced September audit.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/nolan_and_gwen_waystation_hero.jpg",
+        "alt": "High on the rose-quartz Star-Court parapet beneath Vaeloria's twin moons, twenty-four-year-old Nolan Lennox stands on his matte-silver forearm crutches right between his taller nineteen-year-old sister Gwen Lennox and his girlfriend Mallory Walsh beside the Three-Ring Bronze Astrolabe and Doorway Sixteen.",
+        "caption": "Nolan, Gwen, and Mallory welcoming lost travelers together beside the Three-Ring Bronze Astrolabe.",
         "width": 1200,
         "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/waystation/e002/e002_c009_p001_ghent_one_bedroom_keys.jpg",
+        "alt": "Inside sunlit step-free Garden Apartment 1A in Ghent, Norfolk, Gwen Lennox and Nolan Lennox sit side by side in their cloud-wool-cushioned manual wheelchairs while Mallory Walsh holds Nolan's hand and raises three brass keys.",
+        "caption": "Three brass keys in Ghent: bringing Doorway Sixteen home onto their shared bedroom wall.",
+        "width": 1376,
+        "height": 768
       }
     ]
   }
