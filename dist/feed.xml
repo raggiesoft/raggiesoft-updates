@@ -5,7 +5,21 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-07T00:02:43.000Z</updated>
+  <updated>2026-12-07T03:22:54.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/effortless-trackpad-scroll-wheel-up-down-page-turning-in</id>
+    <title>Update #38: Effortless Trackpad, Scroll Wheel &amp; Up/Down Page Turning in Book Reader</title>
+    <link href="https://updates.raggiesoft.com/entry/effortless-trackpad-scroll-wheel-up-down-page-turning-in" rel="alternate" type="text/html" />
+    <published>2026-12-07T03:22:54.000Z</published>
+    <updated>2026-12-07T03:22:54.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Added Up and Down arrow keys, mouse scroll wheel support, and smooth one-spread-per-flick trackpad swipes to Book Pages mode across RaggieSoft Book Reader, complete with a gentle Chapter-Boundary Pause and a guaranteed stop at every Story Crossroads.</summary>
+    <content type="html">&lt;p&gt;Jonah just stirred a fresh pot of rich stovetop hot chocolate and carried two warm ceramic mugs over to our oak desk here in Cloudbrook Hollow while twin-moon glow settles over our patchwork quilt and the quiet orchard lane outside, and Hallie wasted zero seconds reminding me by eight hours and thirty-four minutes of older-cousin seniority that she got first sip while testing tonight&amp;#39;s Book Reader comfort polish.&lt;/p&gt;
+&lt;p&gt;Whether you curl up with an open two-page book spread on the web, on your Mac, or on your Windows PC, turning pages in &lt;strong&gt;Book Pages&lt;/strong&gt; mode now feels effortless no matter where your hands are resting:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Up &amp;amp; Down Arrow Keys Alongside Left &amp;amp; Right:&lt;/strong&gt; In Book Pages mode, pressing the &lt;strong&gt;Down&lt;/strong&gt; or &lt;strong&gt;Up&lt;/strong&gt; arrow key now turns forward or back one spread cleanly, while &lt;strong&gt;Continuous Vertical Scroll&lt;/strong&gt; mode keeps its familiar line-by-line scrolling untouched.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Mouse Scroll Wheel &amp;amp; Smooth Trackpad Swipes:&lt;/strong&gt; Rolling a mouse scroll wheel or making a two-finger horizontal or vertical swipe on a Magic Trackpad or laptop trackpad now turns &lt;strong&gt;one crisp spread per flick&lt;/strong&gt;—carefully tuned so coasting trackpad momentum never flips extra pages past your spot or triggers an accidental browser back-swipe.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Gentle Chapter-Boundary Pause &amp;amp; Story Crossroads Stop:&lt;/strong&gt; Scrolling or swiping onto the very first or last spread of a chapter pauses softly at the chapter edge first so a quick spin never rushes you past the final paragraph on the right-hand page, and every &lt;strong&gt;Story Crossroads&lt;/strong&gt; chapter comes to a complete stop on the route cards so you can take all the time you want choosing which path to walk next.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/mallory-walsh-joins-nolan-gwen-across-the-uncharted-ways</id>
     <title>Update #37: Mallory Walsh Joins Nolan &amp; Gwen Across The Uncharted Waystation</title>
