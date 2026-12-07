@@ -1,30 +1,23 @@
 {
-  "totalUpdates": 39,
+  "totalUpdates": 40,
   "perPage": 10,
   "totalPages": 4,
   "latest": {
-    "number": 39,
-    "slug": "uniting-installer-launcher-showcase-studio-into-raggieso",
-    "title": "Uniting Installer, Launcher & Showcase Studio into RaggieSoft Delivery Studio (Coming Soon)",
-    "summary": "Installer Studio, Launcher Studio, and Showcase Studio are folding together into one flagship workstation—RaggieSoft Delivery Studio (Coming Soon)—carrying forward our Install Without Limits installer promise across a streamlined eight-product RaggieSoft Studio suite.",
-    "timestamp": "2026-12-06T22:35:08-05:00",
-    "formattedEastern": "Dec 6, 2026, 10:35 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/uniting-installer-launcher-showcase-studio-into-raggieso",
-    "image": "https://assets.raggiesoft.com/raggiesoft-studio/keyart/keyart-delivery-studio.jpg",
+    "number": 40,
+    "slug": "full-page-story-crossroads-spreads-reading-focus-aids-co",
+    "title": "Full-Page Story Crossroads Spreads, Reading Focus Aids & Cozy Sleep Timer",
+    "summary": "Story Crossroads choices now open on their own dedicated full-width page in Book Pages mode across the online reader, Mac, and Windows, joined by a collapsible sidebar, a Guided Reading Strip, a tappable time-left page counter, saved Story Walkthrough slots, spoiler-safe Quick Look, an Up Next reading queue with Shared-World filters, and a Cozy Sleep Timer.",
+    "timestamp": "2026-12-07T15:27:45-05:00",
+    "formattedEastern": "Dec 7, 2026, 3:27 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/full-page-story-crossroads-spreads-reading-focus-aids-co",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/waystation.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-studio/keyart/keyart-delivery-studio.jpg",
-        "alt": "Illuminated sapphire-blue and warm gold crystal compass and interlocking delivery emblem for RaggieSoft Delivery Studio against a deep midnight studio backdrop.",
-        "caption": "RaggieSoft Delivery Studio (Coming Soon): Install Without Limits—bringing installers, collector disc menus, and desktop app hubs together under one roof.",
-        "width": 1024,
-        "height": 1024
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-studio/keyart/keyart-raggiesoft-studio-suite.jpg",
-        "alt": "Circular architectural constellation of eight jewel-toned crystal obelisks united by golden light for the streamlined eight-product RaggieSoft Studio Suite.",
-        "caption": "The streamlined eight-product RaggieSoft Studio family across four focused pillars.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/waystation.jpg",
+        "alt": "Widescreen artwork for The Uncharted Waystation showing characters standing before an illuminated archway beneath twin moons.",
+        "caption": "Story Crossroads choices now step onto their own spacious full-page spread in Book Pages mode, alongside up to three named Saved Walkthrough slots per interactive novel.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
