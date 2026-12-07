@@ -1,16 +1,31 @@
 {
-  "totalUpdates": 38,
+  "totalUpdates": 39,
   "perPage": 10,
   "totalPages": 4,
   "latest": {
-    "number": 38,
-    "slug": "effortless-trackpad-scroll-wheel-up-down-page-turning-in",
-    "title": "Effortless Trackpad, Scroll Wheel & Up/Down Page Turning in Book Reader",
-    "summary": "Added Up and Down arrow keys, mouse scroll wheel support, and smooth one-spread-per-flick trackpad swipes to Book Pages mode across RaggieSoft Book Reader, complete with a gentle Chapter-Boundary Pause and a guaranteed stop at every Story Crossroads.",
-    "timestamp": "2026-12-06T22:22:54-05:00",
-    "formattedEastern": "Dec 6, 2026, 10:22 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/effortless-trackpad-scroll-wheel-up-down-page-turning-in",
-    "image": null,
-    "images": []
+    "number": 39,
+    "slug": "uniting-installer-launcher-showcase-studio-into-raggieso",
+    "title": "Uniting Installer, Launcher & Showcase Studio into RaggieSoft Delivery Studio (Coming Soon)",
+    "summary": "Installer Studio, Launcher Studio, and Showcase Studio are folding together into one flagship workstation—RaggieSoft Delivery Studio (Coming Soon)—carrying forward our Install Without Limits installer promise across a streamlined eight-product RaggieSoft Studio suite.",
+    "timestamp": "2026-12-06T22:35:08-05:00",
+    "formattedEastern": "Dec 6, 2026, 10:35 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/uniting-installer-launcher-showcase-studio-into-raggieso",
+    "image": "https://assets.raggiesoft.com/raggiesoft-studio/keyart/keyart-delivery-studio.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-studio/keyart/keyart-delivery-studio.jpg",
+        "alt": "Illuminated sapphire-blue and warm gold crystal compass and interlocking delivery emblem for RaggieSoft Delivery Studio against a deep midnight studio backdrop.",
+        "caption": "RaggieSoft Delivery Studio (Coming Soon): Install Without Limits—bringing installers, collector disc menus, and desktop app hubs together under one roof.",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-studio/keyart/keyart-raggiesoft-studio-suite.jpg",
+        "alt": "Circular architectural constellation of eight jewel-toned crystal obelisks united by golden light for the streamlined eight-product RaggieSoft Studio Suite.",
+        "caption": "The streamlined eight-product RaggieSoft Studio family across four focused pillars.",
+        "width": 1024,
+        "height": 1024
+      }
+    ]
   }
 }
