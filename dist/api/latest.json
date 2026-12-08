@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 58,
+  "totalUpdates": 59,
   "perPage": 10,
   "totalPages": 6,
   "latest": {
-    "number": 58,
-    "slug": "spoiler-free-chapter-9-header-artwork-two-scene-auditori",
-    "title": "Spoiler-Free Chapter 9 Header Artwork & Two-Scene Auditorium Slideshow",
-    "summary": "Added a new Wednesday-afternoon bedroom grounding header illustration for Chapter 9 of Crimson Node so the Thursday-night auditorium jeans-and-t-shirts reveal stays unspoiled until readers reach it inline and in Slide 2 of the chapter slideshow.",
-    "timestamp": "2026-12-08T10:28:24-05:00",
-    "formattedEastern": "Dec 8, 2026, 10:28 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/spoiler-free-chapter-9-header-artwork-two-scene-auditori",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-wednesday-tuxedo-fitting-grounding.jpg",
+    "number": 59,
+    "slug": "direct-stage-view-song-links-rich-social-previews-in-the",
+    "title": "Direct Stage View Song Links & Rich Social Previews in The Listening Room",
+    "summary": "Share any song or album in one click across The Listening Room web and desktop apps—including direct Stage View links that open straight into full-screen Story Cinema slideshows and sing-along lyrics.",
+    "timestamp": "2026-12-08T11:18:57-05:00",
+    "formattedEastern": "Dec 8, 2026, 11:18 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/direct-stage-view-song-links-rich-social-previews-in-the",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-00-crimson-node-intro.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-wednesday-tuxedo-fitting-grounding.jpg",
-        "alt": "On a sunny late Wednesday afternoon inside Matt Miller's white-walled bedroom in Virginia Beach with his crayon drawings above the wooden headboard and the tuxedo garment bag hooked over the closet door behind them, eighteen-year-old Matt sits in a soft heather-gray cotton t-shirt on the edge of his bed as Sarah wraps a protective arm around his shoulders and Courtney kneels in jeans and a cotton t-shirt holding both of his hands.",
-        "caption": "Chapter 9 Slide 1 (Spoiler-Free Header): Wednesday afternoon in Virginia Beach as Sarah and Courtney ground Matt in his soft cotton t-shirt after the tuxedo mirror flashback.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-00-crimson-node-intro.jpg",
+        "alt": "Matt Miller in his manual wheelchair inside the crimson-lit garage studio resting his finger on the glowing red pointing stick of his angled black laptop",
+        "caption": "Direct Stage View links open songs like Crimson Node's \"The Illusion: Syntax Error\" straight into widescreen Story Cinema slideshows and synchronized sing-along lyrics.",
+        "width": 1280,
+        "height": 720
       }
     ]
   }
