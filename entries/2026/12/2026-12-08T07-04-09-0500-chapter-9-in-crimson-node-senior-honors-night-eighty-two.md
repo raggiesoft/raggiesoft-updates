@@ -12,7 +12,7 @@ images:
     caption: "June 3, 1999 — Expecting to stick out as the only student not wearing formalwear, Matt rolls into the Northwood High auditorium to discover all eighty-two senior honorees dressed in cotton t-shirts and sneakers while Principal Bernard shuts down Central Office."
 links:
   - label: "Read Chapter 9: Senior Honors Night"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-the-wire-eighty-two-t-shirts"
+    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts"
   - label: "Explore Crimson Node"
     url: "https://books.raggiesoft.com/crimson-node"
 ---

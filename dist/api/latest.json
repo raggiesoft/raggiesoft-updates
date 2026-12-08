@@ -1,35 +1,21 @@
 {
-  "totalUpdates": 56,
+  "totalUpdates": 57,
   "perPage": 10,
   "totalPages": 6,
   "latest": {
-    "number": 56,
-    "slug": "crimson-node-book-two-arrival-garage-startup-20-scene-sy",
-    "title": "Crimson Node Book Two Arrival, Garage Startup & 20-Scene Syntax Error Showcase",
-    "summary": "Opened Book Two of Crimson Node as Matt, Courtney, Sarah, Shiloh, and the cousins move into the Albemarle County Kids House and launch their garage band, and expanded The Illusion: Syntax Error in The Listening Room to 20 Story Cinema scenes featuring Courtney Evans singing lead vocals.",
-    "timestamp": "2026-12-08T09:10:17-05:00",
-    "formattedEastern": "Dec 8, 2026, 9:10 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/crimson-node-book-two-arrival-garage-startup-20-scene-sy",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c001-p001-albemarle-kids-house-move-in-nest.jpg",
+    "number": 57,
+    "slug": "crimson-node-arrives-on-raggiesoft-backstage-the-wire-ei",
+    "title": "Crimson Node Arrives on RaggieSoft Backstage: The Wire & Eighty-Two T-Shirts",
+    "summary": "Moved Wednesday night's off-screen senior-class phone tree out of Chapter 9 so the auditorium t-shirt reveal lands unspoiled alongside Matt, and launched Crimson Node's RaggieSoft Backstage archive with the full morning briefing for the twenty-six honorees who missed Senior Prom.",
+    "timestamp": "2026-12-08T09:53:02-05:00",
+    "formattedEastern": "Dec 8, 2026, 9:53 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/crimson-node-arrives-on-raggiesoft-backstage-the-wire-ei",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c001-p001-albemarle-kids-house-move-in-nest.jpg",
-        "alt": "Inside the sunlit living room of the Albemarle County Kids House covered wall-to-wall with thick dark-navy gymnastic mats, Matt Miller beams from his wheelchair greeted by Siberian Huskies Kodiak and Echo while Courtney Evans kneels beside him alongside Sarah, Shiloh, and Jessica.",
-        "caption": "Book Two, Chapter 1 — Two Houses Off Route 29: Moving into the wall-to-wall gymnastic-mat nest of the Northern Albemarle County Kids House with Kodiak, Echo, Maverick, and the cousins.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg",
-        "alt": "Inside the moving-blanket-lined Kids House garage studio at the foot of the wooden wheelchair ramp, Courtney Evans stands beside the center microphone holding her handwritten spiral lyric notebook as she pitches singing The Illusion: Syntax Error to Matt, Shiloh, Jessica, Rachel, and Sarah.",
-        "caption": "Book Two, Chapter 2 — The Red Pointing Stick: Inside the sound-dampened two-car garage, Courtney pitches turning their May 1999 high school crash into The Illusion: Syntax Error and claims lead vocals herself.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
-        "alt": "Matt Miller grinning at his laptop desk in the Crimson Node garage studio surrounded by Courtney Evans belting into the studio microphone, Shiloh Brooks seated on her stool playing crimson electric guitar, Jessica Brooks on dark electric bass beside her analog keyboards, and Rachel Miller on drums.",
-        "caption": "The Listening Room 20-Scene Story Cinema Showcase: Regenerated full-band garage chorus and evening gymnastic-mat sanctuary plates featuring Courtney Evans on lead vocals.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg",
+        "alt": "Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller pauses his manual wheelchair in wide-eyed astonishment with Sarah Miller behind him as Courtney Evans and all eighty-two senior honorees greet him in everyday cotton t-shirts, jeans, khakis, and sneakers.",
+        "caption": "RaggieSoft Backstage — The Wire: How eighty-two Northwood High seniors organized overnight—and how the twenty-six medalists who missed Prom learned why they were standing up to Central Office.",
         "width": 1200,
         "height": 675
       }
