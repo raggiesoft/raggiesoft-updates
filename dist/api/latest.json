@@ -1,37 +1,37 @@
 {
-  "totalUpdates": 47,
+  "totalUpdates": 48,
   "perPage": 10,
   "totalPages": 5,
   "latest": {
-    "number": 47,
-    "slug": "luna-leo-joins-story-crossroads-with-twelve-interactive",
-    "title": "Luna & Leo Joins Story Crossroads With Twelve Interactive Turning Points & Thirty Scene Illustrations",
-    "summary": "Promoted Luna & Leo into an interactive RaggieSoft Story Crossroads novel with twelve branching choices, twenty-five story routes, thirty scene illustrations, and two new Rhode Island coastal eras.",
-    "timestamp": "2026-12-07T20:46:15-05:00",
-    "formattedEastern": "Dec 7, 2026, 8:46 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/luna-leo-joins-story-crossroads-with-twelve-interactive",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e017-c001-p001-narragansett-esplanade-sky-platform-2006.jpg",
+    "number": 48,
+    "slug": "15-scene-syntax-error-directors-cut-front-and-center-cin",
+    "title": "15-Scene Syntax Error Director's Cut & Front-and-Center Cinema Focus Stage",
+    "summary": "Expanded Crimson Node's The Illusion: Syntax Error into a fifteen-scene widescreen Story Cinema Director's Cut with instant upfront image precaching, and added the new Cinema Focus Stage layout across web, Mac, and Windows where the widescreen picture takes center stage with sing-along lyrics neatly off to the side.",
+    "timestamp": "2026-12-07T21:12:36-05:00",
+    "formattedEastern": "Dec 7, 2026, 9:12 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/15-scene-syntax-error-directors-cut-front-and-center-cin",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-03a-birthday-movie-theater.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e017-c001-p001-narragansett-esplanade-sky-platform-2006.jpg",
-        "alt": "On the sunlit elevated glass sky platform of Narragansett Esplanade Station overlooking Narragansett Bay sailboats, six-foot-four wavy dirty-blonde Olivia Walker Porter stands calmly with folded arms in front of Leo Porter in his blue manual wheelchair flanked by sisters Luna and Stella in matching navy BSU shirts while Clarissa Pritchard gestures across the platform.",
-        "caption": "Six-foot-four Olivia Walker Porter shields Leo, Luna, and Stella high above Narragansett Bay in Episode 17: The Iron Point Firewall.",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-03a-birthday-movie-theater.jpg",
+        "alt": "Matt laughing in his manual wheelchair inside a warm 1999 movie theater auditorium sharing popcorn with Sarah on his right and Shiloh on his left",
+        "caption": "Scene 7 of 15 (1:42) — Matt celebrates his May 2, 1999 birthday afternoon at the cinema sharing popcorn with Sarah and Shiloh.",
+        "width": 1280,
+        "height": 720
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e009-c012-p001-rockies-sightseer-lounge-2003.jpg",
-        "alt": "Inside a sunlit glass-domed Sightseer Lounge train car climbing through the snow-dusted Rocky Mountains in July 2003, Leo, Luna, Stella, and six-foot-four Olivia laugh together around an accessible observation bay.",
-        "caption": "Climbing through the Rockies together aboard the Great North American Rail Excursion—now playable as an unclouded four-person round trip right from graduation night.",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06a-shiloh-guitar-solo.jpg",
+        "alt": "Shiloh seated on her wooden studio stool beside a grinning Matt in his wheelchair, playing a guitar solo on her unbranded crimson electric guitar",
+        "caption": "Scene 13 of 15 (3:23) — Shiloh shreds the twenty-eight-second guitar solo on her wooden studio stool right beside Matt's desk.",
+        "width": 1280,
+        "height": 720
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e018-c002-p001-older-leo-iron-point-family-2024.jpg",
-        "alt": "On a rainy coastal evening inside their lamp-lit Iron Point living room years later, bearded adult Leo Porter sits in his wheelchair sharing an affectionate conversation on his symbol-grid communicator with sisters Stella and Luna beside steaming ceramic mugs.",
-        "caption": "Forty years from Ludlow Road: rain on the bay window in Episode 18: The Long Coastal Years.",
-        "width": 2816,
-        "height": 1536
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-07-kodiak-living-room-sanctuary.jpg",
+        "alt": "Matt smiling peacefully in his wheelchair in the warm lamp-lit living room as Kodiak the Siberian Husky rests his chin across Matt's lap, flanked by Sarah and Shiloh",
+        "caption": "Scene 15 of 15 (4:26) — Safe in the lamp-lit living room behind locked doors, Kodiak rests his chin gently across Matt's lap beside Sarah and Shiloh.",
+        "width": 1280,
+        "height": 720
       }
     ]
   }
