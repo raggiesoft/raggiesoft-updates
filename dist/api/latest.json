@@ -1,21 +1,28 @@
 {
-  "totalUpdates": 54,
+  "totalUpdates": 55,
   "perPage": 10,
   "totalPages": 6,
   "latest": {
-    "number": 54,
-    "slug": "crimson-node-chapter-6-matts-bedtime-memory-of-the-colos",
-    "title": "Crimson Node Chapter 6: Matt's Bedtime Memory of The Colossal Kid",
-    "summary": "Expanded the late-night ending of Chapter 6, Part 2 in Crimson Node—lying safe at home beside Sarah after Prom, Matt makes sense of the ballroom ambush by remembering two-year-old Benny Kowalski and the shattered Rockhouse Cafe neon guitar in The Colossal Kid.",
-    "timestamp": "2026-12-08T07:26:28-05:00",
-    "formattedEastern": "Dec 8, 2026, 7:26 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/crimson-node-chapter-6-matts-bedtime-memory-of-the-colos",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-lobby-lifeline-sanctuary.jpg",
+    "number": 55,
+    "slug": "crimson-node-commencement-summer-test-drive-albemarle-ba",
+    "title": "Crimson Node Commencement, Summer Test Drive & Albemarle Band Lore",
+    "summary": "Published Chapters 10 and 11 of Crimson Node with two new scene illustrations, and unified Courtney Evans's University of the Piedmont scholarship, Kids House home, and rotating vocal role across Engine Room Records, The Listening Room, and the Lore Encyclopedia.",
+    "timestamp": "2026-12-08T08:44:12-05:00",
+    "formattedEastern": "Dec 8, 2026, 8:44 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/crimson-node-commencement-summer-test-drive-albemarle-ba",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c010-p001-northwood-graduation-charlottesville-reveal.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-lobby-lifeline-sanctuary.jpg",
-        "alt": "Late at night in the quiet burgundy-draped lobby of Crystal Affairs Banquet Hall, a calm but exhausted Matt Miller sits in his manual wheelchair holding tightly onto kneeling Courtney Evans's hand like a lifeline while six-foot-four Sarah Miller rests grounding hands on his shoulders and exchanges a quiet, resolved look with Valerie Evans.",
-        "caption": "May 15, 1999 — Safe at last after leaving Crystal Affairs Banquet Hall, Matt carries Courtney home with his family and finally makes quiet sense of the night in the dark of his own bedroom.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c010-p001-northwood-graduation-charlottesville-reveal.jpg",
+        "alt": "Outside the Tidewater Convention Center in royal-blue Northwood High graduation robes over soft cotton t-shirts, Courtney Evans kneels at eye level beside Matt Miller's manual wheelchair holding her University of the Piedmont merit scholarship letter while Sarah Miller beams behind him.",
+        "caption": "Chapter 10 — Commencement: Courtney reveals her University of the Piedmont merit scholarship and off-campus Kids House waiver outside the Tidewater Convention Center.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c011-p001-virginia-beach-test-drive-move-in.jpg",
+        "alt": "Inside Matt Miller's sunlit white-walled bedroom in Virginia Beach with his abstract crayon drawings taped above the wooden headboard and movie posters above the dresser, Courtney Evans smiles beside her navy duffel bags as Matt taps his two-finger green light onto her forearm alongside Shiloh Brooks and Sarah Miller.",
+        "caption": "Chapter 11 — The Virginia Beach Test Drive: Courtney moves in after turning eighteen to train alongside Shiloh Brooks under Charge Nurse Sarah Miller ahead of the July move to Albemarle County.",
         "width": 1200,
         "height": 675
       }
