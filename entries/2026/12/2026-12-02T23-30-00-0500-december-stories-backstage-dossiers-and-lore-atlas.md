@@ -8,6 +8,13 @@ areas:
   - "Backstage"
   - "Music & Engine Room"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/backstage-hub-og.jpg"
+    alt: "Warm archive showcase banner for RaggieSoft Backstage featuring behind-the-scenes correspondence, character dossiers, and companion notes across the RaggieSoft story universe."
+    caption: "Behind-the-scenes correspondence, bonus dossiers, and world guides inside RaggieSoft Backstage."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/story-crossroads-imprint.jpg"
+    alt: "Widescreen RaggieSoft Story Crossroads imprint banner showing an open illuminated volume and branching lantern signpost."
+    caption: "New interactive Story Crossroads chapters and companion routes across Ocean View Archives."
 links:
   - label: "Read at Ocean View Archives"
     url: "https://books.raggiesoft.com"

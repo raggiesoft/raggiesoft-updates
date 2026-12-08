@@ -7,6 +7,13 @@ areas:
   - "Books & Crossroads"
   - "Backstage"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rachel.jpg"
+    alt: "Widescreen illustrated cover plate for Rachel featuring the RaggieSoft Story Crossroads imprint seal."
+    caption: "Refined Story Crossroads signposts and complete standalone route endings across The Rachel Narrative."
+  - url: "https://assets.raggiesoft.com/raggiesoft-backstage/images/og/rachel-collection-og.jpg"
+    alt: "RaggieSoft Backstage collection banner for The Rachel Narrative highlighting bonus dossiers and behind-the-scenes family archives."
+    caption: "Synchronized RaggieSoft Backstage dossiers matching every route along the way."
 links:
   - label: "Read The Rachel Narrative"
     url: "https://books.raggiesoft.com/rachel"

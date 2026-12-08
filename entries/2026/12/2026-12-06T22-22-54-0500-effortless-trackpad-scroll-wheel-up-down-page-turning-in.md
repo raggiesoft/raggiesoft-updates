@@ -7,6 +7,13 @@ areas:
   - "Books & Crossroads"
   - "Desktop Apps"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-updates/images/hallie-jonah-apartment-quilt.jpg"
+    alt: "Cozy lamp-lit Cloudbrook Hollow bedroom with Hallie and Jonah's handmade patchwork quilt where the cousins curl up to test evening Book Reader spreads."
+    caption: "Curling up under the patchwork quilt with effortless one-spread-per-flick page turning and gentle Story Crossroads stops."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/og/oceanview-archives.jpg"
+    alt: "Sunlit Ocean View Archives reading room banner for RaggieSoft Book Reader."
+    caption: "Smooth Up/Down arrow keys, mouse scroll wheel support, and trackpad gestures in Book Pages mode."
 links:
   - label: "Open RaggieSoft Book Reader"
     url: "https://books.raggiesoft.com"

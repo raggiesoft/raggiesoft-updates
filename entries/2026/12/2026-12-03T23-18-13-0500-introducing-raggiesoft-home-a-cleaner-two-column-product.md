@@ -7,6 +7,13 @@ areas:
   - "Websites"
   - "Desktop Apps"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-launcher/images/og-launcher.jpg"
+    alt: "RaggieSoft Home and Launcher banner showcasing everyday reading, music, and gaming applications in a warm, clutter-free layout."
+    caption: "RaggieSoft Home welcomes everyday readers, listeners, and players right beside RaggieSoft Studio in our two-column Products menu."
+  - url: "https://assets.raggiesoft.com/raggiesoft-studio/keyart/keyart-publishing-studio.jpg"
+    alt: "Keyart preview of RaggieSoft Publishing Studio showing chapter layout, theme design, and digital book compilation tools."
+    caption: "Dedicated new overview pages for Publishing Studio and Audio Studio."
 links:
   - label: "Explore RaggieSoft Home (Launcher)"
     url: "https://launcher.raggiesoft.com"

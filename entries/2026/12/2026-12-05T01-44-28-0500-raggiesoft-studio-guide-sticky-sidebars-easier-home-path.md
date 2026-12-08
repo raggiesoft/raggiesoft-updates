@@ -7,6 +7,10 @@ areas:
   - "Websites"
   - "Desktop Apps"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-studio/previews/helpstudio-viewer-module.png"
+    alt: "RaggieSoft Studio documentation viewer preview showing clean sticky left-hand navigation and structured reference guides."
+    caption: "Sticky section sidebars, crisp navigation icons, and clearer pathways across RaggieSoft Studio."
 links:
   - label: "Visit RaggieSoft Studio"
     url: "https://raggiesoftstudio.com"

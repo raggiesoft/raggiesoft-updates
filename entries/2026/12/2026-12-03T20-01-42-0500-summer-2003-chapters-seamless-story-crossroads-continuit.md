@@ -6,6 +6,13 @@ summary: "Over evening mugs of hot chocolate in Cloudbrook Hollow, Hallie and Jo
 areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b013/last_morning_delaney_sentinel_hug_2003.jpg"
+    alt: "Inside the sunlit Delaney Street house on closing morning in Summer 2003, Michael and his younger sister Rachel share a fierce, protective farewell embrace surrounded by packed moving boxes."
+    caption: "Summer 2003 in Episode 13: closing morning on Delaney Street before stepping into Greenway Court."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b019/rich_court_trio_anchor.jpg"
+    alt: "Warm Virginia Beach family gathering on Rich Court uniting Michael, Rachel, and Ashley in an unhurried moment of shared sanctuary."
+    caption: "Unbroken Story Crossroads continuity from Rich Court and West Ghent all the way home to Virginia Beach."
 links:
   - label: "Read The Rachel Narrative"
     url: "https://books.raggiesoft.com/rachel"

@@ -7,6 +7,13 @@ areas:
   - "Websites"
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-updates/images/hallie-jonah-dispatch-desk.jpg"
+    alt: "Inside a cozy village flat in Cloudbrook Hollow, Vaeloria, maternal cousins Hallie Sutton and Jonah Holbrook sit side by side at their sunlit oak dispatch desk with steaming ceramic mugs of hot chocolate and an open leather-bound release ledger."
+    caption: "Live from Cloudbrook Hollow: Hallie Sutton and Jonah Holbrook at their oak dispatch desk in Vaeloria."
+  - url: "https://assets.raggiesoft.com/raggiesoft-updates/images/hallie-jonah-apartment-quilt.jpg"
+    alt: "Warm lamp-lit bedroom inside Hallie and Jonah's small one-bedroom Cloudbrook Hollow village apartment showing their colorful handmade patchwork quilt and timber-framed window overlooking Vaeloria's twin-moon dusk."
+    caption: "Our small one-bedroom flat in Cloudbrook Hollow, complete with the handmade patchwork quilt and twin-moon orchard view."
 links:
   - label: "Meet Hallie & Jonah"
     url: "https://updates.raggiesoft.com/about"

@@ -7,6 +7,13 @@ areas:
   - "Books"
   - "Websites"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/nichole.jpg"
+    alt: "Widescreen Story Crossroads cover artwork for Nichole featuring fraternal twins Patrick and Nichole Bennett."
+    caption: "Nichole joins the dedicated Story Crossroads bookshelf with five life-shaping signposts where Patrick and Nichole never separate."
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/nichole/shenandoah-e006-c003-p001-west-pasture-wing.jpg"
+    alt: "Sunlit step-free Shenandoah Valley farmhouse west pasture wing overlooking rolling Blue Ridge foothills."
+    caption: "One of five coequal horizons: building a step-free farmhouse wing together in the Shenandoah Valley."
 links:
   - label: "Open Story Crossroads Bookshelf"
     url: "https://books.raggiesoft.com/story-crossroads"

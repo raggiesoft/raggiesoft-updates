@@ -7,6 +7,10 @@ areas:
   - "Books & Crossroads"
   - "Websites"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/og/library-og.jpg"
+    alt: "Ocean View Archives Library catalog banner displaying illustrated RaggieSoft novel shelves and clean reading navigation."
+    caption: "Consistent top-bar navigation and a unified View menu across the Ocean View Archives Library and companion apps."
 links:
   - label: "Open RaggieSoft Book Reader"
     url: "https://books.raggiesoft.com/library"

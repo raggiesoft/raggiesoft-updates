@@ -7,6 +7,13 @@ areas:
   - "Desktop Apps"
   - "Websites"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/desktop-apps/windows/apps/installer-studio/screenshots/ide-wizard-designer.png"
+    alt: "RaggieSoft Installer Studio visual dialog designer workspace showing clean sidebar navigation and live setup page layout."
+    caption: "RaggieSoft Installer Studio Open Technical Preview 1 with its welcoming Start Page and visual wizard workspace."
+  - url: "https://assets.raggiesoft.com/desktop-apps/windows/apps/installer-studio/screenshots/helpviewer-contents.png"
+    alt: "Built-in offline Help viewer window displaying the structured twenty-chapter handbook beside the main workspace."
+    caption: "The expanded twenty-chapter built-in Help handbook opens instantly beside your project."
 links:
   - label: "Explore RaggieSoft Studio"
     url: "https://raggiesoftstudio.com"

@@ -7,6 +7,10 @@ areas:
   - "Books & Crossroads"
   - "Desktop Apps"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/og/oceanview-archives.jpg"
+    alt: "Warm sunlit Ocean View Archives reading room banner overlooking coastal bookshelves and open hardcover volumes in RaggieSoft Book Reader."
+    caption: "Book Pages mode brings open two-page hardcover spreads to wide screens across RaggieSoft Book Reader."
 links:
   - label: "Open RaggieSoft Book Reader"
     url: "https://books.raggiesoft.com"

@@ -6,6 +6,10 @@ summary: "Cleaned up punctuation, speech-board dialogue styling, chapter locatio
 areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/samantha/e004-c001-p001-northwood-pit-captain-samantha-morning-2001.jpg"
+    alt: "In the sunlit Northwood High School band room, front-ensemble pit captain Samantha Mercer in rectangular glasses stands protectively beside her younger brother Toby in his wheelchair near the marimbas and vibraphones."
+    caption: "Refined speech-board dialogue styling, crisp typography, and clear chapter locations across Samantha."
 links:
   - label: "Read Samantha in Ocean View Archives"
     url: "https://books.raggiesoft.com/samantha"

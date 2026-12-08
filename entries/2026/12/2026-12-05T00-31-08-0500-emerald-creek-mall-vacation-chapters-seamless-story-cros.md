@@ -6,6 +6,10 @@ summary: "Expanded the full August 2001 Emerald Creek Mall and Delaney Street va
 areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
+images:
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rachel/b009/delaney_sofa_bed_vacation_2001.jpg"
+    alt: "On a sunny August 2001 Saturday morning inside the Delaney Street living room, sixteen-year-old Michael and fourteen-year-old Rachel relax happily on the pull-out sofa bed surrounded by their dogs Baby and Archie."
+    caption: "August 2001 on Delaney Street: two unhurried weeks of Emerald Creek Mall outings and Saturday morning cereal on the sofa bed with Baby and Archie."
 links:
   - label: "Read Rachel in RaggieSoft Book Reader"
     url: "https://books.raggiesoft.com/rachel"
