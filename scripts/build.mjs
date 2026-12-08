@@ -843,6 +843,7 @@ function renderDocumentShell({
 
   <meta property="og:site_name" content="RaggieSoft Studio Updates" />
   <meta property="og:locale" content="en_US" />
+  <meta property="og:logo" content="https://assets.raggiesoft.com/common/images/favicons/web-app-manifest-512x512.png" />
   <meta property="og:type" content="${escapeHtml(ogType)}" />
   <meta property="og:title" content="${escapeHtml(safeTitle)}" />
   <meta property="og:description" content="${escapeHtml(safeDesc)}" />

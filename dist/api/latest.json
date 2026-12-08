@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 60,
+  "totalUpdates": 62,
   "perPage": 10,
-  "totalPages": 6,
+  "totalPages": 7,
   "latest": {
-    "number": 60,
-    "slug": "widescreen-story-cinema-song-preview-cards-across-every",
-    "title": "Widescreen Story Cinema Song Preview Cards Across Every Track in The Listening Room",
-    "summary": "Every song in The Listening Room now unfurls with its own widescreen Story Cinema preview card featuring scene artwork, artist emblem, song title, and album title whenever you share a link.",
-    "timestamp": "2026-12-08T11:49:34-05:00",
-    "formattedEastern": "Dec 8, 2026, 11:49 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/widescreen-story-cinema-song-preview-cards-across-every",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-safe-mode-og.jpg",
+    "number": 62,
+    "slug": "luna-leo-thanksgiving-mystery-gate-a5-reunion-polish",
+    "title": "Luna & Leo: Thanksgiving Mystery & Gate A5 Reunion Polish",
+    "summary": "Deepened the emotional Thanksgiving homecoming in Luna & Leo while keeping Clarissa's true cross-country scheme hidden until the very last moment in Kent.",
+    "timestamp": "2026-12-08T12:17:49-05:00",
+    "formattedEastern": "Dec 8, 2026, 12:17 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/luna-leo-thanksgiving-mystery-gate-a5-reunion-polish",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e012-c005-p015-orf-airport-reunion-gate-a5.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-safe-mode-og.jpg",
-        "alt": "Widescreen Story Cinema song preview card for Crimson Node's The Illusion: Syntax Error showing Courtney Evans singing passionately at the garage studio microphone while Matt Miller smiles from his wheelchair mixing desk and Sarah watches from the doorway, framed with the glowing red Crimson Node emblem",
-        "caption": "Every shared song link in The Listening Room now unfurls with its own widescreen Story Cinema preview card—like Courtney's Chorus One garage studio performance on Crimson Node's \"The Illusion: Syntax Error.\"",
-        "width": 1200,
-        "height": 630
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e012-c005-p015-orf-airport-reunion-gate-a5.jpg",
+        "alt": "Outside Gate A5 at Norfolk International Airport at night, exhausted Leo Porter in a grey sweatsuit sits in a wheelchair surrounded by his family sanctuary as weeping twin sister Luna embraces his chest, older sister Stella kneels kissing his hand, and six-foot-four Olivia stands tall beside them resting a steadying hand on Luna's shoulder.",
+        "caption": "Gate A5 at Norfolk International Airport: Luna holding Leo tight after believing all day she might never see her twin brother again.",
+        "width": 2816,
+        "height": 1536
       }
     ]
   }
