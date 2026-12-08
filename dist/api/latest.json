@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 59,
+  "totalUpdates": 60,
   "perPage": 10,
   "totalPages": 6,
   "latest": {
-    "number": 59,
-    "slug": "direct-stage-view-song-links-rich-social-previews-in-the",
-    "title": "Direct Stage View Song Links & Rich Social Previews in The Listening Room",
-    "summary": "Share any song or album in one click across The Listening Room web and desktop apps—including direct Stage View links that open straight into full-screen Story Cinema slideshows and sing-along lyrics.",
-    "timestamp": "2026-12-08T11:18:57-05:00",
-    "formattedEastern": "Dec 8, 2026, 11:18 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/direct-stage-view-song-links-rich-social-previews-in-the",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-00-crimson-node-intro.jpg",
+    "number": 60,
+    "slug": "widescreen-story-cinema-song-preview-cards-across-every",
+    "title": "Widescreen Story Cinema Song Preview Cards Across Every Track in The Listening Room",
+    "summary": "Every song in The Listening Room now unfurls with its own widescreen Story Cinema preview card featuring scene artwork, artist emblem, song title, and album title whenever you share a link.",
+    "timestamp": "2026-12-08T11:49:34-05:00",
+    "formattedEastern": "Dec 8, 2026, 11:49 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/widescreen-story-cinema-song-preview-cards-across-every",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-safe-mode-og.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-00-crimson-node-intro.jpg",
-        "alt": "Matt Miller in his manual wheelchair inside the crimson-lit garage studio resting his finger on the glowing red pointing stick of his angled black laptop",
-        "caption": "Direct Stage View links open songs like Crimson Node's \"The Illusion: Syntax Error\" straight into widescreen Story Cinema slideshows and synchronized sing-along lyrics.",
-        "width": 1280,
-        "height": 720
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-safe-mode-og.jpg",
+        "alt": "Widescreen Story Cinema song preview card for Crimson Node's The Illusion: Syntax Error showing Courtney Evans singing passionately at the garage studio microphone while Matt Miller smiles from his wheelchair mixing desk and Sarah watches from the doorway, framed with the glowing red Crimson Node emblem",
+        "caption": "Every shared song link in The Listening Room now unfurls with its own widescreen Story Cinema preview card—like Courtney's Chorus One garage studio performance on Crimson Node's \"The Illusion: Syntax Error.\"",
+        "width": 1200,
+        "height": 630
       }
     ]
   }
