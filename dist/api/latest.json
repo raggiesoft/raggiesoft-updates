@@ -1,23 +1,30 @@
 {
-  "totalUpdates": 45,
+  "totalUpdates": 46,
   "perPage": 10,
   "totalPages": 5,
   "latest": {
-    "number": 45,
-    "slug": "three-line-sing-along-lyrics-in-book-reader-one-click-ly",
-    "title": "Three-Line Sing-Along Lyrics in Book Reader & One-Click Lyrics in The Listening Room",
-    "summary": "Follow previous, current, and upcoming song lyrics right alongside your chapters in RaggieSoft Book Reader, and jump straight to synchronized sing-along lyrics in one click across The Listening Room.",
-    "timestamp": "2026-12-07T19:52:32-05:00",
-    "formattedEastern": "Dec 7, 2026, 7:52 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/three-line-sing-along-lyrics-in-book-reader-one-click-ly",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/library-hero/crimson-node.jpg",
+    "number": 46,
+    "slug": "story-cinema-stage-syntax-error-showcase-calm-new-listen",
+    "title": "Story Cinema Stage, Syntax Error Showcase & Calm New Listening Room Home",
+    "summary": "Launched widescreen Story Cinema slideshows and a live song-driven sound meter in The Listening Room Stage, debuted a seven-scene Story Cinema showcase for Crimson Node's The Illusion: Syntax Error, added Repeat inside Stage, and streamlined the Home screen across web, Mac, and Windows.",
+    "timestamp": "2026-12-07T20:40:58-05:00",
+    "formattedEastern": "Dec 7, 2026, 8:40 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/story-cinema-stage-syntax-error-showcase-calm-new-listen",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-04-guardians-wall-rejection.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/library-hero/crimson-node.jpg",
-        "alt": "Illustrated cover artwork for Crimson Node featuring glowing crimson circuitry in the dark.",
-        "caption": "Sing along to chapter soundtracks like Crimson Node's The Illusion: Syntax Error with a steady three-line lyric display in Book Reader and one-click Sing-Along views in The Listening Room.",
-        "width": 2400,
-        "height": 1260
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-04-guardians-wall-rejection.jpg",
+        "alt": "Tall raven-haired Sarah with arms crossed and Shiloh standing shoulder-to-shoulder beside Matt in his wheelchair, rejecting Courtney Evans in the Northwood High hallway",
+        "caption": "Scene 5 of 7 in Story Cinema for The Illusion: Syntax Error — newly appointed legal guardians Sarah and Shiloh close ranks beside Matt in the Northwood High hallway.",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
+        "alt": "Matt smiling at his laptop desk in the Crimson Node recording studio surrounded by Shiloh on electric guitar, Sarah on bass, Emily at the vocal microphone, and Rachel on drums",
+        "caption": "Scene 7 of 7 — three years later inside the Crimson Node garage studio, Matt drives the final chorus surrounded by Shiloh, Sarah, Emily, and Rachel.",
+        "width": 1280,
+        "height": 720
       }
     ]
   }
