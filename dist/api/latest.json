@@ -1,30 +1,37 @@
 {
-  "totalUpdates": 46,
+  "totalUpdates": 47,
   "perPage": 10,
   "totalPages": 5,
   "latest": {
-    "number": 46,
-    "slug": "story-cinema-stage-syntax-error-showcase-calm-new-listen",
-    "title": "Story Cinema Stage, Syntax Error Showcase & Calm New Listening Room Home",
-    "summary": "Launched widescreen Story Cinema slideshows and a live song-driven sound meter in The Listening Room Stage, debuted a seven-scene Story Cinema showcase for Crimson Node's The Illusion: Syntax Error, added Repeat inside Stage, and streamlined the Home screen across web, Mac, and Windows.",
-    "timestamp": "2026-12-07T20:40:58-05:00",
-    "formattedEastern": "Dec 7, 2026, 8:40 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/story-cinema-stage-syntax-error-showcase-calm-new-listen",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-04-guardians-wall-rejection.jpg",
+    "number": 47,
+    "slug": "luna-leo-joins-story-crossroads-with-twelve-interactive",
+    "title": "Luna & Leo Joins Story Crossroads With Twelve Interactive Turning Points & Thirty Scene Illustrations",
+    "summary": "Promoted Luna & Leo into an interactive RaggieSoft Story Crossroads novel with twelve branching choices, twenty-five story routes, thirty scene illustrations, and two new Rhode Island coastal eras.",
+    "timestamp": "2026-12-07T20:46:15-05:00",
+    "formattedEastern": "Dec 7, 2026, 8:46 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/luna-leo-joins-story-crossroads-with-twelve-interactive",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e017-c001-p001-narragansett-esplanade-sky-platform-2006.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-04-guardians-wall-rejection.jpg",
-        "alt": "Tall raven-haired Sarah with arms crossed and Shiloh standing shoulder-to-shoulder beside Matt in his wheelchair, rejecting Courtney Evans in the Northwood High hallway",
-        "caption": "Scene 5 of 7 in Story Cinema for The Illusion: Syntax Error — newly appointed legal guardians Sarah and Shiloh close ranks beside Matt in the Northwood High hallway.",
-        "width": 1280,
-        "height": 720
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e017-c001-p001-narragansett-esplanade-sky-platform-2006.jpg",
+        "alt": "On the sunlit elevated glass sky platform of Narragansett Esplanade Station overlooking Narragansett Bay sailboats, six-foot-four wavy dirty-blonde Olivia Walker Porter stands calmly with folded arms in front of Leo Porter in his blue manual wheelchair flanked by sisters Luna and Stella in matching navy BSU shirts while Clarissa Pritchard gestures across the platform.",
+        "caption": "Six-foot-four Olivia Walker Porter shields Leo, Luna, and Stella high above Narragansett Bay in Episode 17: The Iron Point Firewall.",
+        "width": 1376,
+        "height": 768
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
-        "alt": "Matt smiling at his laptop desk in the Crimson Node recording studio surrounded by Shiloh on electric guitar, Sarah on bass, Emily at the vocal microphone, and Rachel on drums",
-        "caption": "Scene 7 of 7 — three years later inside the Crimson Node garage studio, Matt drives the final chorus surrounded by Shiloh, Sarah, Emily, and Rachel.",
-        "width": 1280,
-        "height": 720
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e009-c012-p001-rockies-sightseer-lounge-2003.jpg",
+        "alt": "Inside a sunlit glass-domed Sightseer Lounge train car climbing through the snow-dusted Rocky Mountains in July 2003, Leo, Luna, Stella, and six-foot-four Olivia laugh together around an accessible observation bay.",
+        "caption": "Climbing through the Rockies together aboard the Great North American Rail Excursion—now playable as an unclouded four-person round trip right from graduation night.",
+        "width": 1376,
+        "height": 768
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e018-c002-p001-older-leo-iron-point-family-2024.jpg",
+        "alt": "On a rainy coastal evening inside their lamp-lit Iron Point living room years later, bearded adult Leo Porter sits in his wheelchair sharing an affectionate conversation on his symbol-grid communicator with sisters Stella and Luna beside steaming ceramic mugs.",
+        "caption": "Forty years from Ludlow Road: rain on the bay window in Episode 18: The Long Coastal Years.",
+        "width": 2816,
+        "height": 1536
       }
     ]
   }
