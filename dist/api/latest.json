@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 62,
+  "totalUpdates": 63,
   "perPage": 10,
   "totalPages": 7,
   "latest": {
-    "number": 62,
-    "slug": "luna-leo-thanksgiving-mystery-gate-a5-reunion-polish",
-    "title": "Luna & Leo: Thanksgiving Mystery & Gate A5 Reunion Polish",
-    "summary": "Deepened the emotional Thanksgiving homecoming in Luna & Leo while keeping Clarissa's true cross-country scheme hidden until the very last moment in Kent.",
-    "timestamp": "2026-12-08T12:17:49-05:00",
-    "formattedEastern": "Dec 8, 2026, 12:17 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/luna-leo-thanksgiving-mystery-gate-a5-reunion-polish",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e012-c005-p015-orf-airport-reunion-gate-a5.jpg",
+    "number": 63,
+    "slug": "unobstructed-full-screen-stage-views-modals-sidebars-acr",
+    "title": "Unobstructed Full-Screen Stage Views, Modals & Sidebars Across the RaggieSoft Network",
+    "summary": "Opening full-screen Story Cinema Stage View, pop-up dialogs, or slide-out reading drawers on any RaggieSoft website now sits cleanly in front of the top RaggieSoft Network bar.",
+    "timestamp": "2026-12-08T12:22:54-05:00",
+    "formattedEastern": "Dec 8, 2026, 12:22 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/unobstructed-full-screen-stage-views-modals-sidebars-acr",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-safe-mode-og.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e012-c005-p015-orf-airport-reunion-gate-a5.jpg",
-        "alt": "Outside Gate A5 at Norfolk International Airport at night, exhausted Leo Porter in a grey sweatsuit sits in a wheelchair surrounded by his family sanctuary as weeping twin sister Luna embraces his chest, older sister Stella kneels kissing his hand, and six-foot-four Olivia stands tall beside them resting a steadying hand on Luna's shoulder.",
-        "caption": "Gate A5 at Norfolk International Airport: Luna holding Leo tight after believing all day she might never see her twin brother again.",
-        "width": 2816,
-        "height": 1536
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-safe-mode-og.jpg",
+        "alt": "Widescreen Story Cinema song preview card for Crimson Node's The Illusion: Syntax Error showing Courtney Evans singing passionately at the garage studio microphone while Matt Miller smiles from his wheelchair mixing desk",
+        "caption": "Opening a Direct Stage View link or full-screen theater dialog now fills the entire browser window cleanly without the top RaggieSoft Network ribbon overlapping the controls.",
+        "width": 1200,
+        "height": 630
       }
     ]
   }

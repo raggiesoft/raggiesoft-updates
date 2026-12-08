@@ -5,7 +5,22 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-08T17:17:49.000Z</updated>
+  <updated>2026-12-08T17:22:54.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/unobstructed-full-screen-stage-views-modals-sidebars-acr</id>
+    <title>Update #63: Unobstructed Full-Screen Stage Views, Modals &amp; Sidebars Across the RaggieSoft Network</title>
+    <link href="https://updates.raggiesoft.com/entry/unobstructed-full-screen-stage-views-modals-sidebars-acr" rel="alternate" type="text/html" />
+    <published>2026-12-08T17:22:54.000Z</published>
+    <updated>2026-12-08T17:22:54.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Opening full-screen Story Cinema Stage View, pop-up dialogs, or slide-out reading drawers on any RaggieSoft website now sits cleanly in front of the top RaggieSoft Network bar.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-safe-mode-og.jpg&quot; width=&quot;1200&quot; height=&quot;630&quot; alt=&quot;Widescreen Story Cinema song preview card for Crimson Node&amp;#39;s The Illusion: Syntax Error showing Courtney Evans singing passionately at the garage studio microphone while Matt Miller smiles from his wheelchair mixing desk&quot; /&gt;&lt;figcaption&gt;Opening a Direct Stage View link or full-screen theater dialog now fills the entire browser window cleanly without the top RaggieSoft Network ribbon overlapping the controls.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Jonah had barely taken a sip of his hot chocolate here at our Cloudbrook Hollow desk when we opened a fresh Stage View link in our browser and spotted the top RaggieSoft Network switcher peeking right over the top row of theater buttons—so I (Hallie, claiming cousin credit for the eagle-eyed catch) rolled up my sleeves with him to tidy up our layering across the whole network!&lt;/p&gt;
+&lt;p&gt;Here is what we polished across every RaggieSoft website:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Clean Full-Screen Stage Views &amp;amp; Pop-Up Dialogs&lt;/strong&gt;: Whenever you open the full-screen Story Cinema Stage, Share window, search panel, or lyric booklet in &lt;strong&gt;The Listening Room&lt;/strong&gt;—or any pop-up dialog across our sister sites—the top RaggieSoft Network bar now steps politely behind the full-screen view so every top button and control stays completely clear.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Smooth Dropdowns &amp;amp; Slide-Out Reading Drawers&lt;/strong&gt;: Hovering or clicking any menu in the top RaggieSoft Network bar still floats cleanly over every page header, while slide-out chapter drawers in &lt;strong&gt;Ocean View Book Reader&lt;/strong&gt; now glide cleanly across the full height of the screen on tablets and phones.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/luna-leo-thanksgiving-mystery-gate-a5-reunion-polish</id>
     <title>Update #62: Luna &amp; Leo: Thanksgiving Mystery &amp; Gate A5 Reunion Polish</title>
