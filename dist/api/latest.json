@@ -1,30 +1,30 @@
 {
-  "totalUpdates": 49,
+  "totalUpdates": 50,
   "perPage": 10,
   "totalPages": 5,
   "latest": {
-    "number": 49,
-    "slug": "crimson-node-senior-prom-deepening-true-overview-complet",
-    "title": "Crimson Node Senior Prom Deepening, True Overview & Complete Spring 1999 Chapter Headers",
-    "summary": "Deepened the emotional turning point at the May 1999 Northwood High Senior Prom in Crimson Node, replaced the novel's library overview to spotlight Matt and Sarah Miller, and completed spring 1999 dates, Virginia Beach locations, and character perspectives across every chapter.",
-    "timestamp": "2026-12-07T21:41:26-05:00",
-    "formattedEastern": "Dec 7, 2026, 9:41 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/crimson-node-senior-prom-deepening-true-overview-complet",
-    "image": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/matt-sarah-shiloh.jpg",
+    "number": 50,
+    "slug": "crimson-node-senior-prom-carousels-monday-morning-at-the",
+    "title": "Crimson Node Senior Prom Carousels & Monday Morning at the Magistrate's Window",
+    "summary": "Added four Senior Prom scene illustrations across Chapter 6 of Crimson Node, sharpened Sarah Miller's midnight clinical protection in the banquet hall lobby, and added an 8:15 AM stop at the Virginia Beach Magistrate's Office in Chapter 8 where Sarah swears out an arrest warrant against Richard Sterling.",
+    "timestamp": "2026-12-07T22:12:06-05:00",
+    "formattedEastern": "Dec 7, 2026, 10:12 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/crimson-node-senior-prom-carousels-monday-morning-at-the",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-ballroom-grounding-perimeter.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/matt-sarah-shiloh.jpg",
-        "alt": "Inside the sunlit wood-paneled Miller family living room on May 2, 1999 beside eighteen and twenty birthday balloons and a frosted birthday cake, towering dark-haired Sarah Miller and maternal cousin Shiloh sandwich smiling eighteen-year-old Matt Miller in his manual wheelchair in a warm birthday embrace.",
-        "caption": "May 2, 1999 in Virginia Beach: towering older sister Sarah and cousin Shiloh sandwich eighteen-year-old Matt Miller on their shared triple birthday.",
-        "width": 2400,
-        "height": 1792
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p002-ballroom-grounding-perimeter.jpg",
+        "alt": "On the polished hardwood dance floor of Crystal Affairs Banquet Hall under crystal chandeliers, Courtney Evans kneels at eye level in her slate-blue satin prom gown cradling tear-streaked Matt Miller's hands to calm his breathing while six-foot-four sister Sarah Miller stands tall directly behind his manual wheelchair as an unbreakable protective wall and Principal Bernard Morgan gestures a dark-suited administrator out the rear doors.",
+        "caption": "Part 2: The Aftermath — Six-foot-four Sarah Miller forms an unbreakable perimeter behind Matt's chair while Courtney kneels at eye level to anchor him.",
+        "width": 1200,
+        "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-lore/shiloh/images/story/log-02.jpg",
-        "alt": "Beneath blue and gold Northwood Lions banners in the sunlit Northwood High School Commons, blonde senior Courtney Evans leans down to hug smiling Matt Miller in his manual wheelchair while daytime aide Arthur Vance stands watchfully a few paces behind them in his navy polo shirt and staff lanyard.",
-        "caption": "Inside the Northwood High Commons before the storm: Courtney Evans, Matt Miller, and daytime aide Arthur Vance.",
-        "width": 2048,
-        "height": 2048
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-ballroom-spotlight-before-halt.jpg",
+        "alt": "Inside Crystal Affairs Banquet Hall at 10:30 PM on May 15, 1999, smiling eighteen-year-old Matt Miller in a black tuxedo and bow tie propels his manual wheelchair into a warm golden spotlight across the hardwood floor toward Courtney Evans standing under a second spotlight while applauding Northwood High classmates and Sarah Miller watch from the edge.",
+        "caption": "Part 1: The Senior Prom — One fleeting, radiant heartbeat under the Crystal Affairs spotlight right before the district administrator steps onto the floor.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
