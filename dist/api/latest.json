@@ -1,28 +1,35 @@
 {
-  "totalUpdates": 55,
+  "totalUpdates": 56,
   "perPage": 10,
   "totalPages": 6,
   "latest": {
-    "number": 55,
-    "slug": "crimson-node-commencement-summer-test-drive-albemarle-ba",
-    "title": "Crimson Node Commencement, Summer Test Drive & Albemarle Band Lore",
-    "summary": "Published Chapters 10 and 11 of Crimson Node with two new scene illustrations, and unified Courtney Evans's University of the Piedmont scholarship, Kids House home, and rotating vocal role across Engine Room Records, The Listening Room, and the Lore Encyclopedia.",
-    "timestamp": "2026-12-08T08:44:12-05:00",
-    "formattedEastern": "Dec 8, 2026, 8:44 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/crimson-node-commencement-summer-test-drive-albemarle-ba",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c010-p001-northwood-graduation-charlottesville-reveal.jpg",
+    "number": 56,
+    "slug": "crimson-node-book-two-arrival-garage-startup-20-scene-sy",
+    "title": "Crimson Node Book Two Arrival, Garage Startup & 20-Scene Syntax Error Showcase",
+    "summary": "Opened Book Two of Crimson Node as Matt, Courtney, Sarah, Shiloh, and the cousins move into the Albemarle County Kids House and launch their garage band, and expanded The Illusion: Syntax Error in The Listening Room to 20 Story Cinema scenes featuring Courtney Evans singing lead vocals.",
+    "timestamp": "2026-12-08T09:10:17-05:00",
+    "formattedEastern": "Dec 8, 2026, 9:10 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/crimson-node-book-two-arrival-garage-startup-20-scene-sy",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c001-p001-albemarle-kids-house-move-in-nest.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c010-p001-northwood-graduation-charlottesville-reveal.jpg",
-        "alt": "Outside the Tidewater Convention Center in royal-blue Northwood High graduation robes over soft cotton t-shirts, Courtney Evans kneels at eye level beside Matt Miller's manual wheelchair holding her University of the Piedmont merit scholarship letter while Sarah Miller beams behind him.",
-        "caption": "Chapter 10 — Commencement: Courtney reveals her University of the Piedmont merit scholarship and off-campus Kids House waiver outside the Tidewater Convention Center.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c001-p001-albemarle-kids-house-move-in-nest.jpg",
+        "alt": "Inside the sunlit living room of the Albemarle County Kids House covered wall-to-wall with thick dark-navy gymnastic mats, Matt Miller beams from his wheelchair greeted by Siberian Huskies Kodiak and Echo while Courtney Evans kneels beside him alongside Sarah, Shiloh, and Jessica.",
+        "caption": "Book Two, Chapter 1 — Two Houses Off Route 29: Moving into the wall-to-wall gymnastic-mat nest of the Northern Albemarle County Kids House with Kodiak, Echo, Maverick, and the cousins.",
         "width": 1200,
         "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c011-p001-virginia-beach-test-drive-move-in.jpg",
-        "alt": "Inside Matt Miller's sunlit white-walled bedroom in Virginia Beach with his abstract crayon drawings taped above the wooden headboard and movie posters above the dresser, Courtney Evans smiles beside her navy duffel bags as Matt taps his two-finger green light onto her forearm alongside Shiloh Brooks and Sarah Miller.",
-        "caption": "Chapter 11 — The Virginia Beach Test Drive: Courtney moves in after turning eighteen to train alongside Shiloh Brooks under Charge Nurse Sarah Miller ahead of the July move to Albemarle County.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e002-c002-p001-courtney-pitches-syntax-error-garage.jpg",
+        "alt": "Inside the moving-blanket-lined Kids House garage studio at the foot of the wooden wheelchair ramp, Courtney Evans stands beside the center microphone holding her handwritten spiral lyric notebook as she pitches singing The Illusion: Syntax Error to Matt, Shiloh, Jessica, Rachel, and Sarah.",
+        "caption": "Book Two, Chapter 2 — The Red Pointing Stick: Inside the sound-dampened two-car garage, Courtney pitches turning their May 1999 high school crash into The Illusion: Syntax Error and claims lead vocals herself.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
+        "alt": "Matt Miller grinning at his laptop desk in the Crimson Node garage studio surrounded by Courtney Evans belting into the studio microphone, Shiloh Brooks seated on her stool playing crimson electric guitar, Jessica Brooks on dark electric bass beside her analog keyboards, and Rachel Miller on drums.",
+        "caption": "The Listening Room 20-Scene Story Cinema Showcase: Regenerated full-band garage chorus and evening gymnastic-mat sanctuary plates featuring Courtney Evans on lead vocals.",
         "width": 1200,
         "height": 675
       }
