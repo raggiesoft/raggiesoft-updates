@@ -1,44 +1,37 @@
 {
-  "totalUpdates": 43,
+  "totalUpdates": 44,
   "perPage": 10,
   "totalPages": 5,
   "latest": {
-    "number": 43,
-    "slug": "from-the-2004-courthouse-pact-to-lake-massawippi-uncle-d",
-    "title": "From the 2004 Courthouse Pact to Lake Massawippi & Uncle David's Poutine Bar",
-    "summary": "Added six new illustrated plates across Beyond Words contrasting Alex and Chloé's 2004 Virginia Beach Circuit Courthouse marriage of convenience with their full 2010 Lake Massawippi celebration—from Megan pushing Alex down the lakeside aisle and their standing romantic kiss to Uncle David's celebratory poutine bar.",
-    "timestamp": "2026-12-07T17:30:54-05:00",
-    "formattedEastern": "Dec 7, 2026, 5:30 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/from-the-2004-courthouse-pact-to-lake-massawippi-uncle-d",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg",
+    "number": 44,
+    "slug": "the-listening-room-stage-backstage-refresh-companion-swi",
+    "title": "The Listening Room Stage, Backstage Refresh, Companion Switchers & Edge-to-Edge App Icons",
+    "summary": "Upgraded The Listening Room across the web, Mac, iPhone, iPad, Apple TV, Apple Vision Pro, and Windows with adaptable layout styles, a full-screen Listening Stage, sound presets, playlists, and portable backups; refreshed RaggieSoft Backstage with saved favorite dossiers and offline saving; added one-click companion switchers across Book Reader, The Listening Room, and Backstage; and unveiled full-bleed app icons everywhere.",
+    "timestamp": "2026-12-07T19:02:14-05:00",
+    "formattedEastern": "Dec 7, 2026, 7:02 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/the-listening-room-stage-backstage-refresh-companion-swi",
+    "image": "https://assets.raggiesoft.com/engine-room-records/images/logos/listening-room-app-icon.png",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2004_virginia_beach_courthouse_justice_of_the_peace_rings.jpg",
-        "alt": "Inside a sunlit wood-paneled civil chamber at the Virginia Beach Circuit Courthouse on January 5, 2004, eighteen-year-old Alex Miller sits in his spoked silver manual wheelchair wearing a crisp light-blue button-down shirt with his chunky beige 1999 Quantum Communicator laptop mounted on his tray angled toward his eyes, holding hands with eighteen-year-old Chloé Mason in a modest cornflower-blue dress before the Justice of the Peace while twenty-one-year-old Best Woman Megan Carter presents two slender gold bands and Mémère Madeleine dabs happy tears on the front oak bench.",
-        "caption": "January 5, 2004 at the Virginia Beach Circuit Courthouse: two eighteen-year-old best friends exchange simple gold bands before the Justice of the Peace to forge ironclad next-of-kin protection.",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/engine-room-records/images/logos/listening-room-app-icon.png",
+        "alt": "Full-bleed midnight navy emblem for The Listening Room featuring a golden studio vinyl record and headphones surrounded by cyan and magenta soundwaves.",
+        "caption": "The Listening Room emblem, now available across the web, Mac, Windows, iPhone, iPad, Apple Vision Pro, and Apple TV.",
+        "width": 1024,
+        "height": 1024
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_megan_symbolic_aisle_push.jpg",
-        "alt": "On the sunlit golden-hour flagstone lakeside terrace of Le Manoir Massawippi overlooking vibrant autumn hills across Lake Massawippi, twenty-eight-year-old Best Woman Megan Carter in her emerald-green gown walks steadily down the white-chair aisle gripping the rear push handles of twenty-five-year-old groom Alex Miller's matte-black Quantum Glide power wheelchair—pushing her seated, tuxedo-clad cousin whose hands rest calmly in his lap off the joystick in pure tribute to their lifelong bond—toward the white floral arch.",
-        "caption": "October 8, 2010 on the lakeside terrace of Le Manoir Massawippi: with Alex's motorized chair in ceremonial freewheel and his hands resting calmly off the joystick, Best Woman Megan pushes her cousin down the flagstone aisle.",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/logos/book-reader-app-icon.png",
+        "alt": "Full-bleed midnight navy emblem for RaggieSoft Book Reader showing an open illuminated golden book resting above flowing teal ocean waves.",
+        "caption": "RaggieSoft Book Reader sports a new edge-to-edge open-book and ocean-wave emblem that fills your Mac Dock and mobile home screen cleanly.",
+        "width": 1024,
+        "height": 1024
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_romantic_kiss.jpg",
-        "alt": "Beneath the white floral arch on the sunlit flagstone terrace of Le Manoir Massawippi overlooking autumn Lake Massawippi, twenty-five-year-old Alex Miller—securely cradled in the eighty-degree reclined standing column, padded chest harness, pelvic belt, steel-mounted anterior knee bolsters, and strapped footplates of his matte-black Quantum Glide standing wheelchair—holds bride Chloé Miller in her ivory lace gown by the waist for an unhurried, deeply romantic eye-to-eye wedding kiss while Best Woman Megan Carter and the entire wedding crowd stand and applaud.",
-        "caption": "Six and a half years after their shy courthouse vow, Alex and Chloé share an unhurried, deeply romantic eye-to-eye wedding kiss beneath the floral arch as the entire lakeside terrace rises to its feet.",
-        "width": 1376,
-        "height": 768
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_manoir_celebratory_poutine_victory.jpg",
-        "alt": "Inside the warm string-lit stone-and-timber reception ballroom of Le Manoir Massawippi behind a newly drawn burgundy velvet curtain, jovial silver-haired Uncle David Leclerc—wearing a crisp white chef's apron tied proudly over his black tuxedo and bow tie—hands the first steaming porcelain plate of authentic Québécois poutine across pans of golden hand-cut fries, white squeaky cheese curds, and a copper pot of rich sauce brune gravy to seated twenty-five-year-old groom Alex Miller in his matte-black Quantum Glide powerchair, flanked by laughing bride Chloé and grinning Best Woman Megan.",
-        "caption": "The meal Alex waited all night for: Uncle David Leclerc in his crisp chef's apron over his tuxedo serves the very first steaming plate of authentic Saint-Hyacinthe poutine.",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/logos/backstage-app-icon.png",
+        "alt": "Full-bleed midnight navy emblem for RaggieSoft Backstage featuring a golden director clapperboard and archival dossier wrapped in a crimson velvet ribbon.",
+        "caption": "RaggieSoft Backstage receives a matching edge-to-edge golden clapperboard and crimson velvet ribbon emblem alongside saved favorite dossiers.",
+        "width": 1024,
+        "height": 1024
       }
     ]
   }
