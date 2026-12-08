@@ -9,7 +9,7 @@ areas:
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
   - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c009-p001-senior-honors-street-clothes-solidarity.jpg"
-    alt: "Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller pauses his manual wheelchair in wide-eyed astonishment with Sarah Miller behind him as Courtney Evans and all eighty-two senior honorees greet him in everyday cotton t-shirts, jeans, khakis, and sneakers."
+    alt: "Inside the warmly lit Northwood High School auditorium on June 3, 1999 beside the low cedar wheelchair stage ramp, eighteen-year-old Matt Miller pauses his manual wheelchair in wide-eyed astonishment with Sarah Miller behind him as Courtney Evans and all eighty-two senior honorees greet him in everyday jeans, cotton t-shirts, and sneakers."
     caption: "RaggieSoft Backstage — The Wire: How eighty-two Northwood High seniors organized overnight—and how the twenty-six medalists who missed Prom learned why they were standing up to Central Office."
 links:
   - label: "Open The Wire on RaggieSoft Backstage"
