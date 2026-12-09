@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://updates.raggiesoft.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/2</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/6</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/7</loc>
@@ -30,11 +30,11 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/about</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/archive</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch</loc>
@@ -299,5 +299,9 @@
   <url>
     <loc>https://updates.raggiesoft.com/entry/gentler-lettering-for-julian-leo-nicholes-spoken-words</loc>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://updates.raggiesoft.com/entry/clearer-spoken-tablet-voices-across-eighteen-ocean-view</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
 </urlset>
