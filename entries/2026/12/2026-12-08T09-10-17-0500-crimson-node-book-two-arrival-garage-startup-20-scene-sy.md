@@ -22,7 +22,7 @@ links:
   - label: "Read Book Two, Chapter 1: Two Houses Off Route 29"
     url: "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-1-two-houses-off-route-29-saturday-july-17-1999/the-wall-to-wall-nest-three-huskies-the-garage-ramp"
   - label: "Read Book Two, Chapter 2: The Red Pointing Stick"
-    url: "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-the-flight-path-syntax-error"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape"
   - label: "Watch the 20-Scene Syntax Error Showcase in The Listening Room"
     url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-syntax-error"
 ---

@@ -1,23 +1,30 @@
 {
-  "totalUpdates": 67,
+  "totalUpdates": 68,
   "perPage": 10,
   "totalPages": 7,
   "latest": {
-    "number": 67,
-    "slug": "clearer-spoken-tablet-voices-across-eighteen-ocean-view",
-    "title": "Clearer Spoken & Tablet Voices Across Eighteen Ocean View Archives Stories",
-    "summary": "Restored true spoken dialogue, quiet inner thoughts, signs, and broadcast voices across eighteen books so talking-tablet styling and read-aloud announcements appear only when a character is genuinely speaking through their communication device, and polished proper names throughout Luna & Leo, Nichole, and Julian.",
-    "timestamp": "2026-12-09T00:14:03-05:00",
-    "formattedEastern": "Dec 9, 2026, 12:14 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/clearer-spoken-tablet-voices-across-eighteen-ocean-view",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e004-c008-p001-magnabyte-opus-setup-1999.jpg",
+    "number": 68,
+    "slug": "crimson-node-winter-break-rehearsals-earning-candidate-t",
+    "title": "Crimson Node Winter Break Rehearsals & Earning Candidate Take Four",
+    "summary": "Expanded Book Two of Crimson Node across Chapters 2 and 3 so the Kids House band builds its music realistically over nineteen days of crossed-out notebook drafts, half-speed metronome drills, hilarious blown passes, and earning Candidate Take Four of The Illusion: Syntax Error.",
+    "timestamp": "2026-12-09T16:53:45-05:00",
+    "formattedEastern": "Dec 9, 2026, 4:53 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/crimson-node-winter-break-rehearsals-earning-candidate-t",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/e004-c008-p001-magnabyte-opus-setup-1999.jpg",
-        "alt": "At a wide oak desk in Stella's warm lamplit living room in October 1999, fourteen-year-old twins Leo, in his manual wheelchair, and Luna sit side by side typing happily on two vintage beige workstations flanking a printer while Stella lowers a vinyl record onto her wooden turntable.",
-        "caption": "Luna & Leo — Every spoken voice, quiet thought, and communication device across the library now rings clear and true.",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
+        "alt": "Matt Miller grinning at his laptop desk in the Crimson Node garage studio surrounded by Courtney Evans singing into the studio microphone, Shiloh Brooks seated on her stool playing crimson electric guitar, Jessica Brooks on electric bass beside her two-tier analog keyboards, and Rachel Miller on drums.",
+        "caption": "Book Two, Chapter 3 — After nineteen days of rehearsals and three flawed attempts, Take Four of The Illusion: Syntax Error earns the very first spot in Matt's Candidate Takes folder.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06a-shiloh-guitar-solo.jpg",
+        "alt": "Shiloh Brooks seated on her armless wooden studio stool three feet from a smiling Matt Miller in his wheelchair, closing her eyes as she plays a guitar solo on her crimson electric guitar.",
+        "caption": "Book Two, Chapter 3 — Days of half-speed metronome practice pay off as Shiloh locks her twenty-eight-second guitar lead right into Rachel's drum pocket.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
