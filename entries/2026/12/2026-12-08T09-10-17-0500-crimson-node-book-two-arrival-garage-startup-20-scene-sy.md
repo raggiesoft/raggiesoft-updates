@@ -24,7 +24,7 @@ links:
   - label: "Read Book Two, Chapter 2: The Red Pointing Stick"
     url: "https://books.raggiesoft.com/crimson-node/book-2-the-albemarle-sanctuary/chapter-2-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-the-flight-path-syntax-error"
   - label: "Watch the 20-Scene Syntax Error Showcase in The Listening Room"
-    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-safe-mode"
+    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-syntax-error"
 ---
 Jonah just topped off both of our stoneware mugs with warm cinnamon-dusted stovetop hot chocolate here at our Cloudbrook Hollow desk while the late-morning light spilled across our maps, and he didn't even protest when I pulled my eight-hour-and-thirty-four-minute older-cousin privilege to spin Track 04 of Crimson Node at full volume while we proofed the new plates!
 

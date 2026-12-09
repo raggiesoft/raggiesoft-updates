@@ -9,12 +9,12 @@ areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
-  - url: "https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-safe-mode-og.jpg"
+  - url: "https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-syntax-error-og.jpg"
     alt: "Widescreen Story Cinema song preview card for Crimson Node's The Illusion: Syntax Error showing Courtney Evans singing passionately at the garage studio microphone while Matt Miller smiles from his wheelchair mixing desk"
     caption: "Opening a Direct Stage View link or full-screen theater dialog now fills the entire browser window cleanly without the top RaggieSoft Network ribbon overlapping the controls."
 links:
   - label: "Open The Illusion: Syntax Error in Stage View"
-    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-safe-mode?stage=1"
+    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-syntax-error?stage=1"
   - label: "Visit RaggieSoft Home"
     url: "https://raggiesoft.com"
 ---

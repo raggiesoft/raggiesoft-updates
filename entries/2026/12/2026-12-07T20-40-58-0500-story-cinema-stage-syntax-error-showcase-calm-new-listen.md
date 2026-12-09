@@ -19,7 +19,7 @@ links:
   - label: "Open The Listening Room"
     url: "https://music.raggiesoft.com"
   - label: "The Illusion: Syntax Error Song & Storyboard"
-    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-safe-mode"
+    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-syntax-error"
   - label: "Read Crimson Node in Book Reader"
     url: "https://books.raggiesoft.com/crimson-node"
 ---

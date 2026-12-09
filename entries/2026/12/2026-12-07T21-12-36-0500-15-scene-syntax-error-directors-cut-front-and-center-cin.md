@@ -22,7 +22,7 @@ links:
   - label: "Watch the 15-Scene Showcase on Home"
     url: "https://music.raggiesoft.com"
   - label: "The Illusion: Syntax Error Storyboard"
-    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-safe-mode"
+    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-syntax-error"
 ---
 Jonah just topped off our mugs from the saucepan on the Cloudbrook Hollow stove—extra dark cocoa with a pinch of nutmeg tonight—because neither of us could resist staying at the oak desk one more hour after seeing how alive Story Cinema felt in motion.
 

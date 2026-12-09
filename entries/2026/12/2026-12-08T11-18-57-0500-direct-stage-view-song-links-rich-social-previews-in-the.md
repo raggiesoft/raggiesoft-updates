@@ -13,7 +13,7 @@ images:
     caption: "Direct Stage View links open songs like Crimson Node's \"The Illusion: Syntax Error\" straight into widescreen Story Cinema slideshows and synchronized sing-along lyrics."
 links:
   - label: "Watch The Illusion: Syntax Error in Stage View"
-    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-safe-mode?stage=1"
+    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-syntax-error?stage=1"
   - label: "Open The Listening Room"
     url: "https://music.raggiesoft.com"
 ---

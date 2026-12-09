@@ -7,12 +7,12 @@ areas:
   - "Music & Engine Room"
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
-  - url: "https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-safe-mode-og.jpg"
+  - url: "https://assets.raggiesoft.com/engine-room-records/artists/crimson-node/2002-crimson-node/og/the-illusion-syntax-error-og.jpg"
     alt: "Widescreen Story Cinema song preview card for Crimson Node's The Illusion: Syntax Error showing Courtney Evans singing passionately at the garage studio microphone while Matt Miller smiles from his wheelchair mixing desk and Sarah watches from the doorway, framed with the glowing red Crimson Node emblem"
     caption: "Every shared song link in The Listening Room now unfurls with its own widescreen Story Cinema preview card—like Courtney's Chorus One garage studio performance on Crimson Node's \"The Illusion: Syntax Error.\""
 links:
   - label: "Experience The Illusion: Syntax Error in Stage View"
-    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-safe-mode?stage=1"
+    url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-syntax-error?stage=1"
   - label: "Explore The Listening Room"
     url: "https://music.raggiesoft.com"
 ---

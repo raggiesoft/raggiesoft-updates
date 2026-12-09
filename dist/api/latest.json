@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 64,
+  "totalUpdates": 65,
   "perPage": 10,
   "totalPages": 7,
   "latest": {
-    "number": 64,
-    "slug": "crimson-node-april-runway-sealed-senior-prom-ballot-box",
-    "title": "Crimson Node April Runway & Sealed Senior Prom Ballot Box",
-    "summary": "Expanded Matt and Courtney's happy Northwood High spring runway back to April 9, 1999 in Chapter 1, and added sixth-period Senior Prom King and Queen balloting plus the two-oh-five afternoon ballot-closed announcement in Chapter 2 ahead of the Friday afternoon fallout.",
-    "timestamp": "2026-12-08T12:27:33-05:00",
-    "formattedEastern": "Dec 8, 2026, 12:27 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/crimson-node-april-runway-sealed-senior-prom-ballot-box",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-01-hallway-illusion.jpg",
+    "number": 65,
+    "slug": "crimson-node-prom-night-comes-alive-two-songs-get-their",
+    "title": "Crimson Node Prom Night Comes Alive & Two Songs Get Their True Names",
+    "summary": "The three hours of Senior Prom in Crimson Node Chapter 6 now unfold with real activities and moments, including Courtney turning down every invitation to dance, and two Crimson Node songs in The Listening Room now carry web addresses that match their real titles.",
+    "timestamp": "2026-12-08T22:39:40-05:00",
+    "formattedEastern": "Dec 8, 2026, 10:39 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/crimson-node-prom-night-comes-alive-two-songs-get-their",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-01-hallway-illusion.jpg",
-        "alt": "Courtney Evans hugging Matt Miller in his manual wheelchair in the bright Northwood High School Commons while school aide Arthur Vance stands nearby.",
-        "caption": "Book One, Chapters 1 & 2 — Three full happy April weeks across the Northwood High Commons lead directly into Friday afternoon's sealed Senior Prom ballot box hours before the fallout.",
-        "width": 1280,
-        "height": 720
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
+        "alt": "Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before Senior Prom, Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin gown, as his tall sister Sarah Miller smiles behind his chair and Valerie Evans snaps a film photo from the archway.",
+        "caption": "Book One, Chapter 6 — Before the long evening at Crystal Affairs Banquet Hall begins.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
