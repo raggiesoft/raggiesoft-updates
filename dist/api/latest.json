@@ -1,28 +1,21 @@
 {
-  "totalUpdates": 68,
+  "totalUpdates": 69,
   "perPage": 10,
   "totalPages": 7,
   "latest": {
-    "number": 68,
-    "slug": "crimson-node-winter-break-rehearsals-earning-candidate-t",
-    "title": "Crimson Node Winter Break Rehearsals & Earning Candidate Take Four",
-    "summary": "Expanded Book Two of Crimson Node across Chapters 2 and 3 so the Kids House band builds its music realistically over nineteen days of crossed-out notebook drafts, half-speed metronome drills, hilarious blown passes, and earning Candidate Take Four of The Illusion: Syntax Error.",
-    "timestamp": "2026-12-09T16:53:45-05:00",
-    "formattedEastern": "Dec 9, 2026, 4:53 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/crimson-node-winter-break-rehearsals-earning-candidate-t",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
+    "number": 69,
+    "slug": "crimson-node-senior-prom-mirror-across-the-ballroom-floo",
+    "title": "Crimson Node Senior Prom Mirror Across the Ballroom Floor",
+    "summary": "Expanded Book One, Chapter 6 of Crimson Node across the three-hour Senior Prom wait so Matt's female classmates visit Table Four and kindly offer both upbeat and slow dances as friends, mirroring Courtney's steadfast refusals fifty feet across the floor.",
+    "timestamp": "2026-12-09T19:12:35-05:00",
+    "formattedEastern": "Dec 9, 2026, 7:12 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/crimson-node-senior-prom-mirror-across-the-ballroom-floo",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
-        "alt": "Matt Miller grinning at his laptop desk in the Crimson Node garage studio surrounded by Courtney Evans singing into the studio microphone, Shiloh Brooks seated on her stool playing crimson electric guitar, Jessica Brooks on electric bass beside her two-tier analog keyboards, and Rachel Miller on drums.",
-        "caption": "Book Two, Chapter 3 — After nineteen days of rehearsals and three flawed attempts, Take Four of The Illusion: Syntax Error earns the very first spot in Matt's Candidate Takes folder.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06a-shiloh-guitar-solo.jpg",
-        "alt": "Shiloh Brooks seated on her armless wooden studio stool three feet from a smiling Matt Miller in his wheelchair, closing her eyes as she plays a guitar solo on her crimson electric guitar.",
-        "caption": "Book Two, Chapter 3 — Days of half-speed metronome practice pay off as Shiloh locks her twenty-eight-second guitar lead right into Rachel's drum pocket.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c006-p001-evans-living-room-prom-photos.jpg",
+        "alt": "Inside the sunlit Evans living room in Virginia Beach on May 15, 1999 before leaving for Senior Prom, eighteen-year-old Matt Miller in a black tuxedo and bow tie beams up from his manual wheelchair while holding hands with Courtney Evans in her modest slate-blue satin prom gown as six-foot-four sister Sarah Miller smiles behind his chair and Valerie Evans snaps a film photo from the archway.",
+        "caption": "Book One, Chapter 6 — Even separated by fifty feet of polished oak inside Crystal Affairs Banquet Hall, neither Matt nor Courtney takes a single step onto the dance floor without the other.",
         "width": 1200,
         "height": 675
       }
