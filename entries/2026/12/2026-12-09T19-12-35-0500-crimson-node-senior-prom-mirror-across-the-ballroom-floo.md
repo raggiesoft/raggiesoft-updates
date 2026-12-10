@@ -12,7 +12,7 @@ images:
     caption: "Book One, Chapter 6 — Even separated by fifty feet of polished oak inside Crystal Affairs Banquet Hall, neither Matt nor Courtney takes a single step onto the dance floor without the other."
 links:
   - label: "Read Book 1, Chapter 6: The Senior Prom"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-assault"
+    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope"
 ---
 Jonah just poured two fresh mugs of stovetop hot chocolate at our oak desk here in Cloudbrook Hollow while twin-moon evening light settled over the orchard, and Hallie and I are delighted to share a warm, heartfelt addition to Book One, Chapter 6 of Crimson Node!
 

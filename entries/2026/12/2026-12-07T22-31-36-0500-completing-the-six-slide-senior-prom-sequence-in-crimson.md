@@ -15,7 +15,7 @@ images:
     caption: "Part 2, Slide 1 of 3 — Raw heartbreak under the spotlight as Sarah and Courtney rush in from both sides to pull Matt back from sensory terror."
 links:
   - label: "Part 1: The Request & The Assault"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-assault"
+    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope"
   - label: "Part 2: The Aftermath"
     url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath"
 ---
