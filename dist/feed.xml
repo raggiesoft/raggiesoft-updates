@@ -5,7 +5,23 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-13T06:36:04.000Z</updated>
+  <updated>2026-12-13T07:04:50.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/refreshed-raggiesoft-com-front-door-network-wide-languag</id>
+    <title>Update #87: Refreshed RaggieSoft.com Front Door, Network-Wide Language Memory &amp; Mobile Book Reader Polish</title>
+    <link href="https://updates.raggiesoft.com/entry/refreshed-raggiesoft-com-front-door-network-wide-languag" rel="alternate" type="text/html" />
+    <published>2026-12-13T07:04:50.000Z</published>
+    <updated>2026-12-13T07:04:50.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Reimagined RaggieSoft.com as a warm editorial cultural house with visual book, world, and seven-band music shelves plus live Cloudbrook Hollow dispatches, added network-wide language memory to the top network bar, and fixed mobile chapter breadcrumbs and Book Pages swiping in Book Reader.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/raggiesoft-valdaura/images/og/valdaura-home.jpg&quot; width=&quot;1200&quot; height=&quot;630&quot; alt=&quot;Sunlit Alpine vista of Puont-Aurel and the Golden Valley in the Republic of Valdaura.&quot; /&gt;&lt;figcaption&gt;RaggieSoft.com now opens onto visual shelves for novels, companion worlds, original albums, and live Cloudbrook Hollow dispatches — while remembering your chosen language across the entire network.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Jonah just topped off two fresh mugs of stovetop hot chocolate at our oak desk here in Cloudbrook Hollow while the first pale morning light touched the orchard trees outside, and since I am still eight hours and thirty-four minutes older, I claimed the warmer mug next to the brass chronometer before writing down everything we finished overnight.&lt;/p&gt;
+&lt;p&gt;First, we gave &lt;a href=&quot;https://raggiesoft.com&quot;&gt;RaggieSoft.com&lt;/a&gt; a warm, story-first front door worthy of how much the RaggieSoft family of worlds has grown. Instead of a tall dark split wall, the homepage now opens like an inviting cultural house where you can browse full-length book jackets across &lt;em&gt;Ocean View Archives&lt;/em&gt;, &lt;em&gt;RaggieSoft Story Crossroads&lt;/em&gt;, and &lt;em&gt;The Great Beyond&lt;/em&gt;, step directly into widescreen companion portals like &lt;a href=&quot;https://valdaura.raggiesoft.com&quot;&gt;Republica de Valdaura&lt;/a&gt;, &lt;a href=&quot;https://pieralta.raggiesoft.com&quot;&gt;Castèld de Pieralta&lt;/a&gt;, &lt;a href=&quot;https://cedarrun.raggiesoft.com&quot;&gt;Cedar Run&lt;/a&gt;, and &lt;a href=&quot;https://nebulae.raggiesoft.com&quot;&gt;RaggieSoft Nebulae&lt;/a&gt;, stream all seven original bands from &lt;em&gt;Engine Room Records&lt;/em&gt; in &lt;a href=&quot;https://music.raggiesoft.com&quot;&gt;The Listening Room&lt;/a&gt;, and read our three newest Cloudbrook Hollow studio dispatches right on the front page.&lt;/p&gt;
+&lt;p&gt;We also refined the nine-language flag selector so it feels completely at home in the &lt;a href=&quot;https://raggiesoft.com&quot;&gt;RaggieSoft.com&lt;/a&gt; header and added a matching flag menu to the shared top network bar across the entire RaggieSoft constellation. Wherever you pick American, British, or Canadian English, native Valdauràn, Québécois or European French, German, Czech, or Classical Roman Latin, the network remembers your preference and carries you smoothly into the matching language edition of RaggieSoft.com, Republica de Valdaura, and Castèld de Pieralta.&lt;/p&gt;
+&lt;p&gt;Finally, over in &lt;a href=&quot;https://books.raggiesoft.com&quot;&gt;RaggieSoft Book Reader&lt;/a&gt;, Jonah fixed two mobile reading snags on phones and compact tablets. Long book and chapter breadcrumb trails now sit cleanly on their own full-width top row above a tidy reading toolbar instead of getting squeezed beside the action buttons, and Book Pages mode now locks cleanly to a single screen height on mobile devices with smooth left-right swipes and thumb-flick page turns.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/nine-languages-on-the-raggiesoft-front-door-connected-to</id>
     <title>Update #86: Nine Languages on the RaggieSoft Front Door — Connected to Valdaura &amp; Castèld de Pieralta</title>

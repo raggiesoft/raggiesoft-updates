@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 86,
+  "totalUpdates": 87,
   "perPage": 10,
   "totalPages": 9,
   "latest": {
-    "number": 86,
-    "slug": "nine-languages-on-the-raggiesoft-front-door-connected-to",
-    "title": "Nine Languages on the RaggieSoft Front Door — Connected to Valdaura & Castèld de Pieralta",
-    "summary": "Upgraded RaggieSoft.com with nine selectable languages—including American, British, and Canadian English, Valdauràn, Québécois and European French, German, Czech, and Classical Roman Latin—synchronized automatically across Republica de Valdaura and Castèld de Pieralta.",
-    "timestamp": "2026-12-13T01:36:04-05:00",
-    "formattedEastern": "Dec 13, 2026, 1:36 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/nine-languages-on-the-raggiesoft-front-door-connected-to",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
+    "number": 87,
+    "slug": "refreshed-raggiesoft-com-front-door-network-wide-languag",
+    "title": "Refreshed RaggieSoft.com Front Door, Network-Wide Language Memory & Mobile Book Reader Polish",
+    "summary": "Reimagined RaggieSoft.com as a warm editorial cultural house with visual book, world, and seven-band music shelves plus live Cloudbrook Hollow dispatches, added network-wide language memory to the top network bar, and fixed mobile chapter breadcrumbs and Book Pages swiping in Book Reader.",
+    "timestamp": "2026-12-13T02:04:50-05:00",
+    "formattedEastern": "Dec 13, 2026, 2:04 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/refreshed-raggiesoft-com-front-door-network-wide-languag",
+    "image": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/og/valdaura-home.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
-        "alt": "Ben, Lucy, Maggie, and Grace standing together on the sunlit stone ramparts of Castèld de Pieralta overlooking the Golden Valley of Valdaura.",
-        "caption": "From Virginia Beach and Sherbrooke to the Golden Valley: The Keys to Pieralta, Republica de Valdaura, and Castèld de Pieralta now share one connected nine-language front door on RaggieSoft.com.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/og/valdaura-home.jpg",
+        "alt": "Sunlit Alpine vista of Puont-Aurel and the Golden Valley in the Republic of Valdaura.",
+        "caption": "RaggieSoft.com now opens onto visual shelves for novels, companion worlds, original albums, and live Cloudbrook Hollow dispatches — while remembering your chosen language across the entire network.",
         "width": 1200,
-        "height": 675
+        "height": 630
       }
     ]
   }
