@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 88,
+  "totalUpdates": 89,
   "perPage": 10,
   "totalPages": 9,
   "latest": {
-    "number": 88,
-    "slug": "high-quality-audio-streaming-smart-quality-mode-in-the-l",
-    "title": "High-Quality Audio Streaming & Smart Quality Mode in The Listening Room",
-    "summary": "Every song in The Listening Room now streams free in rich High Quality by default, with automatic Data Saver protection for mobile connections and a calmer, distraction-free album experience.",
-    "timestamp": "2026-12-13T18:45:35-05:00",
-    "formattedEastern": "Dec 13, 2026, 6:45 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/high-quality-audio-streaming-smart-quality-mode-in-the-l",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2011-starfield-calibration/social-preview.jpg",
+    "number": 89,
+    "slug": "instant-cover-postcards-whenever-you-share-a-story-or-so",
+    "title": "Instant Cover Postcards Whenever You Share a Story or Song",
+    "summary": "Sharing any RaggieSoft book, song, or world page in reading groups and social feeds now brings up crisp, full-width cover postcards right on the first paste.",
+    "timestamp": "2026-12-13T18:56:15-05:00",
+    "formattedEastern": "Dec 13, 2026, 6:56 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/instant-cover-postcards-whenever-you-share-a-story-or-so",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/waystation.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2011-starfield-calibration/social-preview.jpg",
-        "alt": "Starfield Calibration album artwork by The Stardust Engine under cosmic twin-moon starlight.",
-        "caption": "All 40 Engine Room Records releases now stream free in High Quality directly inside The Listening Room.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/waystation.jpg",
+        "alt": "Illustrated cover postcard for The Uncharted Waystation showing Gwen and Nolan under Vaeloria's twin moons beside a lantern-lit canal and aerial gondola",
+        "caption": "Every book and world link—like The Uncharted Waystation—now unfurls its full cover postcard immediately when shared with friends and book clubs.",
         "width": 1200,
-        "height": 630
+        "height": 675
       }
     ]
   }

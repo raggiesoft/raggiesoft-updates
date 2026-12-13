@@ -5,7 +5,21 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-13T23:45:35.000Z</updated>
+  <updated>2026-12-13T23:56:15.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/instant-cover-postcards-whenever-you-share-a-story-or-so</id>
+    <title>Update #89: Instant Cover Postcards Whenever You Share a Story or Song</title>
+    <link href="https://updates.raggiesoft.com/entry/instant-cover-postcards-whenever-you-share-a-story-or-so" rel="alternate" type="text/html" />
+    <published>2026-12-13T23:56:15.000Z</published>
+    <updated>2026-12-13T23:56:15.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Sharing any RaggieSoft book, song, or world page in reading groups and social feeds now brings up crisp, full-width cover postcards right on the first paste.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/waystation.jpg&quot; width=&quot;1200&quot; height=&quot;675&quot; alt=&quot;Illustrated cover postcard for The Uncharted Waystation showing Gwen and Nolan under Vaeloria&amp;#39;s twin moons beside a lantern-lit canal and aerial gondola&quot; /&gt;&lt;figcaption&gt;Every book and world link—like The Uncharted Waystation—now unfurls its full cover postcard immediately when shared with friends and book clubs.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Jonah just set two steaming mugs of stovetop hot chocolate down on our oak desk here in Cloudbrook Hollow while the twin moons started rising over the orchard outside our window, and of course I had to remind him that being eight hours and thirty-four minutes older means I get first pick of the marshmallows.&lt;/p&gt;
+&lt;p&gt;Tonight we finished a cozy quality-of-life polish across the entire RaggieSoft neighborhood for everyone who loves recommending favorite chapters, albums, and worlds to friends! Whenever you paste a link from Book Reader, The Listening Room, Lore, Story Crossroads, Pieralta, or any of our sister sites into a book club thread or group chat, the full-width cover postcard and emblem now pop right up on the very first try instead of making anyone wait on a blank preview card.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/high-quality-audio-streaming-smart-quality-mode-in-the-l</id>
     <title>Update #88: High-Quality Audio Streaming &amp; Smart Quality Mode in The Listening Room</title>
