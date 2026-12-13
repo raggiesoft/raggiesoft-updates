@@ -1,28 +1,21 @@
 {
-  "totalUpdates": 77,
+  "totalUpdates": 78,
   "perPage": 10,
   "totalPages": 8,
   "latest": {
-    "number": 77,
-    "slug": "valdaur-n-learners-dictionary-interactive-sanctuary-guid",
-    "title": "Valdauràn Learner’s Dictionary, Interactive Sanctuary Guides & Pure Real-Time Chronology",
-    "summary": "Added a six-language Valdauràn translation dictionary, fare-free rail planner, historical currency converter, constitutional gazette, and interactive 75-centimeter treasury vitrines across Valdaura and Pieralta, alongside a full real-time chronology polish of The Keys to Pieralta.",
-    "timestamp": "2026-12-12T21:54:03-05:00",
-    "formattedEastern": "Dec 12, 2026, 9:54 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/valdaur-n-learners-dictionary-interactive-sanctuary-guid",
+    "number": 78,
+    "slug": "classical-roman-latin-editions-across-valdaura-cast-ld-d",
+    "title": "Classical Roman Latin Editions Across Valdaura & Castèld de Pieralta",
+    "summary": "Added full Classical Roman Latin (SPQR) editions across both Republica de Valdaura and Castèld de Pieralta, plus Roman Latin translations in the interactive Valdauràn Learner's Dictionary.",
+    "timestamp": "2026-12-12T22:42:50-05:00",
+    "formattedEastern": "Dec 12, 2026, 10:42 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/classical-roman-latin-editions-across-valdaura-cast-ld-d",
     "image": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/renaissance-archive-library.jpg",
     "images": [
       {
         "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/renaissance-archive-library.jpg",
-        "alt": "Sunlight pouring across the two-story oak-paneled Renaissance Archive Library at Castèld de Pieralta.",
-        "caption": "La Biblioteca de Pieralta — inspiring the new interactive Valdauràn Translation Dictionary and 75-centimeter Treasury Vitrine Explorer.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/puont-aurel-central-concourse.jpg",
-        "alt": "The sunlit glass-and-iron train concourse of Puont-Aurel Central station with level platforms and zero ticket gates.",
-        "caption": "Puont-Aurel Central — home to the new fare-free TPV clockface trip planner.",
+        "alt": "The 15,000-volume Renaissance Archive Library inside Castèld de Pieralta, housing seven centuries of Latin and Valdauràn charters.",
+        "caption": "La Biblioteca de Pieralta — where Classical Roman Latin charters meet living Valdauràn across eight website languages.",
         "width": 1200,
         "height": 675
       }
