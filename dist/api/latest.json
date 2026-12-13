@@ -1,35 +1,28 @@
 {
-  "totalUpdates": 76,
+  "totalUpdates": 77,
   "perPage": 10,
   "totalPages": 8,
   "latest": {
-    "number": 76,
-    "slug": "the-keys-to-pieralta-complete-novel-backstage-dossiers-t",
-    "title": "The Keys to Pieralta: Complete Novel, Backstage Dossiers & Two Seven-Language Portals",
-    "summary": "Published the complete five-episode novel The Keys to Pieralta (50,100+ words across twenty chapters) on Ocean View Archives alongside four companion Backstage dossiers and two seven-language worldbuilding portals at valdaura.raggiesoft.com and pieralta.raggiesoft.com.",
-    "timestamp": "2026-12-12T20:49:51-05:00",
-    "formattedEastern": "Dec 12, 2026, 8:49 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/the-keys-to-pieralta-complete-novel-backstage-dossiers-t",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/pieralta.jpg",
+    "number": 77,
+    "slug": "valdaur-n-learners-dictionary-interactive-sanctuary-guid",
+    "title": "Valdauràn Learner’s Dictionary, Interactive Sanctuary Guides & Pure Real-Time Chronology",
+    "summary": "Added a six-language Valdauràn translation dictionary, fare-free rail planner, historical currency converter, constitutional gazette, and interactive 75-centimeter treasury vitrines across Valdaura and Pieralta, alongside a full real-time chronology polish of The Keys to Pieralta.",
+    "timestamp": "2026-12-12T21:54:03-05:00",
+    "formattedEastern": "Dec 12, 2026, 9:54 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/valdaur-n-learners-dictionary-interactive-sanctuary-guid",
+    "image": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/renaissance-archive-library.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/pieralta.jpg",
-        "alt": "On the sunlit stone ramparts of Castèld de Pieralta overlooking the Alpine gorge, birthday twins Ben Brown and Lucy Lawson sit wheel-to-wheel in their manual wheelchairs flanked by protective cousins Maggie and Grace beneath soaring thirteenth-century towers.",
-        "caption": "The Keys to Pieralta: Birthday twins Ben and Lucy alongside Maggie and Grace high atop Europe's best-preserved sanctuary fortress.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e001-c001-p001-siegecraft-ii-rainy-saturday.jpg",
-        "alt": "On a rainy November 1994 Saturday afternoon in a wood-paneled Virginia Beach den, Ben Brown and birthday-twin cousin Lucy Lawson sit wheel-to-wheel before a desktop monitor while cousins Maggie and Grace lean in pointing excitedly.",
-        "caption": "Episode 1: Studying the sixty-foot medieval wine-hoist chimney in Siegecraft II on a rainy Kempsville Saturday in 1994.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/renaissance-archive-library.jpg",
+        "alt": "Sunlight pouring across the two-story oak-paneled Renaissance Archive Library at Castèld de Pieralta.",
+        "caption": "La Biblioteca de Pieralta — inspiring the new interactive Valdauràn Translation Dictionary and 75-centimeter Treasury Vitrine Explorer.",
         "width": 1200,
         "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c001-p001c-tunnel-and-wine-hoist-lift.jpg",
-        "alt": "Leading directly from the basement tunnel onto the flat third-century Roman cellar floor of Castèld de Pieralta stands the freestanding aerospace-aluminum dual-wheelchair lift rising eighteen meters up the thirteenth-century stone wine-hoist shaft without touching a single medieval stone.",
-        "caption": "Episode 4: Beating Clip Seven's hundred and forty spiral stairs with a freestanding aerospace-aluminum dual-wheelchair hoist lift.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/puont-aurel-central-concourse.jpg",
+        "alt": "The sunlit glass-and-iron train concourse of Puont-Aurel Central station with level platforms and zero ticket gates.",
+        "caption": "Puont-Aurel Central — home to the new fare-free TPV clockface trip planner.",
         "width": 1200,
         "height": 675
       }
