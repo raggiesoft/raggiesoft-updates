@@ -1,28 +1,21 @@
 {
-  "totalUpdates": 85,
+  "totalUpdates": 86,
   "perPage": 10,
   "totalPages": 9,
   "latest": {
-    "number": 85,
-    "slug": "shared-language-memory-across-valdaura-cast-ld-de-pieral",
-    "title": "Shared Language Memory Across Valdaura & Castèld de Pieralta",
-    "summary": "Choosing your preferred language once on either the Republic of Valdaura portal or the Castèld de Pieralta sanctuary guide now remembers your choice on future visits and carries it seamlessly between both portals.",
-    "timestamp": "2026-12-13T01:17:45-05:00",
-    "formattedEastern": "Dec 13, 2026, 1:17 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/shared-language-memory-across-valdaura-cast-ld-de-pieral",
-    "image": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/casteld-de-pieralta-aerial.jpg",
+    "number": 86,
+    "slug": "nine-languages-on-the-raggiesoft-front-door-connected-to",
+    "title": "Nine Languages on the RaggieSoft Front Door — Connected to Valdaura & Castèld de Pieralta",
+    "summary": "Upgraded RaggieSoft.com with nine selectable languages—including American, British, and Canadian English, Valdauràn, Québécois and European French, German, Czech, and Classical Roman Latin—synchronized automatically across Republica de Valdaura and Castèld de Pieralta.",
+    "timestamp": "2026-12-13T01:36:04-05:00",
+    "formattedEastern": "Dec 13, 2026, 1:36 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/nine-languages-on-the-raggiesoft-front-door-connected-to",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/casteld-de-pieralta-aerial.jpg",
-        "alt": "Aerial view of Castèld de Pieralta crowning its forested Alpine limestone ridge above the Golden Valley pass.",
-        "caption": "Pick your preferred flag once at Castèld de Pieralta and travel straight into the Republic of Valdaura portal in the very same language.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/puont-aurel-central-concourse.jpg",
-        "alt": "Step-free concourse at Puont-Aurel Central station in the capital of the Republic of Valdaura.",
-        "caption": "Whether you read in American, British, or Canadian English, European or Québec French, German, Classical Roman Latin, or native Valdauràn, both portals stay in step.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
+        "alt": "Ben, Lucy, Maggie, and Grace standing together on the sunlit stone ramparts of Castèld de Pieralta overlooking the Golden Valley of Valdaura.",
+        "caption": "From Virginia Beach and Sherbrooke to the Golden Valley: The Keys to Pieralta, Republica de Valdaura, and Castèld de Pieralta now share one connected nine-language front door on RaggieSoft.com.",
         "width": 1200,
         "height": 675
       }
