@@ -1,45 +1,16 @@
 {
-  "totalUpdates": 81,
+  "totalUpdates": 82,
   "perPage": 10,
   "totalPages": 9,
   "latest": {
-    "number": 81,
-    "slug": "complete-illustrated-edition-of-the-keys-to-pieralta",
-    "title": "Complete Illustrated Edition of The Keys to Pieralta",
-    "summary": "Every chapter of The Keys to Pieralta now features full-color scene artwork across Ocean View Book Reader and downloadable eBooks, from Room 204 at Morrison Middle and Northwood High to Castèld de Pieralta and Checkpoint Delta.",
-    "timestamp": "2026-12-12T23:47:20-05:00",
-    "formattedEastern": "Dec 12, 2026, 11:47 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/complete-illustrated-edition-of-the-keys-to-pieralta",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e001-c002-p001-morrison-middle-french-one.jpg",
-    "images": [
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e001-c002-p001-morrison-middle-french-one.jpg",
-        "alt": "Inside Room 204 at Morrison Middle School in September 1997, French teacher Madame Garnier writes 'Ce matin' and 'Un pull' in white chalk on the green chalkboard while twelve-year-old Ben and Lucy sit wheel-to-wheel beside Maggie, Grace, and Josée.",
-        "caption": "Room 204 at Morrison Middle School (September 1997): the afternoon five Sherbrooke-trained neighbors realized classroom French came from the other side of the Atlantic.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e003-c003-p001-sherbrooke-fr-ca-courtyard-ambush.jpg",
-        "alt": "In the stone Middle Bailey of Castèld de Pieralta, Heritage Inspectors Marc-Antoine Bélanger and Geneviève Lavoie freeze pale-faced with a dropped silver pen on the flagstones as Grace angles Ben's laptop toward them beside Lucy, Maggie, and Uncle Marty.",
-        "caption": "Hail off a tin porch roof in Sherbrooke: Inspectors Bélanger and Lavoie meet ninety-five words a minute in La Cort Mezana.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c004-p002-sensory-christkindlmarkt-courtyard.jpg",
-        "alt": "At December twilight inside snow-dusted La Cort Bassa beneath Castèld de Pieralta's limestone towers, warm amber lanterns light spaced timber Christkindlmarkt stalls as Ben and Lucy share warm spiced cider mugs flanked by Maggie and Grace.",
-        "caption": "El Diluns Sensa Barreras: warm spiced cider, steady lantern light, and snow-cleared stone lanes during the quiet Monday evening Advent preview.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e005-c004-p002-eastern-terrace-sanctuary-bell-sunset.jpg",
-        "alt": "At golden May sunset on the limestone Eastern Palace Terrace of Castèld de Pieralta above the emerald Alpine gorge beneath flying republican and sanctuary banners, nineteen-year-old Ben and birthday-twin Lucy hold hands surrounded by their united fourteen-person Lawson and Thibault family.",
-        "caption": "Puorta Sempre Avièrta: all fourteen members of the united Lawson and Thibault household together beneath the bronze Sanctuary Bell.",
-        "width": 1200,
-        "height": 675
-      }
-    ]
+    "number": 82,
+    "slug": "calm-holiday-greeting-banner-snow-free-reading-across-al",
+    "title": "Calm Holiday Greeting Banner & Snow-Free Reading Across All RaggieSoft Websites",
+    "summary": "Retired the animated falling snow overlay across every RaggieSoft website and app while keeping a warm, quiet seasonal holiday greeting banner through New Year's Day.",
+    "timestamp": "2026-12-13T00:36:14-05:00",
+    "formattedEastern": "Dec 13, 2026, 12:36 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/calm-holiday-greeting-banner-snow-free-reading-across-al",
+    "image": null,
+    "images": []
   }
 }
