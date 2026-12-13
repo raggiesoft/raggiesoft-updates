@@ -16,9 +16,9 @@ images:
     caption: "Book Two, Chapter 3 — Days of half-speed metronome practice pay off as Shiloh locks her twenty-eight-second guitar lead right into Rachel's drum pocket."
 links:
   - label: "Read Book 2, Chapter 3: Fifty-Four Seconds of Scratch Tape"
-    url: "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-3-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape"
+    url: "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape"
   - label: "Read Book 2, Chapter 4: Scratch Pads & Candidate Takes"
-    url: "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four"
+    url: "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four"
   - label: "Listen to The Illusion: Syntax Error in The Listening Room"
     url: "https://music.raggiesoft.com/track/1-04-the-illusion-safe-mode"
 ---
