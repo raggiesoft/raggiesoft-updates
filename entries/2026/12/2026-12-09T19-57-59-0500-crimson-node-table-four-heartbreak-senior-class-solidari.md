@@ -12,9 +12,9 @@ images:
     caption: "Book One, Chapter 9 — The exact classmates whose hearts broke at Table Four watching Matt sit trapped on the sidelines at Senior Prom show up to Senior Honors Night in everyday cotton t-shirts, jeans, and sneakers so he never stands out alone."
 links:
   - label: "Read Book 1, Chapter 6: The Senior Prom"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope"
   - label: "Read Book 1, Chapter 9: Eighty-Two T-Shirts"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-10-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts"
 ---
 Hallie just topped off our mugs with warm stovetop hot chocolate at our Cloudbrook Hollow oak desk while evening starlight settled over the orchard, and Jonah and I are moved to share a deeper emotional thread connecting Chapters 6 and 9 of Crimson Node Book One!
 

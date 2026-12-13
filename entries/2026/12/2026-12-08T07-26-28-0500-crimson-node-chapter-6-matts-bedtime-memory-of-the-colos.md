@@ -12,7 +12,7 @@ images:
     caption: "May 15, 1999 — Safe at last after leaving Crystal Affairs Banquet Hall, Matt carries Courtney home with his family and finally makes quiet sense of the night in the dark of his own bedroom."
 links:
   - label: "Read Chapter 6, Part 2: The Aftermath"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath"
   - label: "Explore Crimson Node"
     url: "https://books.raggiesoft.com/crimson-node"
 ---

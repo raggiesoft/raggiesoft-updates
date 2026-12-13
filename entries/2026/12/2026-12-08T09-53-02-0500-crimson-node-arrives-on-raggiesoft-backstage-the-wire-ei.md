@@ -15,7 +15,7 @@ links:
   - label: "Open The Wire on RaggieSoft Backstage"
     url: "https://backstage.raggiesoft.com/books/crimson-node/the-wire-eighty-two-t-shirts"
   - label: "Read Chapter 9: The Fitting & Eighty-Two T-Shirts"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-9-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-10-senior-honors-night-june-2-3-1999/the-fitting-eighty-two-t-shirts"
   - label: "Browse the Crimson Node Backstage Archive"
     url: "https://backstage.raggiesoft.com/books/crimson-node"
 ---

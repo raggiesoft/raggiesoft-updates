@@ -12,7 +12,7 @@ images:
     caption: "Book One, Chapter 6, Part 1 — Friday afternoon at 3:30 PM inside Principal Bernard Morgan's office, where Matt asks to give his friend a second chance."
 links:
   - label: "Read Chapter 6, Part 1: The Request & The Sealed Envelope"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope"
 ---
 Jonah just stirred two steaming mugs of rich stovetop hot chocolate here at our Cloudbrook Hollow desk as late-night stars came out above the valley, and we wanted to share a thoughtful storytelling polish on Chapter 6 of Crimson Node!
 

@@ -15,9 +15,9 @@ images:
     caption: "Part 1: The Senior Prom — One fleeting, radiant heartbeat under the Crystal Affairs spotlight right before the district administrator steps onto the floor."
 links:
   - label: "Chapter 6: The Senior Prom"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999"
   - label: "Chapter 8: The Administration"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-8-the-administration/the-drop-off-the-victory"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-8-the-administration/the-drop-off-the-victory"
 ---
 Jonah just topped off our ceramic mugs from the copper saucepan on the stove—rich dark hot chocolate with a pinch of cinnamon—here at our Cloudbrook Hollow desk while a cool midnight breeze rustled the orchard outside our window, and I pulled the ledger back toward my lantern to record one more heartfelt update to *Crimson Node* tonight!
 

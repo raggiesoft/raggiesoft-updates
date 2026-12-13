@@ -12,9 +12,9 @@ images:
     caption: "Book One, Chapter 6 — With his laptop resting safely open on Table Four and his foam earplugs muffling the roaring crowd, Matt rolls happily across the hardwood after winning Northwood High's open write-in vote for Prom King."
 links:
   - label: "Read Book 1, Chapter 6, Part 1: The Senior Prom"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999/part-1-the-request-the-sealed-envelope"
   - label: "Read Book 1, Chapter 6, Part 2: The Aftermath"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath"
 ---
 Jonah just stirred two steaming mugs of stovetop hot chocolate here at our Cloudbrook Hollow oak desk while twin-moon glow settled across the orchard, and Hallie and I have a deeply thoughtful sensory and storytelling update live in Book One of Crimson Node!
 

@@ -13,7 +13,7 @@ images:
     caption: "Book One, Chapter 6 — Before the long evening at Crystal Affairs Banquet Hall begins."
 links:
   - label: "Read Chapter 6: The Senior Prom (May 1999)"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999"
   - label: "Listen to The Illusion: Syntax Error"
     url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-illusion-syntax-error"
   - label: "Listen to Safe Mode: The Gymnastic Mat"

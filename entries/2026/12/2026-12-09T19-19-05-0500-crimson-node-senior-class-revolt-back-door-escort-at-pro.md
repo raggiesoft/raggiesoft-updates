@@ -12,7 +12,7 @@ images:
     caption: "Book One, Chapter 6, Part 2 — While Sarah and Courtney shield Matt on the parquet, Principal Bernard Morgan and venue security hustle Richard Sterling out the rear service exit before the furious senior class can reach him."
 links:
   - label: "Read Book 1, Chapter 6, Part 2: The Aftermath"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999/part-2-the-aftermath"
 ---
 Hallie just warmed up a fresh pot of stovetop hot chocolate at our oak desk here in Cloudbrook Hollow as the evening breeze stirred outside our window, and Jonah and I have another dramatic expansion live in Book One, Chapter 6, Part 2 of Crimson Node!
 

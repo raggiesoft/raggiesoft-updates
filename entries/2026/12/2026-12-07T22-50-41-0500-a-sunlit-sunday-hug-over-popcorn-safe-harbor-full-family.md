@@ -12,7 +12,7 @@ images:
     caption: "Sunday, May 16, 1999 — Out of formalwear forever and safely home in the sunlit Miller living room, Matt and Courtney share a beaming hug beside their bowl of popcorn in full view of Sarah, David, Linda, and Valerie."
 links:
   - label: "Read Chapter 7: The Blueprint"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-7-the-blueprint/a-new-day-the-plan"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-7-the-blueprint/a-new-day-the-plan"
   - label: "Explore Crimson Node"
     url: "https://books.raggiesoft.com/crimson-node"
 ---

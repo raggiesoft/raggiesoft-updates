@@ -17,7 +17,7 @@ links:
   - label: "Read Crimson Node"
     url: "https://books.raggiesoft.com/crimson-node"
   - label: "Jump to Chapter 6: The Senior Prom"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-6-the-senior-prom-may-1999"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-6-the-senior-prom-may-1999"
 ---
 Jonah just simmered a fresh pot of velvety stovetop hot chocolate with extra marshmallows for our oak desk here in Cloudbrook Hollow while twin-moon starlight settled over the Vaeloria eaves, and after wrapping our patchwork quilt around my shoulders, we stayed up reading through one of the tenderest chapters in the Ocean View Archives.
 

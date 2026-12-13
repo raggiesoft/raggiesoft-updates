@@ -13,9 +13,9 @@ images:
     caption: "Book One, Chapters 1 & 2 — Three full happy April weeks across the Northwood High Commons lead directly into Friday afternoon's sealed Senior Prom ballot box hours before the fallout."
 links:
   - label: "Read Chapter 1: The Approach (Friday, April 9, 1999)"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-1-the-approach-friday-april-9-1999/anomalies"
   - label: "Read Chapter 2: The Core Ecosystem (Friday, April 30, 1999)"
-    url: "https://books.raggiesoft.com/crimson-node/book-1-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout"
+    url: "https://books.raggiesoft.com/crimson-node/book-2-the-illusion/chapter-2-the-core-ecosystem-friday-april-30-1999/the-commons-the-fallout"
 ---
 Jonah just poured a fresh round of warm stovetop hot chocolate into our favorite ceramic mugs here at our Cloudbrook Hollow desk as midday sunlight warmed the orchard outside, and we couldn't wait to share a wonderful timeline enrichment across the opening chapters of Crimson Node!
 
