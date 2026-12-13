@@ -1,16 +1,24 @@
 {
-  "totalUpdates": 83,
+  "totalUpdates": 84,
   "perPage": 10,
   "totalPages": 9,
   "latest": {
-    "number": 83,
-    "slug": "annual-july-13-birthday-first-anniversary-return-for-sec",
-    "title": "Annual July 13 Birthday & First-Anniversary Return for Second Star to the Right",
-    "summary": "Scheduled a quiet 24-hour return of our Sir Patrick Stewart tribute on October 28, 2027 and every summer thereafter on his July 13 birthday.",
-    "timestamp": "2026-12-13T00:49:57-05:00",
-    "formattedEastern": "Dec 13, 2026, 12:49 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/annual-july-13-birthday-first-anniversary-return-for-sec",
-    "image": null,
-    "images": []
+    "number": 84,
+    "slug": "lexic-n-valdaur-n-nine-language-dictionary-verb-companio",
+    "title": "Lexicòn Valdauràn — Nine-Language Dictionary & Verb Companion",
+    "summary": "Launched the full 459-headword, nine-language Lexicòn Valdauràn translation studio with offline browser support at valdaura.raggiesoft.com/learn/lexicon alongside upgraded Windows and Mac, iPhone, iPad, and Vision editions.",
+    "timestamp": "2026-12-13T01:05:31-05:00",
+    "formattedEastern": "Dec 13, 2026, 1:05 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/lexic-n-valdaur-n-nine-language-dictionary-verb-companio",
+    "image": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/renaissance-archive-library.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/renaissance-archive-library.jpg",
+        "alt": "Warm sunlit Renaissance Archive Library at Castèld de Pieralta lined with carved oak bookcases and accessible reading tables.",
+        "caption": "La Biblioteca de Pieralta — inspiration for the expanded 459-headword, nine-language Lexicòn Valdauràn reference studio.",
+        "width": 1200,
+        "height": 675
+      }
+    ]
   }
 }
