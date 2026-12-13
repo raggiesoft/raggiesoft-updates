@@ -1,21 +1,28 @@
 {
-  "totalUpdates": 84,
+  "totalUpdates": 85,
   "perPage": 10,
   "totalPages": 9,
   "latest": {
-    "number": 84,
-    "slug": "lexic-n-valdaur-n-nine-language-dictionary-verb-companio",
-    "title": "Lexicòn Valdauràn — Nine-Language Dictionary & Verb Companion",
-    "summary": "Launched the full 459-headword, nine-language Lexicòn Valdauràn translation studio with offline browser support at valdaura.raggiesoft.com/learn/lexicon alongside upgraded Windows and Mac, iPhone, iPad, and Vision editions.",
-    "timestamp": "2026-12-13T01:05:31-05:00",
-    "formattedEastern": "Dec 13, 2026, 1:05 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/lexic-n-valdaur-n-nine-language-dictionary-verb-companio",
-    "image": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/renaissance-archive-library.jpg",
+    "number": 85,
+    "slug": "shared-language-memory-across-valdaura-cast-ld-de-pieral",
+    "title": "Shared Language Memory Across Valdaura & Castèld de Pieralta",
+    "summary": "Choosing your preferred language once on either the Republic of Valdaura portal or the Castèld de Pieralta sanctuary guide now remembers your choice on future visits and carries it seamlessly between both portals.",
+    "timestamp": "2026-12-13T01:17:45-05:00",
+    "formattedEastern": "Dec 13, 2026, 1:17 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/shared-language-memory-across-valdaura-cast-ld-de-pieral",
+    "image": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/casteld-de-pieralta-aerial.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/renaissance-archive-library.jpg",
-        "alt": "Warm sunlit Renaissance Archive Library at Castèld de Pieralta lined with carved oak bookcases and accessible reading tables.",
-        "caption": "La Biblioteca de Pieralta — inspiration for the expanded 459-headword, nine-language Lexicòn Valdauràn reference studio.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/casteld-de-pieralta-aerial.jpg",
+        "alt": "Aerial view of Castèld de Pieralta crowning its forested Alpine limestone ridge above the Golden Valley pass.",
+        "caption": "Pick your preferred flag once at Castèld de Pieralta and travel straight into the Republic of Valdaura portal in the very same language.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/puont-aurel-central-concourse.jpg",
+        "alt": "Step-free concourse at Puont-Aurel Central station in the capital of the Republic of Valdaura.",
+        "caption": "Whether you read in American, British, or Canadian English, European or Québec French, German, Classical Roman Latin, or native Valdauràn, both portals stay in step.",
         "width": 1200,
         "height": 675
       }

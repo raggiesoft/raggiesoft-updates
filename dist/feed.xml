@@ -5,7 +5,22 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-13T06:05:31.000Z</updated>
+  <updated>2026-12-13T06:17:45.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/shared-language-memory-across-valdaura-cast-ld-de-pieral</id>
+    <title>Update #85: Shared Language Memory Across Valdaura &amp; Castèld de Pieralta</title>
+    <link href="https://updates.raggiesoft.com/entry/shared-language-memory-across-valdaura-cast-ld-de-pieral" rel="alternate" type="text/html" />
+    <published>2026-12-13T06:17:45.000Z</published>
+    <updated>2026-12-13T06:17:45.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Choosing your preferred language once on either the Republic of Valdaura portal or the Castèld de Pieralta sanctuary guide now remembers your choice on future visits and carries it seamlessly between both portals.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/raggiesoft-valdaura/images/casteld-de-pieralta-aerial.jpg&quot; width=&quot;1200&quot; height=&quot;675&quot; alt=&quot;Aerial view of Castèld de Pieralta crowning its forested Alpine limestone ridge above the Golden Valley pass.&quot; /&gt;&lt;figcaption&gt;Pick your preferred flag once at Castèld de Pieralta and travel straight into the Republic of Valdaura portal in the very same language.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/raggiesoft-valdaura/images/puont-aurel-central-concourse.jpg&quot; width=&quot;1200&quot; height=&quot;675&quot; alt=&quot;Step-free concourse at Puont-Aurel Central station in the capital of the Republic of Valdaura.&quot; /&gt;&lt;figcaption&gt;Whether you read in American, British, or Canadian English, European or Québec French, German, Classical Roman Latin, or native Valdauràn, both portals stay in step.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Jonah just set two fresh mugs of stovetop hot chocolate down on our oak desk here in Cloudbrook Hollow while twin-moon starlight settled over the orchard outside, and I could not resist reminding him by eight hours and thirty-four minutes of older-cousin authority that travelers crossing between a sanctuary fortress and its capital should never have to repeat themselves at the gate.&lt;/p&gt;
+&lt;p&gt;Starting tonight, both &lt;strong&gt;Castèld de Pieralta&lt;/strong&gt; and the &lt;strong&gt;Republic of Valdaura&lt;/strong&gt; remember the language flag you choose across all eight editions—including native Valdauràn, British, American, and Canadian English, German, European and Sherbrooke French, and Classical Roman Latin. First-time visitors arriving for the very first time are still welcomed in native Valdauràn with a gentle one-click flag banner matched to their reader settings, and the moment you choose a language on either site, both portals remember your preference on return visits and keep your chosen language active whenever you hop between the castle, Checkpoint Delta Museum, the Republic archives, and &lt;em&gt;Lexicòn Valdauràn&lt;/em&gt;.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/lexic-n-valdaur-n-nine-language-dictionary-verb-companio</id>
     <title>Update #84: Lexicòn Valdauràn — Nine-Language Dictionary &amp; Verb Companion</title>
