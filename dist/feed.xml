@@ -5,7 +5,22 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-13T07:04:50.000Z</updated>
+  <updated>2026-12-13T23:45:35.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/high-quality-audio-streaming-smart-quality-mode-in-the-l</id>
+    <title>Update #88: High-Quality Audio Streaming &amp; Smart Quality Mode in The Listening Room</title>
+    <link href="https://updates.raggiesoft.com/entry/high-quality-audio-streaming-smart-quality-mode-in-the-l" rel="alternate" type="text/html" />
+    <published>2026-12-13T23:45:35.000Z</published>
+    <updated>2026-12-13T23:45:35.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Every song in The Listening Room now streams free in rich High Quality by default, with automatic Data Saver protection for mobile connections and a calmer, distraction-free album experience.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2011-starfield-calibration/social-preview.jpg&quot; width=&quot;1200&quot; height=&quot;630&quot; alt=&quot;Starfield Calibration album artwork by The Stardust Engine under cosmic twin-moon starlight.&quot; /&gt;&lt;figcaption&gt;All 40 Engine Room Records releases now stream free in High Quality directly inside The Listening Room.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Jonah just set two steaming mugs of thick stovetop hot chocolate onto our oak desk here in Cloudbrook Hollow while the twin moons of Vaeloria climbed over the snowy orchard ridge, and I—Hallie, happily pulling my eight-hour-and-thirty-four-minute older-cousin rank—got the honor of pressing play on the very first full High-Quality stream in The Listening Room.&lt;/p&gt;
+&lt;p&gt;Starting tonight, every single playable song across all eight Engine Room Records bands streams free in crisp High Quality right inside The Listening Room on the web and our companion desktop apps. We also built a thoughtful Smart Quality mode that automatically switches to Data Saver whenever you are listening over a mobile or hotspot connection, plus a one-click quality switcher right in the player bar and Settings page whenever you want full manual control.&lt;/p&gt;
+&lt;p&gt;While we were tidying the shelves around our ledger, we also retired the end-of-song pop-up banner, placed direct Listening Room playback front and center on every album and song page with external music app links kept quietly at the side, and parked the merchandise storefront under a calm Coming Soon sign so nothing interrupts the music, lyrics, and Story Cinema scenes. Settle in with a warm mug of cocoa and turn the volume up!&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/refreshed-raggiesoft-com-front-door-network-wide-languag</id>
     <title>Update #87: Refreshed RaggieSoft.com Front Door, Network-Wide Language Memory &amp; Mobile Book Reader Polish</title>
