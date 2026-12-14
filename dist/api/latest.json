@@ -1,21 +1,28 @@
 {
-  "totalUpdates": 102,
+  "totalUpdates": 103,
   "perPage": 10,
   "totalPages": 11,
   "latest": {
-    "number": 102,
-    "slug": "all-nine-languages-across-the-listening-room-cleaner-sta",
-    "title": "All Nine Languages Across The Listening Room & Cleaner Stage View Pauses",
-    "summary": "Expanded nine-language menus, Stage View controls, and instant language switching across The Listening Room while refining vocal-pause countdown dots to appear strictly during active instrumental breaks.",
-    "timestamp": "2026-12-13T23:57:47-05:00",
-    "formattedEastern": "Dec 13, 2026, 11:57 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/all-nine-languages-across-the-listening-room-cleaner-sta",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-02a-courtney-vocal-booth-chorus.jpg",
+    "number": 103,
+    "slug": "cedar-run-episode-2-meet-pebble-first-snow-9-language-wo",
+    "title": "Cedar Run Episode 2: Meet Pebble, First Snow & 9-Language World Guide",
+    "summary": "Meet Pebble the wild bushy-tailed woodrat across Episode 1 and Episode 2: Before First Snow (27 homestead combinations), plus new 9-language About, Characters, and Locations guides with sidebars on cedarrun.raggiesoft.com.",
+    "timestamp": "2026-12-14T00:14:00-05:00",
+    "formattedEastern": "Dec 14, 2026, 12:14 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/cedar-run-episode-2-meet-pebble-first-snow-9-language-wo",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e002/nov_2000_first_snow_porch_harmony_pebble_flannel_collar.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-02a-courtney-vocal-booth-chorus.jpg",
-        "alt": "Courtney singing passionately into a studio condenser microphone inside the recording booth",
-        "caption": "Switch between all nine network languages right inside Stage View or the Listening Room header—while three clean countdown dots appear strictly during instrumental breaks and tuck away the moment vocals return.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e002/nov_2000_first_snow_porch_harmony_pebble_flannel_collar.jpg",
+        "alt": "Tessa, Luke, and Sadie Bridger singing on their dry covered cedar porch on a snowy November morning with Grandpa Owen's guitar while Pebble peeks her velvety ears out of Luke's olive flannel collar.",
+        "caption": "November 12, 2000: eight inches of quiet powder on Cedar Run—and Pebble watching from inside Luke's warm flannel collar after leaving tiny tracks along the porch rail.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_pebble_woodrat_quartz_trade_rafter_beam.jpg",
+        "alt": "Pebble the fluffy-tailed bushy-tailed woodrat perched on a cedar rafter beam holding Tessa's white quartz pebble above a fir cone and mint sprig left in fair trade.",
+        "caption": "How Pebble earned her name: trading a fir-cone scale and wild mint for Tessa's white quartz creek pebble.",
         "width": 1200,
         "height": 675
       }

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://updates.raggiesoft.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/2</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/4</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/5</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/6</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/7</loc>
@@ -42,15 +42,15 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/11</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/about</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/archive</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch</loc>
@@ -459,5 +459,9 @@
   <url>
     <loc>https://updates.raggiesoft.com/entry/all-nine-languages-across-the-listening-room-cleaner-sta</loc>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://updates.raggiesoft.com/entry/cedar-run-episode-2-meet-pebble-first-snow-9-language-wo</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
