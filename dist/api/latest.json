@@ -1,16 +1,24 @@
 {
-  "totalUpdates": 92,
+  "totalUpdates": 93,
   "perPage": 10,
   "totalPages": 10,
   "latest": {
-    "number": 92,
-    "slug": "one-peaceful-home-for-every-raggiesoft-preference",
-    "title": "One Peaceful Home for Every RaggieSoft Preference",
-    "summary": "Launched settings.raggiesoft.com in nine languages with automatic cross-site memory, in-app Settings inside our installed reading and listening apps, and native Apple and Windows settings integration.",
-    "timestamp": "2026-12-13T21:04:05-05:00",
-    "formattedEastern": "Dec 13, 2026, 9:04 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/one-peaceful-home-for-every-raggiesoft-preference",
-    "image": null,
-    "images": []
+    "number": 93,
+    "slug": "valdaura-highland-geography-august-2002-storm-roofs-1949",
+    "title": "Valdaura Highland Geography, August 2002 Storm Roofs & 1949 Subsoil Sanctuary Act",
+    "summary": "Expanded The Keys to Pieralta and the eight-language Valdaura and Castèld de Pieralta portals with the pass's dawn valley-inversion fog, the August 2002 storm-slate history behind Pieralta's roof restoration, and the 1949 Subsoil Sanctuary Act.",
+    "timestamp": "2026-12-13T21:13:08-05:00",
+    "formattedEastern": "Dec 13, 2026, 9:13 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/valdaura-highland-geography-august-2002-storm-roofs-1949",
+    "image": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/casteld-de-pieralta-aerial.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/casteld-de-pieralta-aerial.jpg",
+        "alt": "Aerial view of Castèld de Pieralta rising seventy meters on pale Roman limestone bedrock above the forested Golden Valley pass.",
+        "caption": "Built seventy meters above the valley floor on dry-jointed Roman bedrock, Castèld de Pieralta stood untouched by the August 2002 river floods while morning valley-inversion fog blanketed the pass below.",
+        "width": 1200,
+        "height": 675
+      }
+    ]
   }
 }
