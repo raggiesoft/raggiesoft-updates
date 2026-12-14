@@ -56,7 +56,7 @@ const assetsOgDir = path.join(assetsImagesDir, 'og');
 const SITE_ORIGIN = 'https://updates.raggiesoft.com';
 const CDN_ORIGIN = 'https://assets.raggiesoft.com';
 const INDEXNOW_KEY = '726167676965736f6674696e6465786e';
-const NETWORK_ASSET_VERSION = '20261213a';
+const NETWORK_ASSET_VERSION = '20261214b';
 const GA_MEASUREMENT_ID = 'G-P9RG9JVYB6';
 
 const HERO_DESK_IMAGE = `${CDN_ORIGIN}/raggiesoft-updates/images/hallie-jonah-dispatch-desk.jpg`;
@@ -1049,6 +1049,7 @@ function renderDocumentShell({
   </dialog>
 
   <script src="${escapeHtml(jsHref)}" defer></script>
+  <script src="${CDN_ORIGIN}/common/js/raggiesoft-portal-i18n.js?v=${NETWORK_ASSET_VERSION}" defer></script>
   <script src="${CDN_ORIGIN}/common/js/raggiesoft-network.js?v=${NETWORK_ASSET_VERSION}" defer></script>
 </body>
 </html>

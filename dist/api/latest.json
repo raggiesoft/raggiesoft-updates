@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 98,
+  "totalUpdates": 100,
   "perPage": 10,
   "totalPages": 10,
   "latest": {
-    "number": 98,
-    "slug": "nine-languages-across-settings-books-music-backstage-lau",
-    "title": "Nine Languages Across Settings, Books, Music, Backstage & Launcher",
-    "summary": "Expanded nine-language menus and controls across RaggieSoft Settings, Book Reader, The Listening Room, Backstage, and RaggieSoft Launcher with instant language switching.",
-    "timestamp": "2026-12-13T22:02:25-05:00",
-    "formattedEastern": "Dec 13, 2026, 10:02 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/nine-languages-across-settings-books-music-backstage-lau",
-    "image": "https://assets.raggiesoft.com/raggiesoft-launcher/images/og-launcher.jpg",
+    "number": 100,
+    "slug": "vocal-pause-countdown-dots-in-the-listening-room-stage-v",
+    "title": "Vocal-Pause Countdown Dots in The Listening Room Stage View",
+    "summary": "Added progressive three-dot instrumental break cues across Stage View, the Sing-Along Drawer, and Apple Listening Room apps so listeners always know when vocals are about to return.",
+    "timestamp": "2026-12-13T22:16:10-05:00",
+    "formattedEastern": "Dec 13, 2026, 10:16 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/vocal-pause-countdown-dots-in-the-listening-room-stage-v",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06a-shiloh-guitar-solo.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-launcher/images/og-launcher.jpg",
-        "alt": "RaggieSoft Launcher and companion reading, music, and behind-the-scenes applications",
-        "caption": "Choose any of our nine languages once in RaggieSoft Settings or the top network bar to see menus and controls update across our core reading, music, and desktop portals.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06a-shiloh-guitar-solo.jpg",
+        "alt": "Shiloh playing an electric guitar solo in the recording studio while Drew smiles from his manual wheelchair beside the mixing desk",
+        "caption": "During guitar solos, intros, and musical breaks between verses in The Listening Room Stage View, three progressive dots now count smoothly toward the singer's return.",
         "width": 1200,
-        "height": 630
+        "height": 675
       }
     ]
   }

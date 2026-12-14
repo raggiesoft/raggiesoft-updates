@@ -13,6 +13,34 @@
   ],
   "items": [
     {
+      "id": "https://updates.raggiesoft.com/entry/vocal-pause-countdown-dots-in-the-listening-room-stage-v",
+      "url": "https://updates.raggiesoft.com/entry/vocal-pause-countdown-dots-in-the-listening-room-stage-v",
+      "title": "Update #100: Vocal-Pause Countdown Dots in The Listening Room Stage View",
+      "summary": "Added progressive three-dot instrumental break cues across Stage View, the Sing-Along Drawer, and Apple Listening Room apps so listeners always know when vocals are about to return.",
+      "content_html": "<figure><img src=\"https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06a-shiloh-guitar-solo.jpg\" width=\"1200\" height=\"675\" alt=\"Shiloh playing an electric guitar solo in the recording studio while Drew smiles from his manual wheelchair beside the mixing desk\" /><figcaption>During guitar solos, intros, and musical breaks between verses in The Listening Room Stage View, three progressive dots now count smoothly toward the singer&#39;s return.</figcaption></figure>\n<p>Jonah and I just refilled our mugs with velvety stovetop hot chocolate at our Cloudbrook Hollow desk while twin-moon starlight drifted across the orchard eaves, and Jonah only stopped tapping out drumbeats on the ledger binding long enough for me to pull eight hours and thirty-four minutes of older-cousin rank over which Crimson Node chorus we queued up next.</p>\n<p>If you love singing along in Stage View on The Listening Room, you will spot a thoughtful new rhythm cue tonight whenever the vocals step back for an instrumental intro, a multi-bar musical turnaround, or a soaring guitar solo. Right between the finished verse and the next sung line, three glowing dots now glide smoothly into view and light up one by one—first one dot, then two, then all three—before giving a gentle cue right before the singer comes back in, while quietly brightening the upcoming lyric line underneath so you never miss your downbeat. Brief natural breaths between back-to-back lines also hold steady without flickering, and the same three-dot musical break indicator works seamlessly across Cinema Focus, Split Stage, Album Cover mode, the expanded Now Playing drawer, individual song pages, and the Apple Listening Room app.</p>",
+      "date_published": "2026-12-13T22:16:10-05:00",
+      "tags": [
+        "Music & Engine Room",
+        "Desktop Apps"
+      ],
+      "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06a-shiloh-guitar-solo.jpg"
+    },
+    {
+      "id": "https://updates.raggiesoft.com/entry/nine-synced-languages-across-every-companion-world-story",
+      "url": "https://updates.raggiesoft.com/entry/nine-synced-languages-across-every-companion-world-story",
+      "title": "Update #99: Nine Synced Languages Across Every Companion World & Story Portal",
+      "summary": "Extended nine-language menus, controls, and language sync across The Uncharted Waystation, Story Crossroads, The Great Beyond, Jessica's Study, Engine Room Records, Stardust, Lore, Nebulae, StoreTrainer, and Studio Updates.",
+      "content_html": "<figure><img src=\"https://assets.raggiesoft.com/raggiesoft-updates/images/hallie-jonah-dispatch-desk.jpg\" width=\"1376\" height=\"768\" alt=\"Hallie Sutton and Jonah Holbrook working side by side at their oak dispatch desk in Cloudbrook Hollow, Vaeloria with mugs of stovetop hot chocolate\" /><figcaption>From our oak desk in Cloudbrook Hollow to Grand Concourse Zero, Story Crossroads, and Engine Room Records, your chosen language now travels with you across the entire consumer network.</figcaption></figure>\n<p>Jonah refilled both of our ceramic mugs from the hot chocolate saucepan just as the evening orchard breeze drifted through our open window in Cloudbrook Hollow, and this time I happily shared the marshmallow bowl right down the middle while we checked off the final archway on Vaeloria&#39;s map.</p>\n<p>Following tonight&#39;s language expansion across RaggieSoft Settings, Book Reader, The Listening Room, Backstage, and Launcher, your remembered choice among our nine languages—American, British, and Canadian English, Valdauràn, Québécois and European French, German, Czech, and Classical Roman Latin—now follows you seamlessly across our companion world and story portals too. Whether you step into The Uncharted Waystation, Story Crossroads, Cedar Run, Grand Concourse Zero in The Great Beyond, Jessica&#39;s Study, Engine Room Records, The Stardust Engine, RaggieSoft Lore, Nebulae, StoreTrainer, RaggieSoft Media, or right here at our Cloudbrook Hollow Dispatch Desk, the navigation bars, reading light switches, filters, and footers greet you in your chosen language automatically.</p>",
+      "date_published": "2026-12-13T22:15:59-05:00",
+      "tags": [
+        "Websites & Portals",
+        "Books & Crossroads",
+        "Music & Engine Room",
+        "Desktop Apps"
+      ],
+      "image": "https://assets.raggiesoft.com/raggiesoft-updates/images/hallie-jonah-dispatch-desk.jpg"
+    },
+    {
       "id": "https://updates.raggiesoft.com/entry/nine-languages-across-settings-books-music-backstage-lau",
       "url": "https://updates.raggiesoft.com/entry/nine-languages-across-settings-books-music-backstage-lau",
       "title": "Update #98: Nine Languages Across Settings, Books, Music, Backstage & Launcher",
