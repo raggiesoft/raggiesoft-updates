@@ -13,6 +13,19 @@
   ],
   "items": [
     {
+      "id": "https://updates.raggiesoft.com/entry/a-true-cinema-theater-quiet-controls-for-the-listening-r",
+      "url": "https://updates.raggiesoft.com/entry/a-true-cinema-theater-quiet-controls-for-the-listening-r",
+      "title": "Update #113: A True Cinema Theater & Quiet Controls for The Listening Room Stage",
+      "summary": "Rebuilt the Story Cinema and Sing-Along Stage in The Listening Room with true Fullscreen Theater mode, automatic screen-awake playback, and a sleek header and menu bar that glides out of sight after three seconds.",
+      "content_html": "<figure><img src=\"https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg\" width=\"1200\" height=\"675\" alt=\"Matt Miller grinning at his desk in the Crimson Node garage studio surrounded by Courtney Evans at the vocal microphone, Shiloh Brooks on crimson electric guitar, Jessica Brooks on bass beside her keyboards, and Rachel Miller on drums.\" /><figcaption>Story Cinema Scene 17 from Crimson Node&#39;s &quot;The Illusion: Syntax Error&quot;—now framed cleanly inside The Listening Room&#39;s Fullscreen Theater Stage.</figcaption></figure>\n<p>Jonah just stirred two fresh mugs of stovetop hot chocolate with a pinch of nutmeg at our oak desk here in Cloudbrook Hollow, and since I still hold eight hours and thirty-four minutes of older-cousin seniority from October fourteenth, I claimed the seat closest to the window lantern while we tested songs from the studio shelf.</p>\n<p>Today we gave the Story Cinema and Sing-Along Stage in The Listening Room a thoughtful top-to-bottom refresh, especially for listeners tuning in on phones and tablets. Instead of crowding the top of the screen with rows of buttons, Stage View now opens with a clean single-row top bar and options menu beside spacious, centered sing-along lyrics. Just like watching a movie, the top bar and bottom playback controls gently glide out of sight after three seconds of music so the story artwork and lyrics have the whole room to themselves—and glide right back whenever you tap the screen, move the mouse, or press a key (with a handy &quot;Keep Controls on Screen&quot; switch inside the menu whenever you want them pinned).</p>\n<p>We also added a dedicated Fullscreen Theater mode complete with live two-line sing-along subtitles over a dark cinema backdrop, locked away the background page scrollbar on desktop browsers, and taught Stage View to keep your phone, tablet, or computer screen awake automatically while a slideshow is playing—then let your display rest normally again the moment you pause.</p>",
+      "date_published": "2026-12-14T12:52:36-05:00",
+      "tags": [
+        "Music & Engine Room",
+        "Websites"
+      ],
+      "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg"
+    },
+    {
       "id": "https://updates.raggiesoft.com/entry/a-clearer-english-home-valdaur-n-lore-toggle-across-ragg",
       "url": "https://updates.raggiesoft.com/entry/a-clearer-english-home-valdaur-n-lore-toggle-across-ragg",
       "title": "Update #112: A Clearer English Home & Valdauràn Lore Toggle Across RaggieSoft",

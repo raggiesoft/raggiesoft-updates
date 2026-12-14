@@ -1,16 +1,24 @@
 {
-  "totalUpdates": 112,
+  "totalUpdates": 113,
   "perPage": 10,
   "totalPages": 12,
   "latest": {
-    "number": 112,
-    "slug": "a-clearer-english-home-valdaur-n-lore-toggle-across-ragg",
-    "title": "A Clearer English Home & Valdauràn Lore Toggle Across RaggieSoft",
-    "summary": "Standardized RaggieSoft websites and direct email notes on English (US), while keeping our constructed Valdauràn language toggle right at home on Republica de Valdaura and Castèld de Pieralta.",
-    "timestamp": "2026-12-14T11:49:47-05:00",
-    "formattedEastern": "Dec 14, 2026, 11:49 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/a-clearer-english-home-valdaur-n-lore-toggle-across-ragg",
-    "image": null,
-    "images": []
+    "number": 113,
+    "slug": "a-true-cinema-theater-quiet-controls-for-the-listening-r",
+    "title": "A True Cinema Theater & Quiet Controls for The Listening Room Stage",
+    "summary": "Rebuilt the Story Cinema and Sing-Along Stage in The Listening Room with true Fullscreen Theater mode, automatic screen-awake playback, and a sleek header and menu bar that glides out of sight after three seconds.",
+    "timestamp": "2026-12-14T12:52:36-05:00",
+    "formattedEastern": "Dec 14, 2026, 12:52 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/a-true-cinema-theater-quiet-controls-for-the-listening-r",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
+        "alt": "Matt Miller grinning at his desk in the Crimson Node garage studio surrounded by Courtney Evans at the vocal microphone, Shiloh Brooks on crimson electric guitar, Jessica Brooks on bass beside her keyboards, and Rachel Miller on drums.",
+        "caption": "Story Cinema Scene 17 from Crimson Node's \"The Illusion: Syntax Error\"—now framed cleanly inside The Listening Room's Fullscreen Theater Stage.",
+        "width": 1200,
+        "height": 675
+      }
+    ]
   }
 }
