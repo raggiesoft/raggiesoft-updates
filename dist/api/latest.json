@@ -1,23 +1,30 @@
 {
-  "totalUpdates": 100,
+  "totalUpdates": 101,
   "perPage": 10,
-  "totalPages": 10,
+  "totalPages": 11,
   "latest": {
-    "number": 100,
-    "slug": "vocal-pause-countdown-dots-in-the-listening-room-stage-v",
-    "title": "Vocal-Pause Countdown Dots in The Listening Room Stage View",
-    "summary": "Added progressive three-dot instrumental break cues across Stage View, the Sing-Along Drawer, and Apple Listening Room apps so listeners always know when vocals are about to return.",
-    "timestamp": "2026-12-13T22:16:10-05:00",
-    "formattedEastern": "Dec 13, 2026, 10:16 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/vocal-pause-countdown-dots-in-the-listening-room-stage-v",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06a-shiloh-guitar-solo.jpg",
+    "number": 101,
+    "slug": "clearer-instant-digital-download-bundle-cards-in-the-sto",
+    "title": "Clearer Instant Digital Download Bundle Cards in the Storefront",
+    "summary": "Hallie and Jonah refreshed all four multi-album music bundle cards at store.raggiesoft.com with crystal-clear Instant Digital Download artwork and 9-language labels so shoppers know at a glance they are receiving downloadable lossless audio files and digital booklets rather than physical discs.",
+    "timestamp": "2026-12-13T23:42:20-05:00",
+    "formattedEastern": "Dec 13, 2026, 11:42 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/clearer-instant-digital-download-bundle-cards-in-the-sto",
+    "image": "https://assets.raggiesoft.com/raggiesoft-store/images/bundles/the-freedom-era-collection.jpg?v=52698afd",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06a-shiloh-guitar-solo.jpg",
-        "alt": "Shiloh playing an electric guitar solo in the recording studio while Drew smiles from his manual wheelchair beside the mixing desk",
-        "caption": "During guitar solos, intros, and musical breaks between verses in The Listening Room Stage View, three progressive dots now count smoothly toward the singer's return.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/raggiesoft-store/images/bundles/the-freedom-era-collection.jpg?v=52698afd",
+        "alt": "The Freedom Era Collection 5-album Instant Digital Download bundle card showing all five Stardust Engine album covers inside a cloud download window",
+        "caption": "The Stardust Engine's 5-album Freedom Era Collection card now highlights instant digital audio delivery, lossless studio files, digital lyric booklets, and 4K digital cover art.",
+        "width": 1400,
+        "height": 1400
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-store/images/bundles/static-and-silence-complete-opera-bundle.jpg?v=96d29aeb",
+        "alt": "Static and Silence Complete Opera 2-album Instant Digital Download bundle card for The Paper Wall",
+        "caption": "Both two-book rock opera bundles from The Paper Wall now display unoccluded cover art inside our new digital download showcase cards.",
+        "width": 1400,
+        "height": 1400
       }
     ]
   }
