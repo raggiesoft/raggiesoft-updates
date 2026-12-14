@@ -1,24 +1,16 @@
 {
-  "totalUpdates": 111,
+  "totalUpdates": 112,
   "perPage": 10,
   "totalPages": 12,
   "latest": {
-    "number": 111,
-    "slug": "full-nine-language-immersion-across-the-listening-room",
-    "title": "Full Nine-Language Immersion Across The Listening Room",
-    "summary": "Translated every album booklet, artist bio, song story note, Story Cinema scene caption, playlist guide, and editorial page across all nine languages in The Listening Room—plus built-in readiness for translated song titles and sing-along lyrics.",
-    "timestamp": "2026-12-14T02:19:36-05:00",
-    "formattedEastern": "Dec 14, 2026, 2:19 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/full-nine-language-immersion-across-the-listening-room",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e001/c003/p001/progress-street-farmhouse-1986.jpg",
-    "images": [
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e001/c003/p001/progress-street-farmhouse-1986.jpg",
-        "alt": "Ryan, Cassidy, Holly, Evan, and Tyler rehearsing together inside the warm wood-paneled Progress Street farmhouse living room in 1986.",
-        "caption": "Every Story Cinema scene caption, liner booklet, and song story across all forty Engine Room Records albums now reads natively in all nine supported languages.",
-        "width": 1344,
-        "height": 756
-      }
-    ]
+    "number": 112,
+    "slug": "a-clearer-english-home-valdaur-n-lore-toggle-across-ragg",
+    "title": "A Clearer English Home & Valdauràn Lore Toggle Across RaggieSoft",
+    "summary": "Standardized RaggieSoft websites and direct email notes on English (US), while keeping our constructed Valdauràn language toggle right at home on Republica de Valdaura and Castèld de Pieralta.",
+    "timestamp": "2026-12-14T11:49:47-05:00",
+    "formattedEastern": "Dec 14, 2026, 11:49 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/a-clearer-english-home-valdaur-n-lore-toggle-across-ragg",
+    "image": null,
+    "images": []
   }
 }
