@@ -1,21 +1,35 @@
 {
-  "totalUpdates": 118,
+  "totalUpdates": 119,
   "perPage": 10,
   "totalPages": 12,
   "latest": {
-    "number": 118,
-    "slug": "exact-sing-along-timing-for-the-stardust-engine-the-reje",
-    "title": "Exact Sing-Along Timing for The Stardust Engine (The Rejected Mix)",
-    "summary": "Aligned every sing-along lyric line on Chapter 1 of The U.S.S. Ad Astra Story Cinema so Cassidy O'Connell's opening 1986 basement verse and chorus swells highlight right on the beat.",
-    "timestamp": "2026-12-14T16:00:04-05:00",
-    "formattedEastern": "Dec 14, 2026, 4:00 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/exact-sing-along-timing-for-the-stardust-engine-the-reje",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-01-basement-blueprints-1986.jpg",
+    "number": 119,
+    "slug": "twelve-new-story-cinema-pages-across-blueprints-draft-1",
+    "title": "Twelve New Story Cinema Pages Across Blueprints, Draft 1, and Draft 2",
+    "summary": "Expanded Chapters 1, 2, and 3 of From Blueprints to the Stars from five pages to nine pages apiece—bringing The Stardust Engine's continuous five-chapter Story Cinema movie to 75 synchronized pages.",
+    "timestamp": "2026-12-14T16:08:02-05:00",
+    "formattedEastern": "Dec 14, 2026, 4:08 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/twelve-new-story-cinema-pages-across-blueprints-draft-1",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-00-down-the-basement-stairs-1986.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-01-basement-blueprints-1986.jpg",
-        "alt": "Inside the cozy 1986 Progress Street NE farmhouse basement recording studio, standing Ryan, Cassidy, Holly, Tyler, and Evan unroll blue U.S.S. Ad Astra starship blueprints beside five mugs of hot chocolate.",
-        "caption": "Chapter 1 of From Blueprints to the Stars opens in Aunt Martha's 1986 Progress Street basement studio as Cassidy's opening verse enters right on cue.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-00-down-the-basement-stairs-1986.jpg",
+        "alt": "Inside Aunt Martha's 1986 Progress Street NE farmhouse basement recording studio, Holly in her olive utility vest leads standing Ryan, Cassidy, Evan, and Tyler down the wooden kitchen stairs with hot chocolate mugs and rolled cyanotype blueprints.",
+        "caption": "Chapter 1 opens as Holly leads Ryan, Cassidy, Evan, and Tyler down Aunt Martha's wooden kitchen stairs into their 1986 Progress Street basement studio.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-05a-apogee-cockpit-guitar-synth-solo.jpg",
+        "alt": "Inside the riveted-aluminum X-1 Stardust bridge above Earth's blue horizon, standing Ryan plays his cherry-sunburst guitar plugged into the ship's telemetry rack alongside Cassidy at her analog synthesizer and Holly checking her clipboard.",
+        "caption": "Chapter 2 climbs to sub-orbital apogee aboard Draft 1 (X-1 Stardust) as Ryan and Cassidy trade guitar and analog synth leads above Earth's glowing horizon.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-04a-zero-g-guitar-synth-spacewalk.jpg",
+        "alt": "Floating weightlessly in zero gravity aboard the X-2 Stardust mid-deck, Ryan plays guitar mid-air, Evan floats on fretless bass, Tyler plays percussion upside-down, Cassidy plays her synth rack, and Holly smiles by the overhead handrail with her clipboard.",
+        "caption": "Chapter 3 celebrates true weightless orbit aboard Draft 2 (X-2 Stardust) with a joyful mid-deck band jam while Tyler plays upside-down in zero gravity.",
         "width": 1344,
         "height": 756
       }
