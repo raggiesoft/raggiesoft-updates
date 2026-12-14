@@ -1,35 +1,35 @@
 {
-  "totalUpdates": 119,
+  "totalUpdates": 120,
   "perPage": 10,
   "totalPages": 12,
   "latest": {
-    "number": 119,
-    "slug": "twelve-new-story-cinema-pages-across-blueprints-draft-1",
-    "title": "Twelve New Story Cinema Pages Across Blueprints, Draft 1, and Draft 2",
-    "summary": "Expanded Chapters 1, 2, and 3 of From Blueprints to the Stars from five pages to nine pages apiece—bringing The Stardust Engine's continuous five-chapter Story Cinema movie to 75 synchronized pages.",
-    "timestamp": "2026-12-14T16:08:02-05:00",
-    "formattedEastern": "Dec 14, 2026, 4:08 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/twelve-new-story-cinema-pages-across-blueprints-draft-1",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-00-down-the-basement-stairs-1986.jpg",
+    "number": 120,
+    "slug": "1987-neon-music-video-excess-electric-color-and-light-up",
+    "title": "1987 Neon Music-Video Excess: Electric Color and Light Up the Night",
+    "summary": "Added pure 1987 neon, hairspray, and big-budget Hollywood soundstage Story Cinema music videos for Electric Color and Light Up the Night across 1987's Electric Color and 1997's Essential Tracks.",
+    "timestamp": "2026-12-14T16:31:26-05:00",
+    "formattedEastern": "Dec 14, 2026, 4:31 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/1987-neon-music-video-excess-electric-color-and-light-up",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1987-electric-color/ec87-02-magenta-grid-dayglo-chorus.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-00-down-the-basement-stairs-1986.jpg",
-        "alt": "Inside Aunt Martha's 1986 Progress Street NE farmhouse basement recording studio, Holly in her olive utility vest leads standing Ryan, Cassidy, Evan, and Tyler down the wooden kitchen stairs with hot chocolate mugs and rolled cyanotype blueprints.",
-        "caption": "Chapter 1 opens as Holly leads Ryan, Cassidy, Evan, and Tyler down Aunt Martha's wooden kitchen stairs into their 1986 Progress Street basement studio.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1987-electric-color/ec87-02-magenta-grid-dayglo-chorus.jpg",
+        "alt": "Vibrant 1987 synth-pop music-video chorus set beneath a glowing hot-magenta ceiling grid and neon triangles on a glossy black floor, showing Cassidy in an electric-teal blazer on keytar and standing Ryan in a pastel pink blazer on cyan electric guitar.",
+        "caption": "Electric Color (1987): singing \"I'm seeing in electric color\" after Apex Records' stylists took away both siblings' prescription glasses on set.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-05a-apogee-cockpit-guitar-synth-solo.jpg",
-        "alt": "Inside the riveted-aluminum X-1 Stardust bridge above Earth's blue horizon, standing Ryan plays his cherry-sunburst guitar plugged into the ship's telemetry rack alongside Cassidy at her analog synthesizer and Holly checking her clipboard.",
-        "caption": "Chapter 2 climbs to sub-orbital apogee aboard Draft 1 (X-1 Stardust) as Ryan and Cassidy trade guitar and analog synth leads above Earth's glowing horizon.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1987-light-up-the-night/lutn87-01-neon-forecourt-white-convertible.jpg",
+        "alt": "Lavish 1987 music-video frame on a rain-slicked neon club forecourt beneath glowing pink and blue marquees, showing standing Ryan in a metallic silver jacket and Cassidy in a sapphire-and-magenta sequined jacket leaning across opposite doors of a white wedge sports car.",
+        "caption": "Light Up the Night opens on a rain-slicked Hollywood neon forecourt with a white 1987 wedge convertible and Apex Records' shameless pop-couple staging.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-04a-zero-g-guitar-synth-spacewalk.jpg",
-        "alt": "Floating weightlessly in zero gravity aboard the X-2 Stardust mid-deck, Ryan plays guitar mid-air, Evan floats on fretless bass, Tyler plays percussion upside-down, Cassidy plays her synth rack, and Holly smiles by the overhead handrail with her clipboard.",
-        "caption": "Chapter 3 celebrates true weightless orbit aboard Draft 2 (X-2 Stardust) with a joyful mid-deck band jam while Tyler plays upside-down in zero gravity.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1987-light-up-the-night/lutn87-05-360-chrome-synth-laser-solo.jpg",
+        "alt": "1987 blockbuster music-video keyboard solo showing Cassidy in a sequined jacket playing inside a 360-degree circular chrome turret of seven white synthesizers crowned by upward green, cyan, and magenta lasers.",
+        "caption": "Peak decade-of-excess budget: Cassidy surrounded by a 360-degree circular chrome synthesizer turret, upward lasers, and billowing pink-and-blue dry-ice clouds.",
         "width": 1344,
         "height": 756
       }
