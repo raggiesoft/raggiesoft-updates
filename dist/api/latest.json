@@ -1,30 +1,23 @@
 {
-  "totalUpdates": 101,
+  "totalUpdates": 102,
   "perPage": 10,
   "totalPages": 11,
   "latest": {
-    "number": 101,
-    "slug": "clearer-instant-digital-download-bundle-cards-in-the-sto",
-    "title": "Clearer Instant Digital Download Bundle Cards in the Storefront",
-    "summary": "Hallie and Jonah refreshed all four multi-album music bundle cards at store.raggiesoft.com with crystal-clear Instant Digital Download artwork and 9-language labels so shoppers know at a glance they are receiving downloadable lossless audio files and digital booklets rather than physical discs.",
-    "timestamp": "2026-12-13T23:42:20-05:00",
-    "formattedEastern": "Dec 13, 2026, 11:42 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/clearer-instant-digital-download-bundle-cards-in-the-sto",
-    "image": "https://assets.raggiesoft.com/raggiesoft-store/images/bundles/the-freedom-era-collection.jpg?v=52698afd",
+    "number": 102,
+    "slug": "all-nine-languages-across-the-listening-room-cleaner-sta",
+    "title": "All Nine Languages Across The Listening Room & Cleaner Stage View Pauses",
+    "summary": "Expanded nine-language menus, Stage View controls, and instant language switching across The Listening Room while refining vocal-pause countdown dots to appear strictly during active instrumental breaks.",
+    "timestamp": "2026-12-13T23:57:47-05:00",
+    "formattedEastern": "Dec 13, 2026, 11:57 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/all-nine-languages-across-the-listening-room-cleaner-sta",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-02a-courtney-vocal-booth-chorus.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-store/images/bundles/the-freedom-era-collection.jpg?v=52698afd",
-        "alt": "The Freedom Era Collection 5-album Instant Digital Download bundle card showing all five Stardust Engine album covers inside a cloud download window",
-        "caption": "The Stardust Engine's 5-album Freedom Era Collection card now highlights instant digital audio delivery, lossless studio files, digital lyric booklets, and 4K digital cover art.",
-        "width": 1400,
-        "height": 1400
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-store/images/bundles/static-and-silence-complete-opera-bundle.jpg?v=96d29aeb",
-        "alt": "Static and Silence Complete Opera 2-album Instant Digital Download bundle card for The Paper Wall",
-        "caption": "Both two-book rock opera bundles from The Paper Wall now display unoccluded cover art inside our new digital download showcase cards.",
-        "width": 1400,
-        "height": 1400
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-02a-courtney-vocal-booth-chorus.jpg",
+        "alt": "Courtney singing passionately into a studio condenser microphone inside the recording booth",
+        "caption": "Switch between all nine network languages right inside Stage View or the Listening Room header—while three clean countdown dots appear strictly during instrumental breaks and tuck away the moment vocals return.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }

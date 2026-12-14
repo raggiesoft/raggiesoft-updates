@@ -5,7 +5,21 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-14T04:42:20.000Z</updated>
+  <updated>2026-12-14T04:57:47.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/all-nine-languages-across-the-listening-room-cleaner-sta</id>
+    <title>Update #102: All Nine Languages Across The Listening Room &amp; Cleaner Stage View Pauses</title>
+    <link href="https://updates.raggiesoft.com/entry/all-nine-languages-across-the-listening-room-cleaner-sta" rel="alternate" type="text/html" />
+    <published>2026-12-14T04:57:47.000Z</published>
+    <updated>2026-12-14T04:57:47.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Expanded nine-language menus, Stage View controls, and instant language switching across The Listening Room while refining vocal-pause countdown dots to appear strictly during active instrumental breaks.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-02a-courtney-vocal-booth-chorus.jpg&quot; width=&quot;1200&quot; height=&quot;675&quot; alt=&quot;Courtney singing passionately into a studio condenser microphone inside the recording booth&quot; /&gt;&lt;figcaption&gt;Switch between all nine network languages right inside Stage View or the Listening Room header—while three clean countdown dots appear strictly during instrumental breaks and tuck away the moment vocals return.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Jonah just stirred a fresh pot of rich stovetop hot chocolate at our Cloudbrook Hollow desk while late-night starlight shimmered across the village rooftops, and I gently reminded him—with all eight hours and thirty-four minutes of older-cousin authority—that testing the sing-along stage in nine languages counts as official marshmallow-earning duty.&lt;/p&gt;
+&lt;p&gt;Tonight we expanded full nine-language interface support across every corner of The Listening Room—covering Stage View, Cinema Focus, Split Stage, the expanded Now Playing drawer, Engine Room Radio, story and custom playlists, album booklets, and collection backups across American, British, and Canadian English, Valdauràn, Québécois and European French, German, Czech, and Classical Roman Latin, complete with a quick language switcher right inside Stage View so you never have to pause a song. We also refined our three-dot instrumental pause cue so the dots glide open strictly while a musical intro, turnaround, or solo is playing—free of extra stage-direction labels—and tuck cleanly out of sight the instant the singer steps back up to the microphone.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/clearer-instant-digital-download-bundle-cards-in-the-sto</id>
     <title>Update #101: Clearer Instant Digital Download Bundle Cards in the Storefront</title>
