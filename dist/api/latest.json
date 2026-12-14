@@ -1,31 +1,16 @@
 {
-  "totalUpdates": 103,
+  "totalUpdates": 104,
   "perPage": 10,
   "totalPages": 11,
   "latest": {
-    "number": 103,
-    "slug": "cedar-run-episode-2-meet-pebble-first-snow-9-language-wo",
-    "title": "Cedar Run Episode 2: Meet Pebble, First Snow & 9-Language World Guide",
-    "summary": "Meet Pebble the wild bushy-tailed woodrat across Episode 1 and Episode 2: Before First Snow (27 homestead combinations), plus new 9-language About, Characters, and Locations guides with sidebars on cedarrun.raggiesoft.com.",
-    "timestamp": "2026-12-14T00:14:00-05:00",
-    "formattedEastern": "Dec 14, 2026, 12:14 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/cedar-run-episode-2-meet-pebble-first-snow-9-language-wo",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e002/nov_2000_first_snow_porch_harmony_pebble_flannel_collar.jpg",
-    "images": [
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e002/nov_2000_first_snow_porch_harmony_pebble_flannel_collar.jpg",
-        "alt": "Tessa, Luke, and Sadie Bridger singing on their dry covered cedar porch on a snowy November morning with Grandpa Owen's guitar while Pebble peeks her velvety ears out of Luke's olive flannel collar.",
-        "caption": "November 12, 2000: eight inches of quiet powder on Cedar Run—and Pebble watching from inside Luke's warm flannel collar after leaving tiny tracks along the porch rail.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_pebble_woodrat_quartz_trade_rafter_beam.jpg",
-        "alt": "Pebble the fluffy-tailed bushy-tailed woodrat perched on a cedar rafter beam holding Tessa's white quartz pebble above a fir cone and mint sprig left in fair trade.",
-        "caption": "How Pebble earned her name: trading a fir-cone scale and wild mint for Tessa's white quartz creek pebble.",
-        "width": 1200,
-        "height": 675
-      }
-    ]
+    "number": 104,
+    "slug": "unified-canadian-maple-leaf-emblem-for-canadian-french",
+    "title": "Unified Canadian Maple Leaf Emblem for Canadian French",
+    "summary": "Updated the Canadian French language choice across RaggieSoft Hub, the shared Network Bar, Settings, Republica de Valdaura, and Castèld de Pieralta to display the national Canadian Maple Leaf alongside its Français (CA) label.",
+    "timestamp": "2026-12-14T00:23:08-05:00",
+    "formattedEastern": "Dec 14, 2026, 12:23 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/unified-canadian-maple-leaf-emblem-for-canadian-french",
+    "image": null,
+    "images": []
   }
 }
