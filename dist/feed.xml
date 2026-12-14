@@ -5,7 +5,21 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-14T05:46:39.000Z</updated>
+  <updated>2026-12-14T05:50:50.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/one-click-language-switching-inside-the-listening-room-a</id>
+    <title>Update #108: One-Click Language Switching Inside The Listening Room Apps</title>
+    <link href="https://updates.raggiesoft.com/entry/one-click-language-switching-inside-the-listening-room-a" rel="alternate" type="text/html" />
+    <published>2026-12-14T05:50:50.000Z</published>
+    <updated>2026-12-14T05:50:50.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Hallie and Jonah added an always-reachable nine-language switcher pill and View menu selector inside The Listening Room across installed mobile and desktop apps, macOS, and Windows—so listeners can switch among all nine languages anytime without needing the browser network bar.</summary>
+    <content type="html">&lt;p&gt;Hallie just set two fresh mugs of cinnamon stovetop hot chocolate on our oak desk here in Cloudbrook Hollow while Jonah tuned the little brass radio beside our window to an evening broadcast from Engine Room Records. Outside, soft silver moonlight is settling over the village lane, and tonight we made sure that switching languages inside The Listening Room feels effortless no matter how you tune in.&lt;/p&gt;
+&lt;p&gt;When you open The Listening Room inside a regular web browser tab, the top RaggieSoft Network Bar sits right above the player with its familiar nine-language flag menu. When you install The Listening Room to your phone&amp;#39;s home screen or your computer dock—or open the dedicated macOS and Windows desktop apps—that top network bar tucks cleanly out of sight so your album art and lyrics have the whole window to shine.&lt;/p&gt;
+&lt;p&gt;Now, a crisp globe language menu sits right inside The Listening Room&amp;#39;s own top toolbar, View menu, mobile drawer, and full-screen Listening Stage across the installed web app, macOS, and Windows. With a single tap or click, you can switch the player&amp;#39;s menus and buttons live among English (US, UK, and Canada), Valdauràn, Canadian and European French, German, Czech, and Classical Roman Latin—with zero interruption to the song currently playing, and automatic synchronization across your other RaggieSoft apps on the same device.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/why-raggiesoft-speaks-nine-languages-listening-room-mult</id>
     <title>Update #107: Why RaggieSoft Speaks Nine Languages &amp; Listening Room Multilingual Shortcut</title>

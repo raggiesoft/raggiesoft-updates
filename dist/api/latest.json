@@ -1,24 +1,16 @@
 {
-  "totalUpdates": 107,
+  "totalUpdates": 108,
   "perPage": 10,
   "totalPages": 11,
   "latest": {
-    "number": 107,
-    "slug": "why-raggiesoft-speaks-nine-languages-listening-room-mult",
-    "title": "Why RaggieSoft Speaks Nine Languages & Listening Room Multilingual Shortcut",
-    "summary": "Updated the RaggieSoft front-door card across all nine languages to share the story behind our multilingual world, and added The Listening Room to the Network bar's Multilingual Portals menu.",
-    "timestamp": "2026-12-14T00:46:39-05:00",
-    "formattedEastern": "Dec 14, 2026, 12:46 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/why-raggiesoft-speaks-nine-languages-listening-room-mult",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
-    "images": [
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
-        "alt": "Ben, Lucy, Maggie, and Grace standing together on the stone ramparts of Castèld de Pieralta overlooking the Golden Valley of Valdaura",
-        "caption": "Ben, Lucy, Maggie, and Grace on the ramparts of Castèld de Pieralta — the novel and Alpine world behind RaggieSoft's nine languages.",
-        "width": 1200,
-        "height": 675
-      }
-    ]
+    "number": 108,
+    "slug": "one-click-language-switching-inside-the-listening-room-a",
+    "title": "One-Click Language Switching Inside The Listening Room Apps",
+    "summary": "Hallie and Jonah added an always-reachable nine-language switcher pill and View menu selector inside The Listening Room across installed mobile and desktop apps, macOS, and Windows—so listeners can switch among all nine languages anytime without needing the browser network bar.",
+    "timestamp": "2026-12-14T00:50:50-05:00",
+    "formattedEastern": "Dec 14, 2026, 12:50 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/one-click-language-switching-inside-the-listening-room-a",
+    "image": null,
+    "images": []
   }
 }
