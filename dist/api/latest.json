@@ -1,21 +1,28 @@
 {
-  "totalUpdates": 93,
+  "totalUpdates": 94,
   "perPage": 10,
   "totalPages": 10,
   "latest": {
-    "number": 93,
-    "slug": "valdaura-highland-geography-august-2002-storm-roofs-1949",
-    "title": "Valdaura Highland Geography, August 2002 Storm Roofs & 1949 Subsoil Sanctuary Act",
-    "summary": "Expanded The Keys to Pieralta and the eight-language Valdaura and Castèld de Pieralta portals with the pass's dawn valley-inversion fog, the August 2002 storm-slate history behind Pieralta's roof restoration, and the 1949 Subsoil Sanctuary Act.",
-    "timestamp": "2026-12-13T21:13:08-05:00",
-    "formattedEastern": "Dec 13, 2026, 9:13 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/valdaura-highland-geography-august-2002-storm-roofs-1949",
-    "image": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/casteld-de-pieralta-aerial.jpg",
+    "number": 94,
+    "slug": "summer-floodwaters-nine-forest-homesteads-in-cedar-run",
+    "title": "Summer Floodwaters & Nine Forest Homesteads in Cedar Run",
+    "summary": "Expanded Cedar Run through the entire summer of 2000 with shelter-finishing chapters, a forty-hour July mountain deluge, and a new three-way August homestead craft Crossroads.",
+    "timestamp": "2026-12-13T21:29:23-05:00",
+    "formattedEastern": "Dec 13, 2026, 9:29 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/summer-floodwaters-nine-forest-homesteads-in-cedar-run",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_storm_deluge_route1_cedar_cabin.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-valdaura/images/casteld-de-pieralta-aerial.jpg",
-        "alt": "Aerial view of Castèld de Pieralta rising seventy meters on pale Roman limestone bedrock above the forested Golden Valley pass.",
-        "caption": "Built seventy meters above the valley floor on dry-jointed Roman bedrock, Castèld de Pieralta stood untouched by the August 2002 river floods while morning valley-inversion fog blanketed the pass below.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/jul_2000_storm_deluge_route1_cedar_cabin.jpg",
+        "alt": "While a heavy July mountain rainstorm pours off their split-cedar porch eaves in Colville National Forest, triplets Luke, Tessa, and Sadie Bridger sit warm and dry under a plaid wool blanket beside their glowing river-stone hearth as Sadie plays Grandpa Owen's acoustic guitar.",
+        "caption": "Safe beneath four feet of hand-split western red cedar shakes while forty hours of July rain transform the canyon thirty-five feet below.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/cedar-run/e001/sep_2000_cedar_run_end_of_summer_golden_crest_harmony.jpg",
+        "alt": "On a crisp early-September sunrise in Cedar Run Valley with distant high-ridge tamaracks showing the first faint yellow-gold, Luke, Tessa, and Sadie sing in three-part harmony beside a crackling morning campfire with Tessa's wooden rhythm box and Sadie's acoustic guitar.",
+        "caption": "Seventy-five days past the back boundary wire, singing three-part morning harmonies as the very first gold touches the high Kettle Crest.",
         "width": 1200,
         "height": 675
       }
