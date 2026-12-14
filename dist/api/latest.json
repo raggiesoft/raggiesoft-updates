@@ -1,35 +1,21 @@
 {
-  "totalUpdates": 110,
+  "totalUpdates": 111,
   "perPage": 10,
-  "totalPages": 11,
+  "totalPages": 12,
   "latest": {
-    "number": 110,
-    "slug": "aboard-the-u-s-s-aethelgard-twin-cosmic-voyages-for-esca",
-    "title": "Aboard the U.S.S. Aethelgard: Twin Cosmic Voyages for Escape Velocity (Ad Astra)",
-    "summary": "Unveiled a 20-scene continuous flagship spaceflight slideshow for Escape Velocity (Ad Astra) (Live at the Crucible), expanded the 15-minute studio suite to 28 widescreen plates across all shared recordings, and introduced scene-aware camera motion in Story Cinema.",
-    "timestamp": "2026-12-14T01:56:00-05:00",
-    "formattedEastern": "Dec 14, 2026, 1:56 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/aboard-the-u-s-s-aethelgard-twin-cosmic-voyages-for-esca",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-13-zero-g-jordan-and-family-floating.jpg",
+    "number": 111,
+    "slug": "full-nine-language-immersion-across-the-listening-room",
+    "title": "Full Nine-Language Immersion Across The Listening Room",
+    "summary": "Translated every album booklet, artist bio, song story note, Story Cinema scene caption, playlist guide, and editorial page across all nine languages in The Listening Room—plus built-in readiness for translated song titles and sing-along lyrics.",
+    "timestamp": "2026-12-14T02:19:36-05:00",
+    "formattedEastern": "Dec 14, 2026, 2:19 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/full-nine-language-immersion-across-the-listening-room",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e001/c003/p001/progress-street-farmhouse-1986.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-13-zero-g-jordan-and-family-floating.jpg",
-        "alt": "On the U.S.S. Aethelgard VIP observation deck in weightless zero-gravity, Jordan Fuller floats joyfully in mid-air above his anchored manual wheelchair holding hands in a circle with Aubrie Jean, Madison, Zoë, Mark, and Daniel wearing glowing violet-and-gold concert wristbands before a deep-space nebula",
-        "caption": "Sanctuary Zero-G aboard the flagship U.S.S. Aethelgard — Jordan and his family float weightlessly together as 65,000 concert wristbands bloom inside the nebula.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-20-thank-you-disembarking-onto-caelum-iv.jpg",
-        "alt": "On Caelum-IV's twilight basaltic shore beneath ringed Vespera and glowing lavender fronds, thousands of maroon-and-orange concert fans disembark down the wide illuminated ramp of the landed U.S.S. Aethelgard led by Jordan propelling his wheelchair over glowing bioluminescent veins beside his family",
-        "caption": "Stepping onto Cassidy's promised world — Forger Nation disembarks onto Caelum-IV at the close of Escape Velocity (Ad Astra) to open the next chapter of the cosmic concert suite.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-05-meco-amp-plug-pull-cutoff.jpg",
-        "alt": "Inside the panoramic starship studio deck overlooking Earth's horizon, youthful Ryan O'Connell holds a high sustain note on his cherry-sunburst guitar while yanking a black amplifier plug from a sparking brass floor socket as Cassidy watches over her two-tier analog synthesizers",
-        "caption": "Main Engine Cutoff on the 28-scene studio journey — Ryan pulls the amplifier plug into sudden weightless orbital silence.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e001/c003/p001/progress-street-farmhouse-1986.jpg",
+        "alt": "Ryan, Cassidy, Holly, Evan, and Tyler rehearsing together inside the warm wood-paneled Progress Street farmhouse living room in 1986.",
+        "caption": "Every Story Cinema scene caption, liner booklet, and song story across all forty Engine Room Records albums now reads natively in all nine supported languages.",
         "width": 1344,
         "height": 756
       }
