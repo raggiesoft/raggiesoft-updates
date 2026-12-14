@@ -23,13 +23,13 @@
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Complete chronological index of 89 RaggieSoft Studio Updates from Cloudbrook Hollow, Vaeloria." />
+  <meta property="og:image:alt" content="Complete chronological index of 91 RaggieSoft Studio Updates from Cloudbrook Hollow, Vaeloria." />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Full Chronological Ledger — RaggieSoft Updates" />
   <meta name="twitter:description" content="Complete reverse-chronological index of every stamped RaggieSoft studio dispatch from Hallie Sutton and Jonah Holbrook in Cloudbrook Hollow, Vaeloria." />
   <meta name="twitter:image" content="https://assets.raggiesoft.com/raggiesoft-updates/images/og/og-archive.jpg" />
-  <meta name="twitter:image:alt" content="Complete chronological index of 89 RaggieSoft Studio Updates from Cloudbrook Hollow, Vaeloria." />
+  <meta name="twitter:image:alt" content="Complete chronological index of 91 RaggieSoft Studio Updates from Cloudbrook Hollow, Vaeloria." />
 
   <script>
     (function () {
@@ -50,7 +50,38 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-P9RG9JVYB6', { anonymize_ip: true });
+    (function () {
+      var cfg = { anonymize_ip: true };
+      var socialEvt = null;
+      try {
+        var u = new URL(window.location.href);
+        var sp = u.searchParams;
+        var ref = (document.referrer || '').toLowerCase();
+        var fbSrc = ref.indexOf('instagram.com') !== -1 ? 'instagram' : (ref.indexOf('threads.net') !== -1 ? 'threads' : 'facebook');
+        var clickMap = [['fbclid', fbSrc, 'social'], ['mibextid', 'facebook', 'social'], ['sfnsn', 'facebook', 'social'], ['fb_source', 'facebook', 'social'], ['fb_ref', 'facebook', 'social'], ['igshid', 'instagram', 'social'], ['igsh', 'instagram', 'social'], ['ttclid', 'tiktok', 'social'], ['li_fat_id', 'linkedin', 'social'], ['twclid', 'x', 'social'], ['rdt_cid', 'reddit', 'social'], ['msclkid', 'bing', 'cpc']];
+        for (var i = 0; i < clickMap.length; i++) {
+          if (sp.has(clickMap[i][0])) {
+            if (!sp.has('utm_source')) cfg.campaign_source = clickMap[i][1];
+            if (!sp.has('utm_medium')) cfg.campaign_medium = clickMap[i][2];
+            if (!sp.has('utm_campaign')) cfg.campaign_name = clickMap[i][1] + '_share';
+            socialEvt = { social_network: clickMap[i][1], click_id_param: clickMap[i][0], landing_path: u.pathname || '/' };
+            break;
+          }
+        }
+        var noiseKeys = ['fbclid', 'mibextid', 'sfnsn', 'fb_action_ids', 'fb_action_types', 'fb_source', 'fb_ref', 'igshid', 'igsh', 'ttclid', 'li_fat_id', 'twclid', 'rdt_cid', 'msclkid'];
+        var stripped = false;
+        for (var j = 0; j < noiseKeys.length; j++) { if (sp.has(noiseKeys[j])) { sp.delete(noiseKeys[j]); stripped = true; } }
+        if (stripped) {
+          var cleanQuery = sp.toString();
+          var cleanRel = u.pathname + (cleanQuery ? '?' + cleanQuery : '') + u.hash;
+          cfg.page_location = u.origin + cleanRel;
+          var cleanBar = function () { try { if (window.history && typeof window.history.replaceState === 'function') window.history.replaceState(window.history.state, '', cleanRel); } catch (e2) {} };
+          if (document.readyState === 'complete') cleanBar(); else window.addEventListener('load', cleanBar, { once: true });
+        }
+      } catch (e) {}
+      gtag('config', 'G-P9RG9JVYB6', cfg);
+      if (socialEvt) gtag('event', 'social_click_arrival', socialEvt);
+    })();
   </script>
 </head>
 <body>
@@ -120,7 +151,7 @@
   <main id="main-content" class="main-container" tabindex="-1">
     <section class="story-section" aria-labelledby="archive-heading">
       <span class="eyebrow-badge">Cloudbrook Hollow Ledger Index · Vaeloria</span>
-      <h1 id="archive-heading" class="hero-heading">Full Chronological Ledger (89 Dispatches)</h1>
+      <h1 id="archive-heading" class="hero-heading">Full Chronological Ledger (91 Dispatches)</h1>
       <p class="hero-lead">
         Every stamped studio dispatch recorded by Hallie Sutton &amp; Jonah Holbrook in Cloudbrook Hollow, Vaeloria—ordered newest on top down to Update #1.
       </p>
@@ -142,6 +173,36 @@
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td><span class="update-number-badge">#91</span></td>
+            <td><time datetime="2026-12-13T19:17:38-05:00">Dec 13, 2026, 7:17 PM EST</time></td>
+            <td>
+              <div class="ledger-entry-cell">
+                <a class="ledger-thumb-link" href="/entry/storefront-welcome-doors-focused-story-cinema-stage" tabindex="-1" aria-hidden="true">
+                <img class="ledger-thumb-img" src="https://assets.raggiesoft.com/raggiesoft-store/images/og/og-store-home.jpg" width="96" height="54" alt="" loading="lazy" decoding="async" />
+              </a>
+                <div>
+                  <strong><a href="/entry/storefront-welcome-doors-focused-story-cinema-stage">Storefront Welcome Doors &amp; Focused Story Cinema Stage</a></strong> <span class="plate-count-pill">1 Plate</span>
+                  <div class="stat-sub">Opened the new RaggieSoft Official Storefront Coming Soon welcome portal while keeping Story Cinema slideshows focused exclusively on hand-crafted song showcases.</div>
+                </div>
+              </div>
+            </td>
+            <td><span class="area-tag">Music &amp; Engine Room</span> <span class="area-tag">Websites</span></td>
+          </tr>
+          <tr>
+            <td><span class="update-number-badge">#90</span></td>
+            <td><time datetime="2026-12-13T19:16:55-05:00">Dec 13, 2026, 7:16 PM EST</time></td>
+            <td>
+              <div class="ledger-entry-cell">
+                
+                <div>
+                  <strong><a href="/entry/tidy-bookmarkable-addresses-when-visiting-from-book-club">Tidy Bookmarkable Addresses When Visiting from Book Clubs</a></strong>
+                  <div class="stat-sub">Arriving on any RaggieSoft book, song, or world page from a social post now automatically tidies away long tracking tails in your address bar so bookmarks stay crisp.</div>
+                </div>
+              </div>
+            </td>
+            <td><span class="area-tag">Books &amp; Crossroads</span> <span class="area-tag">Websites</span></td>
+          </tr>
           <tr>
             <td><span class="update-number-badge">#89</span></td>
             <td><time datetime="2026-12-13T18:56:15-05:00">Dec 13, 2026, 6:56 PM EST</time></td>
