@@ -1,21 +1,21 @@
 {
-  "totalUpdates": 115,
+  "totalUpdates": 116,
   "perPage": 10,
   "totalPages": 12,
   "latest": {
-    "number": 115,
-    "slug": "draft-1-takes-flight-the-stardust-engine-story-cinema-sl",
-    "title": "Draft 1 Takes Flight: The Stardust Engine Story Cinema Slideshow & U.S.S. Ad Astra Split",
-    "summary": "Launching the five-scene Draft 1 (X-1 Stardust) Story Cinema slideshow for The Stardust Engine across Electric Color, Hard Reset, and Forger Nation War Chest—and distinguishing the family's 1996 cruiser U.S.S. Ad Astra from the 2016 concert flagship U.S.S. Aethelgard.",
-    "timestamp": "2026-12-14T15:04:12-05:00",
-    "formattedEastern": "Dec 14, 2026, 3:04 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/draft-1-takes-flight-the-stardust-engine-story-cinema-sl",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-03-appalachian-night-liftoff.jpg",
+    "number": 116,
+    "slug": "down-the-progress-street-basement-stairs-1986-blueprints",
+    "title": "Down the Progress Street Basement Stairs: 1986 Blueprints for The Stardust Engine (The Rejected Mix)",
+    "summary": "Adding a five-scene 1986 Progress Street farmhouse basement Story Cinema slideshow and freshly synchronized lyrics to The Stardust Engine (The Rejected Mix) on Lost Sounds.",
+    "timestamp": "2026-12-14T15:16:51-05:00",
+    "formattedEastern": "Dec 14, 2026, 3:16 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/down-the-progress-street-basement-stairs-1986-blueprints",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-04-basement-fullband-blueprint-jam-1986.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-03-appalachian-night-liftoff.jpg",
-        "alt": "Low-angle widescreen night launch above a mist-shrouded pine Appalachian mountain ridge as the unpainted riveted-aluminum X-1 Stardust prototype climbs steeply toward a starry sky on twin blue-white and golden-amber Mach-diamond plasma plumes.",
-        "caption": "Draft 1 takes flight: the unpainted riveted-aluminum X-1 Stardust prototype climbs clear of the Appalachian ridge during Chorus 1 of The Stardust Engine.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-04-basement-fullband-blueprint-jam-1986.jpg",
+        "alt": "Dynamic widescreen 1986 Progress Street basement studio performance showing standing Ryan playing a solo on his cherry-sunburst guitar, Cassidy singing at her two-tier analog synths, Tyler on drums, Evan on bass, and Holly at the four-track open-reel deck surrounded by U.S.S. Ad Astra blueprints and a glowing bench-top copper coil beside a swept-wing spacecraft model.",
+        "caption": "Autumn 1986 in Aunt Martha's Progress Street NE basement studio: trading guitar and synth solos over the very first U.S.S. Ad Astra blueprints.",
         "width": 1344,
         "height": 756
       }
