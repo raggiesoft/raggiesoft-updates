@@ -1,15 +1,15 @@
 {
-  "totalUpdates": 108,
+  "totalUpdates": 109,
   "perPage": 10,
   "totalPages": 11,
   "latest": {
-    "number": 108,
-    "slug": "one-click-language-switching-inside-the-listening-room-a",
-    "title": "One-Click Language Switching Inside The Listening Room Apps",
-    "summary": "Hallie and Jonah added an always-reachable nine-language switcher pill and View menu selector inside The Listening Room across installed mobile and desktop apps, macOS, and Windows—so listeners can switch among all nine languages anytime without needing the browser network bar.",
-    "timestamp": "2026-12-14T00:50:50-05:00",
-    "formattedEastern": "Dec 14, 2026, 12:50 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/one-click-language-switching-inside-the-listening-room-a",
+    "number": 109,
+    "slug": "a-little-brass-globe-switch-right-beside-the-turntable",
+    "title": "A Little Brass Globe Switch Right Beside the Turntable",
+    "summary": "A one-click nine-language switcher now sits permanently on the bottom audio deck, the expanded lyrics drawer, and the docked top bar of The Listening Room.",
+    "timestamp": "2026-12-14T00:55:08-05:00",
+    "formattedEastern": "Dec 14, 2026, 12:55 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/a-little-brass-globe-switch-right-beside-the-turntable",
     "image": null,
     "images": []
   }
