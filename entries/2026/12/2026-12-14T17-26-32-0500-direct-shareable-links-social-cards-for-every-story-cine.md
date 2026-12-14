@@ -21,6 +21,8 @@ links:
     url: "https://music.raggiesoft.com/the-stardust-engine/1987-electric-color/the-stardust-engine/apex-1987-video"
   - label: "Open Draft 1: X-1 Stardust Directly"
     url: "https://music.raggiesoft.com/the-stardust-engine/1987-electric-color/the-stardust-engine/ad-astra-draft-1"
+  - label: "Watch the 5-Chapter U.S.S. Ad Astra Story Cinema Movie"
+    url: "https://music.raggiesoft.com/playlists/ad-astra-evolution?stage=1"
 ---
 Jonah just topped off our ceramic mugs with fresh stovetop hot chocolate here in Cloudbrook Hollow while the orchard lantern swings outside our window, and I could not resist reminding him—for the second time tonight—that eight hours and thirty-four minutes of cousin seniority means I get first pick of which Story Cinema version we put on before curling up under the quilt!
 
@@ -28,3 +30,4 @@ Because songs like The Stardust Engine and its 2011 Cosmic Tidal Lock Mix now ca
 
 - **Share the Slideshow Picker Page**: Sending the main song link opens the full song page where friends can pick between both Story Cinema versions for themselves before launching the show.
 - **Share Any Individual Slideshow Directly**: Every slideshow option now has its own clean direct link—and its own custom widescreen preview card for chat apps and social posts—that opens straight into full-screen Story Cinema on Scene 1 of that exact version, whether you are sending the 1987 neon garage music video, the riveted Draft 1 X-1 Stardust spaceplane, the 2011 Starfield Calibration album story, or Draft 2 X-2 Stardust!
+- **One-Click Movie & Slideshow Links Everywhere You Listen**: You can now browse, open, and copy every picker link, individual slideshow link, and five-chapter Story Cinema Movie playlist link right from the Home showcase, band profiles, album tracklists, playlist pages, song pickers, the Share dialog, and inside full-screen Story Cinema itself.
