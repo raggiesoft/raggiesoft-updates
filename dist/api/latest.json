@@ -1,24 +1,16 @@
 {
-  "totalUpdates": 91,
+  "totalUpdates": 92,
   "perPage": 10,
   "totalPages": 10,
   "latest": {
-    "number": 91,
-    "slug": "storefront-welcome-doors-focused-story-cinema-stage",
-    "title": "Storefront Welcome Doors & Focused Story Cinema Stage",
-    "summary": "Opened the new RaggieSoft Official Storefront Coming Soon welcome portal while keeping Story Cinema slideshows focused exclusively on hand-crafted song showcases.",
-    "timestamp": "2026-12-13T19:17:38-05:00",
-    "formattedEastern": "Dec 13, 2026, 7:17 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/storefront-welcome-doors-focused-story-cinema-stage",
-    "image": "https://assets.raggiesoft.com/raggiesoft-store/images/og/og-store-home.jpg",
-    "images": [
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-store/images/og/og-store-home.jpg",
-        "alt": "RaggieSoft Official Storefront Coming Soon banner featuring Engine Room Records lossless audio vault and merchandise branding.",
-        "caption": "The new RaggieSoft Official Storefront welcome home while fresh Engine Room Records vault releases are curated.",
-        "width": 1200,
-        "height": 630
-      }
-    ]
+    "number": 92,
+    "slug": "one-peaceful-home-for-every-raggiesoft-preference",
+    "title": "One Peaceful Home for Every RaggieSoft Preference",
+    "summary": "Launched settings.raggiesoft.com in nine languages with automatic cross-site memory, in-app Settings inside our installed reading and listening apps, and native Apple and Windows settings integration.",
+    "timestamp": "2026-12-13T21:04:05-05:00",
+    "formattedEastern": "Dec 13, 2026, 9:04 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/one-peaceful-home-for-every-raggiesoft-preference",
+    "image": null,
+    "images": []
   }
 }
