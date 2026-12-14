@@ -1,21 +1,42 @@
 {
-  "totalUpdates": 123,
+  "totalUpdates": 124,
   "perPage": 10,
   "totalPages": 13,
   "latest": {
-    "number": 123,
-    "slug": "new-high-orbit-arrival-scene-for-escape-velocity-ad-astr",
-    "title": "New High-Orbit Arrival Scene for Escape Velocity (Ad Astra) Page 17",
-    "summary": "Page 17 of Escape Velocity (Ad Astra) now debuts a dedicated high-orbit arrival scene on the U.S.S. Ad Astra bridge so the open-ramp beach landing reveal stays saved for Page 19.",
-    "timestamp": "2026-12-14T17:56:19-05:00",
-    "formattedEastern": "Dec 14, 2026, 5:56 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/new-high-orbit-arrival-scene-for-escape-velocity-ad-astr",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-07b-vespera-orbital-arrival-viewscreen.jpg",
+    "number": 124,
+    "slug": "brothers-keeper-dual-story-cinema-1990s-35mm-family-film",
+    "title": "Brother's Keeper Dual Story Cinema: 1990s 35mm Family Film & Clean Cinema Editions",
+    "summary": "Unveiled a ten-page Story Cinema journey for The Stardust Engine's \"Brother's Keeper\" in The Listening Room—available in both warm 1990s 35mm family film and crisp Clean Cinema editions—following Ryan O'Connell's winter 1990–1991 recovery at Star City General Hospital and homecoming on Progress Street NE.",
+    "timestamp": "2026-12-14T18:38:53-05:00",
+    "formattedEastern": "Dec 14, 2026, 6:38 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/brothers-keeper-dual-story-cinema-1990s-35mm-family-film",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper-35mm/bk90-03-sleeper-recliner-3am-hospital-vigil.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-07b-vespera-orbital-arrival-viewscreen.jpg",
-        "alt": "Inside the U.S.S. Ad Astra bridge in pitch-black outer space, Ryan in his deck-anchored manual wheelchair, Cassidy with her hands on his push-handles, twin pilots Evan and Tyler, and Holly in her olive vest beside an emerald-green orbital trajectory monitor gaze out at ringed Vespera and the distant violet planetary globe of Caelum-IV",
-        "caption": "Page 17 (11:45): Arriving in high orbit above ringed Vespera and the distant violet globe of Caelum-IV before atmospheric entry.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper-35mm/bk90-03-sleeper-recliner-3am-hospital-vigil.jpg",
+        "alt": "1990 35mm nighttime photograph at Star City General Hospital showing Cassidy seated in the brown vinyl overnight sleeper-recliner under Aunt Martha's patchwork quilt holding Ryan's hands across the side of his narrow hospital bed as snow falls outside",
+        "caption": "3:00 AM at Star City General Hospital (December 1990): wrapped in Aunt Martha's quilt in the bedside sleeper-recliner, Cassidy holds Ryan's hands through the quiet winter night.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper-35mm/bk90-07-unbolted-armrest-acoustic-piano-duet.jpg",
+        "alt": "1990 35mm photograph inside Aunt Martha's wood-paneled Progress Street NE living room showing the unbolted right wheelchair armrest and socket wrench on the oak table while Ryan plays his acoustic guitar strapped high against his ribs across from Cassidy at the upright piano",
+        "caption": "Unbolting the right wheelchair armrest on Progress Street NE so Ryan can feel every acoustic string vibrate against his chest again beside Cassidy's upright piano.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper-35mm/bk90-08-porch-ramp-push-handle-walker-dusk.jpg",
+        "alt": "1990 35mm twilight photograph outside Aunt Martha's farmhouse on Progress Street NE showing Ryan driving his own wheel push-rims down the walkway at the foot of Evan and Tyler's wooden porch ramp while Cassidy steadies her gait on his rear push-handles",
+        "caption": "\"When the body won't work, we become our own feet\" — at the foot of Evan and Tyler's wooden front-porch ramp at dusk, Ryan drives his push-rims while Cassidy steadies her stride on his rear push-handles.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper-35mm/bk90-09-first-floor-bedroom-wall-human-guardrail.jpg",
+        "alt": "1990 35mm nighttime photograph inside the converted first-floor bedroom on Progress Street NE showing the wooden bed pushed flush against the left wall under Aunt Martha's patchwork quilt with Ryan sleeping on the inside against the wall and Cassidy sleeping along the open outer edge as his human guardrail",
+        "caption": "\"We keep each other safe. We keep each other grounded.\" — the downstairs bed pushed flush against the wood-paneled wall on Progress Street NE, with Cassidy guarding the open outer edge.",
         "width": 1344,
         "height": 756
       }
