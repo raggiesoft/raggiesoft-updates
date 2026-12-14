@@ -1,37 +1,30 @@
 {
-  "totalUpdates": 121,
+  "totalUpdates": 122,
   "perPage": 10,
   "totalPages": 13,
   "latest": {
-    "number": 121,
-    "slug": "dual-slideshow-story-cinema-picker-and-starfield-calibra",
-    "title": "Dual-Slideshow Story Cinema Picker and Starfield Calibration's Continuous Cosmic Reclamation",
-    "summary": "Added a selectable 1987 Apex neon video alongside Draft 1 on The Stardust Engine, plus a continuous ten-page Starfield Calibration deep-space reclamation across The Stardust Engine and Electric Color—with glasses on, Ryan in his wheelchair, and Holly in command.",
-    "timestamp": "2026-12-14T16:48:25-05:00",
-    "formattedEastern": "Dec 14, 2026, 4:48 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/dual-slideshow-story-cinema-picker-and-starfield-calibra",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1987-stardust-engine/se87-01-neon-garage-chrome-v8-gimmick.jpg",
+    "number": 122,
+    "slug": "direct-shareable-links-social-cards-for-every-story-cine",
+    "title": "Direct Shareable Links & Social Cards for Every Story Cinema Slideshow",
+    "summary": "Songs with multiple Story Cinema slideshows now give you both a picker page link and a dedicated share link—complete with its own custom widescreen preview card—for whichever slideshow you want to send.",
+    "timestamp": "2026-12-14T17:26:32-05:00",
+    "formattedEastern": "Dec 14, 2026, 5:26 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/direct-shareable-links-social-cards-for-every-story-cine",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1987-electric-color/og/the-stardust-engine--apex-1987-video-og.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1987-stardust-engine/se87-01-neon-garage-chrome-v8-gimmick.jpg",
-        "alt": "1987 music-video frame inside a smoky neon auto-garage stage with blue ENGINE block neon and pink cursive STARDUST neon, showing standing glasses-free Ryan in a leather jacket and Cassidy in a silver-sequined blazer posed across a chrome V8 engine.",
-        "caption": "1987's newly unlocked alternate slideshow on The Stardust Engine: Apex Records' literal-minded chrome V8 muscle-car garage under ENGINE and STARDUST neon signs.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1987-electric-color/og/the-stardust-engine--apex-1987-video-og.jpg",
+        "alt": "Widescreen Listening Room preview card for the 1987 Neon Video slideshow of The Stardust Engine, showing Ryan and Cassidy flanking a chrome-engine muscle car beneath glowing neon ENGINE and STARDUST signs",
+        "caption": "Sharing the 1987 Neon Video link unfurls its own dedicated 1987 neon garage preview card.",
+        "width": 1200,
+        "height": 630
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-2011-starfield-calibration/sc11-01-01-real-starship-core-callback.jpg",
-        "alt": "Inside the engineering bay of U.S.S. Ad Astra (ERR-1996), Ryan in his manual wheelchair with wire-frame glasses, Cassidy with round glasses at his push-handle, Holly in round glasses and her olive vest, and twins Evan and Tyler smile around the glowing Harmonic Continuum core.",
-        "caption": "2011's Starfield Calibration callback on The Stardust Engine: glasses back on, Ryan in his titanium wheelchair, and Holly in command beside U.S.S. Ad Astra's real starship core.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-2011-starfield-calibration/sc11-02-02-aurora-canopy-seeing-clearly-callback.jpg",
-        "alt": "Beneath U.S.S. Ad Astra's glass observation dome filled with real magenta and cyan cosmic auroras over ringed Vespera and Caelum-IV, Ryan in his manual wheelchair with glasses plays guitar beside Cassidy in glasses on a white keytar, Holly in her olive vest, and twins Evan and Tyler.",
-        "caption": "Starfield Calibration's continuous voyage flows straight into Electric Color as Cassidy flips open the eclipse shutters to real cosmic auroras reflected crystal-clear in their glasses.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1987-electric-color/og/the-stardust-engine--ad-astra-draft-1-og.jpg",
+        "alt": "Widescreen Listening Room preview card for the Draft 1 X-1 Stardust slideshow of The Stardust Engine, showing the riveted aluminum spaceplane climbing into the night sky above the Appalachian ridge",
+        "caption": "Sharing the Draft 1 X-1 Stardust link unfurls its own aerospace prototype preview card.",
+        "width": 1200,
+        "height": 630
       }
     ]
   }
