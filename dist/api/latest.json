@@ -1,30 +1,23 @@
 {
-  "totalUpdates": 96,
+  "totalUpdates": 98,
   "perPage": 10,
   "totalPages": 10,
   "latest": {
-    "number": 96,
-    "slug": "the-new-17-boutique-raggiesoft-engine-room-records-store",
-    "title": "The New 17-Boutique RaggieSoft & Engine Room Records Storefront Is Open",
-    "summary": "Hallie and Jonah welcome visitors into the brand-new 9-language RaggieSoft Official Storefront at store.raggiesoft.com—featuring 17 branded artist and story-world boutiques, 28 lossless album master vaults, collector box-set bundles, heavyweight crew tees, panoramic desk mats, studio ceramic mugs, and die-cut stickers.",
-    "timestamp": "2026-12-13T21:57:08-05:00",
-    "formattedEastern": "Dec 13, 2026, 9:57 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/the-new-17-boutique-raggiesoft-engine-room-records-store",
-    "image": "https://assets.raggiesoft.com/raggiesoft-store/images/og/og-store-home.jpg",
+    "number": 98,
+    "slug": "nine-languages-across-settings-books-music-backstage-lau",
+    "title": "Nine Languages Across Settings, Books, Music, Backstage & Launcher",
+    "summary": "Expanded nine-language menus and controls across RaggieSoft Settings, Book Reader, The Listening Room, Backstage, and RaggieSoft Launcher with instant language switching.",
+    "timestamp": "2026-12-13T22:02:25-05:00",
+    "formattedEastern": "Dec 13, 2026, 10:02 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/nine-languages-across-settings-books-music-backstage-lau",
+    "image": "https://assets.raggiesoft.com/raggiesoft-launcher/images/og-launcher.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-store/images/og/og-store-home.jpg",
-        "alt": "RaggieSoft Official Storefront emblem and royal-cobalt showcase card",
-        "caption": "Welcome to the newly rebuilt RaggieSoft Official Storefront at store.raggiesoft.com, featuring 17 branded boutiques and full 9-language navigation.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-launcher/images/og-launcher.jpg",
+        "alt": "RaggieSoft Launcher and companion reading, music, and behind-the-scenes applications",
+        "caption": "Choose any of our nine languages once in RaggieSoft Settings or the top network bar to see menus and controls update across our core reading, music, and desktop portals.",
         "width": 1200,
         "height": 630
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-store/images/bundles/the-freedom-era-collection.jpg",
-        "alt": "The Freedom Era Collection 5-album collector box-set artwork for The Stardust Engine",
-        "caption": "Multi-album collector bundles like The Stardust Engine's 5-album Freedom Era Collection pair lossless studio archives with automatic Engine Room Subsidy bundle savings.",
-        "width": 1024,
-        "height": 1024
       }
     ]
   }
