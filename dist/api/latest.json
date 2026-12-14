@@ -1,16 +1,31 @@
 {
-  "totalUpdates": 104,
+  "totalUpdates": 105,
   "perPage": 10,
   "totalPages": 11,
   "latest": {
-    "number": 104,
-    "slug": "unified-canadian-maple-leaf-emblem-for-canadian-french",
-    "title": "Unified Canadian Maple Leaf Emblem for Canadian French",
-    "summary": "Updated the Canadian French language choice across RaggieSoft Hub, the shared Network Bar, Settings, Republica de Valdaura, and Castèld de Pieralta to display the national Canadian Maple Leaf alongside its Français (CA) label.",
-    "timestamp": "2026-12-14T00:23:08-05:00",
-    "formattedEastern": "Dec 14, 2026, 12:23 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/unified-canadian-maple-leaf-emblem-for-canadian-french",
-    "image": null,
-    "images": []
+    "number": 105,
+    "slug": "121-story-cinema-slideshows-across-four-bands-in-the-lis",
+    "title": "121 Story Cinema Slideshows Across Four Bands in The Listening Room",
+    "summary": "Expanded beat-synchronized widescreen Story Cinema slideshows to 121 songs across Crimson Node, The Stardust Engine, The Paper Wall, and Mana Canvas—complete with four brand-new story illustrations and a multi-band spotlight switcher on the Home screen.",
+    "timestamp": "2026-12-14T00:38:31-05:00",
+    "formattedEastern": "Dec 14, 2026, 12:38 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/121-story-cinema-slideshows-across-four-bands-in-the-lis",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e001/c003/p001/progress-street-farmhouse-1986.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/e001/c003/p001/progress-street-farmhouse-1986.jpg",
+        "alt": "Young Ryan and Cassidy O'Connell rehearsing in maroon CPI tees with twin cousins Evan and Tyler inside Aunt Martha's wood-paneled Blacksburg farmhouse living room in autumn 1986 while seventeen-year-old Holly drafts the one-dollar partnership agreement at the oak table",
+        "caption": "Autumn 1986 on Progress Street NE — one of four new widescreen illustrations joining 121 synchronized Story Cinema songs in The Listening Room.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e003-bedroom5-vivarium-admiral-echo.jpg",
+        "alt": "Nineteen-year-old Jessica Brooks feeding Admiral the spotted Tokay gecko with tongs inside Bedroom 5's lush tropical vivarium while blue-eyed Siberian Husky Echo watches from the open doorway",
+        "caption": "Bedroom 5's tropical sanctuary in Northern Albemarle County — completing Story Cinema slideshows across every single song on Crimson Node's debut album.",
+        "width": 1344,
+        "height": 756
+      }
+    ]
   }
 }
