@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 113,
+  "totalUpdates": 114,
   "perPage": 10,
   "totalPages": 12,
   "latest": {
-    "number": 113,
-    "slug": "a-true-cinema-theater-quiet-controls-for-the-listening-r",
-    "title": "A True Cinema Theater & Quiet Controls for The Listening Room Stage",
-    "summary": "Rebuilt the Story Cinema and Sing-Along Stage in The Listening Room with true Fullscreen Theater mode, automatic screen-awake playback, and a sleek header and menu bar that glides out of sight after three seconds.",
-    "timestamp": "2026-12-14T12:52:36-05:00",
-    "formattedEastern": "Dec 14, 2026, 12:52 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/a-true-cinema-theater-quiet-controls-for-the-listening-r",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
+    "number": 114,
+    "slug": "the-stardust-engines-live-story-cinema-showcase-fresh-si",
+    "title": "The Stardust Engine's Live Story Cinema Showcase & Fresh Sing-Along Timing",
+    "summary": "Spotlighting Escape Velocity (Ad Astra) from Live at the Crucible as The Stardust Engine's Story Cinema showcase across The Listening Room, with freshly synchronized concert lyrics from opening hush to final bow.",
+    "timestamp": "2026-12-14T14:32:05-05:00",
+    "formattedEastern": "Dec 14, 2026, 2:32 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/the-stardust-engines-live-story-cinema-showcase-fresh-si",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-12-sixty-five-thousand-wristbands-nebula-bloom.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-06-crimson-node-studio.jpg",
-        "alt": "Matt Miller grinning at his desk in the Crimson Node garage studio surrounded by Courtney Evans at the vocal microphone, Shiloh Brooks on crimson electric guitar, Jessica Brooks on bass beside her keyboards, and Rachel Miller on drums.",
-        "caption": "Story Cinema Scene 17 from Crimson Node's \"The Illusion: Syntax Error\"—now framed cleanly inside The Listening Room's Fullscreen Theater Stage.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-12-sixty-five-thousand-wristbands-nebula-bloom.jpg",
+        "alt": "Inside the glass-domed Starlight Concert Atrium aboard the U.S.S. Aethelgard, Cassidy O'Connell sings beside Ryan O'Connell in his wheelchair while sixty-five thousand glowing wristbands bloom in crimson, sapphire, ultraviolet, and gold beneath a towering deep-space nebula.",
+        "caption": "Sixty-five thousand wristbands bloom into a living nebula during Part III: The Cosmos on Escape Velocity (Ad Astra) (Live at the Crucible).",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
