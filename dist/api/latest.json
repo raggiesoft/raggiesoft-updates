@@ -1,23 +1,30 @@
 {
-  "totalUpdates": 128,
+  "totalUpdates": 129,
   "perPage": 10,
   "totalPages": 13,
   "latest": {
-    "number": 128,
-    "slug": "official-music-videos-theater-artist-video-galleries-pro",
-    "title": "Official Music Videos Theater, Artist Video Galleries & Progress Street Porch Ramp Polish",
-    "summary": "Opened a dedicated Music Videos theater in The Listening Room alongside Music Videos galleries on every band profile—with one-click switching between retro 1980s VHS, 1990s 35mm film, and widescreen video cuts—and refined the Progress Street porch ramp artwork in Brother's Keeper.",
-    "timestamp": "2026-12-14T21:31:54-05:00",
-    "formattedEastern": "Dec 14, 2026, 9:31 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/official-music-videos-theater-artist-video-galleries-pro",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper-35mm/bk90-08-porch-ramp-push-handle-walker-dusk.jpg?v=3",
+    "number": 129,
+    "slug": "two-bright-front-doors-at-raggiesoft-books-story-cinema",
+    "title": "Two Bright Front Doors at RaggieSoft: Books, Story Cinema & Easy Keyboard Jumping",
+    "summary": "Rebuilt the RaggieSoft.com front door to welcome visitors straight into RaggieSoft Book Reader and The Listening Room’s Story Cinema films, while adding smooth keyboard skip-to-content shortcuts across the network.",
+    "timestamp": "2026-12-14T22:21:21-05:00",
+    "formattedEastern": "Dec 14, 2026, 10:21 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/two-bright-front-doors-at-raggiesoft-books-story-cinema",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e001-c001-p001-subterranean-silo-alpha.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper-35mm/bk90-08-porch-ramp-push-handle-walker-dusk.jpg?v=3",
-        "alt": "1990s 35mm twilight photograph outside Aunt Martha's Progress Street NE farmhouse showing Ryan rolling down the wooden porch wheelchair ramp onto the concrete walk while Cassidy steadies her gait on his rear push-handles and Holly, Evan, and Tyler watch from the open-stair front porch.",
-        "caption": "Scene 9 of \"Brother's Keeper\" at Aunt Martha's Progress Street NE farmhouse—with Ryan and Cassidy rolling straight down the wooden front-porch ramp onto the evening walk.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e001-c001-p001-subterranean-silo-alpha.jpg",
+        "alt": "The Stardust Engine crew aboard the starship U.S.S. Ad Astra inside Subterranean Launch Silo Alpha",
+        "caption": "Watch Story Cinema visual films and stream all eight original Engine Room Records bands right from the new RaggieSoft front door.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/pieralta/e004-c004-p001-four-cousins-ramparts.jpg",
+        "alt": "Ben, Lucy, Maggie, and Grace standing on the sunlit stone ramparts of Castèld de Pieralta overlooking the Golden Valley",
+        "caption": "RaggieSoft Book Reader now shares equal billing right at the top of RaggieSoft.com across all thirty-five novels and Story Crossroads volumes.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
