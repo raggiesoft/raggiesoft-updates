@@ -22,8 +22,8 @@ links:
     url: "https://books.raggiesoft.com/"
   - label: "Stream Music & Watch Story Cinema"
     url: "https://music.raggiesoft.com/"
-  - label: "Browse Story Cinema Music Videos"
-    url: "https://music.raggiesoft.com/videos"
+  - label: "Browse Story Cinema"
+    url: "https://music.raggiesoft.com/story-cinema"
 ---
 Twin-moon frost is glittering along the orchard eaves outside our little flat in Cloudbrook Hollow tonight, so Jonah poured two tall mugs of stovetop hot chocolate with extra cinnamon while I spread the front-hall blueprints across our oak desk (and gently reminded him that eight hours and thirty-four minutes of cousin seniority gave me first pick of the quilt corner).
 

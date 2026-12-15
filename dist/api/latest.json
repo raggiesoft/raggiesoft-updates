@@ -1,30 +1,23 @@
 {
-  "totalUpdates": 129,
+  "totalUpdates": 130,
   "perPage": 10,
   "totalPages": 13,
   "latest": {
-    "number": 129,
-    "slug": "two-bright-front-doors-at-raggiesoft-books-story-cinema",
-    "title": "Two Bright Front Doors at RaggieSoft: Books, Story Cinema & Easy Keyboard Jumping",
-    "summary": "Rebuilt the RaggieSoft.com front door to welcome visitors straight into RaggieSoft Book Reader and The Listening Room’s Story Cinema films, while adding smooth keyboard skip-to-content shortcuts across the network.",
-    "timestamp": "2026-12-14T22:21:21-05:00",
-    "formattedEastern": "Dec 14, 2026, 10:21 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/two-bright-front-doors-at-raggiesoft-books-story-cinema",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/og/oceanview-archives.jpg",
+    "number": 130,
+    "slug": "a-calmer-listening-room-welcome-hall-unified-story-cinem",
+    "title": "A Calmer Listening Room Welcome Hall & Unified Story Cinema Theater",
+    "summary": "Redesigned The Listening Room's home page into five calm, breathable shelves for music and Story Cinema, and unified the visual theater under its official Story Cinema home.",
+    "timestamp": "2026-12-14T22:42:46-05:00",
+    "formattedEastern": "Dec 14, 2026, 10:42 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/a-calmer-listening-room-welcome-hall-unified-story-cinem",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-03-appalachian-night-liftoff.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/og/oceanview-archives.jpg",
-        "alt": "Ocean View Archives — RaggieSoft Book Reader",
-        "caption": "RaggieSoft Book Reader now shares equal evergreen billing right at the top of RaggieSoft.com across serialized novels and Story Crossroads volumes.",
-        "width": 1200,
-        "height": 630
-      },
-      {
-        "url": "https://assets.raggiesoft.com/engine-room-records/images/og/listening-room-og.jpg",
-        "alt": "The Listening Room — Engine Room Records",
-        "caption": "The Listening Room welcomes visitors right alongside Book Reader with original concept albums, sing-along lyrics, and Story Cinema music videos.",
-        "width": 1200,
-        "height": 630
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-03-appalachian-night-liftoff.jpg",
+        "alt": "The riveted prototype X-1 Stardust lifting off above the snow-dusted Appalachian ridge at night in Chapter 2 of The Stardust Engine's Story Cinema feature.",
+        "caption": "The Listening Room's refreshed front door opens directly onto a clean widescreen Story Cinema spotlight alongside featured albums, curated playlists, and all eight Engine Room Records bands.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
