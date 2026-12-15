@@ -1,35 +1,21 @@
 {
-  "totalUpdates": 125,
+  "totalUpdates": 126,
   "perPage": 10,
   "totalPages": 13,
   "latest": {
-    "number": 125,
-    "slug": "1987-4-3-broadcast-vhs-tapes-live-pan-and-scan-televisio",
-    "title": "1987 4:3 Broadcast VHS Tapes & Live Pan-and-Scan Television Mode in The Listening Room",
-    "summary": "Added authentic 4:3 television Pan-and-Scan playback and three-phase 1987 Broadcast VHS editions for The Stardust Engine's \"Electric Color\", \"Light Up the Night\", and \"The Stardust Engine\"—complete with VCR PLAY indicators and cable music-video title credits that fade away seamlessly as the tape rolls.",
-    "timestamp": "2026-12-14T19:14:16-05:00",
-    "formattedEastern": "Dec 14, 2026, 7:14 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/1987-4-3-broadcast-vhs-tapes-live-pan-and-scan-televisio",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1987-electric-color-vhs/ec87-01-monochrome-blinds-neon-switch-p1-play-chyron.jpg",
+    "number": 126,
+    "slug": "holding-hands-beneath-the-nebula-aboard-x-2-stardust",
+    "title": "Holding Hands Beneath the Nebula Aboard X-2 Stardust",
+    "summary": "Refined Chapter 3 Page 5 of the U.S.S. Ad Astra Story Cinema movie in The Listening Room so Ryan and Cassidy gently hold hands in weightlessness beneath X-2 Stardust's observation canopy while Holly logs celestial coordinates beside them.",
+    "timestamp": "2026-12-14T20:17:03-05:00",
+    "formattedEastern": "Dec 14, 2026, 8:17 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/holding-hands-beneath-the-nebula-aboard-x-2-stardust",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-03b-zero-g-observation-dome-nebula.jpg?v=2",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1987-electric-color-vhs/ec87-01-monochrome-blinds-neon-switch-p1-play-chyron.jpg",
-        "alt": "1987 VHS broadcast frame of The Stardust Engine's Electric Color music video showing VCR PLAY indicator in the top-left corner and white four-line music-video title credits in the bottom-left corner as Cassidy flips a glowing neon wall switch",
-        "caption": "\"Electric Color\" (1987 Broadcast VHS Tape): press play and watch the VCR indicator click off after four seconds before the lower-third credit block dissolves cleanly into the video.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1987-light-up-the-night-vhs/lutn87-01-neon-forecourt-white-convertible-p1-play-chyron.jpg",
-        "alt": "1987 VHS broadcast frame of Light Up the Night showing Ryan and Cassidy posed across open white wedge sports car doors beneath Club Neon Midnight marquees with VCR PLAY indicator and broadcast credits",
-        "caption": "\"Light Up the Night\" (1987 Broadcast VHS Tape): Apex Records' notorious big-budget neon spectacle, captured like an off-air 1987 living-room tape in 4:3 Pan-and-Scan.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1987-stardust-engine-vhs/se87-01-neon-garage-chrome-v8-gimmick-p1-play-chyron.jpg",
-        "alt": "1987 VHS broadcast frame of The Stardust Engine neon garage video showing Ryan and Cassidy posed across a chrome V8 engine beneath ENGINE and STARDUST neon signs with VCR PLAY indicator and broadcast credits",
-        "caption": "\"The Stardust Engine\" (1987 Broadcast VHS Tape): switch live inside Story Cinema between the X-1 Stardust prototype, the 1987 4:3 VHS tape, and the clean widescreen studio transfer.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x2-draft2/x2-03b-zero-g-observation-dome-nebula.jpg?v=2",
+        "alt": "Inside X-2 Stardust's panoramic upper observation bay in weightlessness, twins Evan and Tyler float on the left while Ryan and Cassidy gently hold hands mid-air gazing up at a glowing rose-violet nebula above Earth's curved sapphire horizon, and Holly writes celestial coordinates on her tethered clipboard on the right.",
+        "caption": "Chapter 3, Page 5 of the U.S.S. Ad Astra Story Cinema movie — Ryan and Cassidy holding hands to ground each other in weightlessness while Holly logs coordinates beneath the glowing nebula.",
         "width": 1344,
         "height": 756
       }
