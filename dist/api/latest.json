@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 131,
+  "totalUpdates": 132,
   "perPage": 10,
   "totalPages": 14,
   "latest": {
-    "number": 131,
-    "slug": "restored-starship-liftoff-marquee-art-in-the-listening-r",
-    "title": "Restored Starship Liftoff Marquee Art in The Listening Room",
-    "summary": "Restored the widescreen Appalachian night-liftoff marquee artwork for From Blueprints to the Stars: The U.S.S. Ad Astra on The Listening Room front door and refreshed saved dock apps automatically.",
-    "timestamp": "2026-12-14T22:49:16-05:00",
-    "formattedEastern": "Dec 14, 2026, 10:49 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/restored-starship-liftoff-marquee-art-in-the-listening-r",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-03-appalachian-night-liftoff.jpg",
+    "number": 132,
+    "slug": "instant-album-cover-catalog-refresh-in-the-listening-roo",
+    "title": "Instant Album Cover & Catalog Refresh in The Listening Room",
+    "summary": "Stamped every Engine Room Records album cover, band emblem, playlist sleeve, and Story Cinema scene so saved dock and home-screen Listening Room apps always display the newest artwork right away.",
+    "timestamp": "2026-12-14T23:01:32-05:00",
+    "formattedEastern": "Dec 14, 2026, 11:01 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/instant-album-cover-catalog-refresh-in-the-listening-roo",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1987-electric-color/album-art.jpg?v=afa27879",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-03-appalachian-night-liftoff.jpg",
-        "alt": "The riveted brushed-aluminum X-1 Stardust prototype climbing into the starry night sky over misty Appalachian mountain ridges on twin glowing blue-amber thrusters.",
-        "caption": "The widescreen Appalachian night-liftoff marquee scene now shines front and center on The Listening Room's featured Story Cinema showcase.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1987-electric-color/album-art.jpg?v=afa27879",
+        "alt": "Official square album sleeve artwork for Electric Color by The Stardust Engine featuring the band emblem.",
+        "caption": "Every album sleeve across The Listening Room now refreshes automatically in saved dock and home-screen apps whenever new artwork ships.",
+        "width": 1024,
+        "height": 1024
       }
     ]
   }

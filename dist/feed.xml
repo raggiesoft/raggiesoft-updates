@@ -5,7 +5,21 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-15T03:49:16.000Z</updated>
+  <updated>2026-12-15T04:01:32.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/instant-album-cover-catalog-refresh-in-the-listening-roo</id>
+    <title>Update #132: Instant Album Cover &amp; Catalog Refresh in The Listening Room</title>
+    <link href="https://updates.raggiesoft.com/entry/instant-album-cover-catalog-refresh-in-the-listening-roo" rel="alternate" type="text/html" />
+    <published>2026-12-15T04:01:32.000Z</published>
+    <updated>2026-12-15T04:01:32.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Stamped every Engine Room Records album cover, band emblem, playlist sleeve, and Story Cinema scene so saved dock and home-screen Listening Room apps always display the newest artwork right away.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1987-electric-color/album-art.jpg?v=afa27879&quot; width=&quot;1024&quot; height=&quot;1024&quot; alt=&quot;Official square album sleeve artwork for Electric Color by The Stardust Engine featuring the band emblem.&quot; /&gt;&lt;figcaption&gt;Every album sleeve across The Listening Room now refreshes automatically in saved dock and home-screen apps whenever new artwork ships.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Jonah was pouring a second round of warm stovetop hot chocolate into our favorite stoneware mugs here in Cloudbrook Hollow while our patchwork quilt stayed tucked over our knees—and right on cue, we noticed that saved dock apps were holding a little too tightly onto yesterday&amp;#39;s album sleeves instead of greeting listeners with tonight&amp;#39;s freshly stamped covers.&lt;/p&gt;
+&lt;p&gt;We gave every single album cover, band emblem, playlist sleeve, and Story Cinema frame across all forty Engine Room Records releases its own fresh edition stamp, and taught saved Listening Room apps on desktops, phones, and tablets to pick up updated sleeves and new releases automatically whenever you switch back to the window—all without interrupting a song in progress or touching your saved offline music.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/restored-starship-liftoff-marquee-art-in-the-listening-r</id>
     <title>Update #131: Restored Starship Liftoff Marquee Art in The Listening Room</title>
