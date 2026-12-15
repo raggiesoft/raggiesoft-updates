@@ -5,7 +5,22 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-15T04:01:32.000Z</updated>
+  <updated>2026-12-15T04:25:00.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/unbroken-music-across-every-room-new-artists-directory-c</id>
+    <title>Update #133: Unbroken Music Across Every Room, New Artists Directory &amp; Clearer Story Cinema Framing</title>
+    <link href="https://updates.raggiesoft.com/entry/unbroken-music-across-every-room-new-artists-directory-c" rel="alternate" type="text/html" />
+    <published>2026-12-15T04:25:00.000Z</published>
+    <updated>2026-12-15T04:25:00.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Kept songs playing seamlessly when returning Home in The Listening Room, added a dedicated Artists directory in a cleaner Home • Artists • Albums • Story Cinema menu, and framed Story Cinema cleanly below the Stage header.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/engine-room-records/images/og/listening-room-og.jpg&quot; width=&quot;1200&quot; height=&quot;630&quot; alt=&quot;The Listening Room — Music and Story Cinema Hub by Engine Room Records&quot; /&gt;&lt;figcaption&gt;The Listening Room&amp;#39;s top bar now opens with Home, Artists, Albums, and Story Cinema—highlighting whichever room you are visiting while your song plays on without missing a beat.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Twin-moon snow is still tapping gently against our frosted pane here in Cloudbrook Hollow, so Jonah topped off both of our mugs with warm stovetop hot chocolate and a pinch of nutmeg while I tucked our patchwork quilt around our chairs (after gently reminding him that eight hours and thirty-four minutes of older-cousin seniority gave me first turn at the turntable).&lt;/p&gt;
+&lt;p&gt;We spent the late evening smoothing out three everyday comforts inside &lt;a href=&quot;https://music.raggiesoft.com/&quot;&gt;The Listening Room&lt;/a&gt;:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Unbroken Music When Stepping Back Home:&lt;/strong&gt; Clicking &lt;strong&gt;Home&lt;/strong&gt; (or any room along the top bar) now glides smoothly from room to room without ever stopping your song or clearing the player deck at the bottom of the screen.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Home • Artists • Albums • Story Cinema:&lt;/strong&gt; We arranged the top navigation into a clear, natural order—starting with &lt;strong&gt;Home&lt;/strong&gt;, a brand-new &lt;strong&gt;&lt;a href=&quot;https://music.raggiesoft.com/artists&quot;&gt;Artists&lt;/a&gt;&lt;/strong&gt; directory showcasing all eight Engine Room Records bands, &lt;strong&gt;Albums&lt;/strong&gt;, and &lt;strong&gt;&lt;a href=&quot;https://music.raggiesoft.com/story-cinema&quot;&gt;Story Cinema&lt;/a&gt;&lt;/strong&gt;—and made sure the active button always lights up to match the exact room you are standing in.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Clear Sightlines in Story Cinema Stage View:&lt;/strong&gt; When watching Story Cinema outside of full-screen mode, both the widescreen picture frame and the Sing-Along Lyrics tabs now sit comfortably below the top Stage bar right away, so the top of the scene is never tucked behind the controls while they are on screen.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/instant-album-cover-catalog-refresh-in-the-listening-roo</id>
     <title>Update #132: Instant Album Cover &amp; Catalog Refresh in The Listening Room</title>
