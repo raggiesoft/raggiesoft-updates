@@ -1,21 +1,21 @@
 {
-  "totalUpdates": 130,
+  "totalUpdates": 131,
   "perPage": 10,
-  "totalPages": 13,
+  "totalPages": 14,
   "latest": {
-    "number": 130,
-    "slug": "a-calmer-listening-room-welcome-hall-unified-story-cinem",
-    "title": "A Calmer Listening Room Welcome Hall & Unified Story Cinema Theater",
-    "summary": "Redesigned The Listening Room's home page into five calm, breathable shelves for music and Story Cinema, and unified the visual theater under its official Story Cinema home.",
-    "timestamp": "2026-12-14T22:42:46-05:00",
-    "formattedEastern": "Dec 14, 2026, 10:42 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/a-calmer-listening-room-welcome-hall-unified-story-cinem",
+    "number": 131,
+    "slug": "restored-starship-liftoff-marquee-art-in-the-listening-r",
+    "title": "Restored Starship Liftoff Marquee Art in The Listening Room",
+    "summary": "Restored the widescreen Appalachian night-liftoff marquee artwork for From Blueprints to the Stars: The U.S.S. Ad Astra on The Listening Room front door and refreshed saved dock apps automatically.",
+    "timestamp": "2026-12-14T22:49:16-05:00",
+    "formattedEastern": "Dec 14, 2026, 10:49 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/restored-starship-liftoff-marquee-art-in-the-listening-r",
     "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-03-appalachian-night-liftoff.jpg",
     "images": [
       {
         "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-03-appalachian-night-liftoff.jpg",
-        "alt": "The riveted prototype X-1 Stardust lifting off above the snow-dusted Appalachian ridge at night in Chapter 2 of The Stardust Engine's Story Cinema feature.",
-        "caption": "The Listening Room's refreshed front door opens directly onto a clean widescreen Story Cinema spotlight alongside featured albums, curated playlists, and all eight Engine Room Records bands.",
+        "alt": "The riveted brushed-aluminum X-1 Stardust prototype climbing into the starry night sky over misty Appalachian mountain ridges on twin glowing blue-amber thrusters.",
+        "caption": "The widescreen Appalachian night-liftoff marquee scene now shines front and center on The Listening Room's featured Story Cinema showcase.",
         "width": 1344,
         "height": 756
       }

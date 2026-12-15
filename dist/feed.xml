@@ -5,7 +5,21 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-15T03:42:46.000Z</updated>
+  <updated>2026-12-15T03:49:16.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/restored-starship-liftoff-marquee-art-in-the-listening-r</id>
+    <title>Update #131: Restored Starship Liftoff Marquee Art in The Listening Room</title>
+    <link href="https://updates.raggiesoft.com/entry/restored-starship-liftoff-marquee-art-in-the-listening-r" rel="alternate" type="text/html" />
+    <published>2026-12-15T03:49:16.000Z</published>
+    <updated>2026-12-15T03:49:16.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Restored the widescreen Appalachian night-liftoff marquee artwork for From Blueprints to the Stars: The U.S.S. Ad Astra on The Listening Room front door and refreshed saved dock apps automatically.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x1-prototype/x1-03-appalachian-night-liftoff.jpg&quot; width=&quot;1344&quot; height=&quot;756&quot; alt=&quot;The riveted brushed-aluminum X-1 Stardust prototype climbing into the starry night sky over misty Appalachian mountain ridges on twin glowing blue-amber thrusters.&quot; /&gt;&lt;figcaption&gt;The widescreen Appalachian night-liftoff marquee scene now shines front and center on The Listening Room&amp;#39;s featured Story Cinema showcase.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Jonah and I had just settled by our Cloudbrook Hollow window with two warm mugs of stovetop hot chocolate under the twin moons—right after I reminded him by eight hours and thirty-four minutes who gets first pick of the marshmallows—when we spotted a dark empty frame where our favorite starship liftoff belonged on The Listening Room&amp;#39;s front door.&lt;/p&gt;
+&lt;p&gt;We restored the widescreen Appalachian night-liftoff poster for &lt;em&gt;From Blueprints to the Stars: The U.S.S. Ad Astra&lt;/em&gt;, added automatic backup artwork across all three featured Story Cinema spotlights so the marquee always shines even on spotty connections, and refreshed saved dock and home-screen Listening Room apps so the crisp starship view appears right away.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/a-calmer-listening-room-welcome-hall-unified-story-cinem</id>
     <title>Update #130: A Calmer Listening Room Welcome Hall &amp; Unified Story Cinema Theater</title>
