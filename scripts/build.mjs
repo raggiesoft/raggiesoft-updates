@@ -1049,7 +1049,6 @@ function renderDocumentShell({
   </dialog>
 
   <script src="${escapeHtml(jsHref)}" defer></script>
-  <script src="${CDN_ORIGIN}/common/js/raggiesoft-portal-i18n.js?v=${NETWORK_ASSET_VERSION}" defer></script>
   <script src="${CDN_ORIGIN}/common/js/raggiesoft-network.js?v=${NETWORK_ASSET_VERSION}" defer></script>
 </body>
 </html>
