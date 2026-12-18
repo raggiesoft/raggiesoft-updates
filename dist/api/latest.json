@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 139,
+  "totalUpdates": 140,
   "perPage": 10,
   "totalPages": 14,
   "latest": {
-    "number": 139,
-    "slug": "progress-street-chapters-canusa-border-pages-the-fortres",
-    "title": "Progress Street Chapters, Canusa Border Pages & The Fortress Chronicle Polish",
-    "summary": "Refined the 1992 Engine Room Records founding and 1996 Industrial Park Road studio history in The Stardust Engine alongside fresh chapter updates ready for reading in Ocean View Archives.",
-    "timestamp": "2026-12-18T12:05:33-05:00",
-    "formattedEastern": "Dec 18, 2026, 12:05 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/progress-street-chapters-canusa-border-pages-the-fortres",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-00-down-the-basement-stairs-1986.jpg",
+    "number": 140,
+    "slug": "beyond-words-childhood-chapters-with-sarah-twin-barrows",
+    "title": "Beyond Words Childhood Chapters With Sarah, Twin Barrows Race Day & Courthouse Scenes",
+    "summary": "Expanded childhood and youth chapters across Beyond Words showing how Megan's best friend Sarah Jenkins earned Alex's lifelong trust—including Race Day at The Twin Barrows—and enriched the January 2004 Virginia Beach Courthouse chapters.",
+    "timestamp": "2026-12-18T12:47:54-05:00",
+    "formattedEastern": "Dec 18, 2026, 12:47 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/beyond-words-childhood-chapters-with-sarah-twin-barrows",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/1996_twin_barrows_gravity_racer_blueprint.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-00-down-the-basement-stairs-1986.jpg",
-        "alt": "The five O'Connell and Wright cousins descending the wooden kitchen stairs into the 1986 Progress Street farmhouse basement studio past the fieldstone foundation wall and warm walnut family upright piano.",
-        "caption": "From the 1986 Progress Street basement and upright piano to the permanent home of Engine Room Records on Industrial Park Road.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/1996_twin_barrows_gravity_racer_blueprint.jpg",
+        "alt": "Outside the sunlit Miller garage in spring 1996, eleven-year-old Alex Miller sits in his spoked manual wheelchair holding his blueprint angled toward his eyes while his father James crouches beside a custom blue-and-aluminum two-seater gravity racer and fourteen-year-old cousin Megan Carter laughs with a wooden sanding block.",
+        "caption": "Spring 1996 in Virginia Beach: building the custom hand-braked gravity racer before Sarah Jenkins joins Megan and Alex on Race Day at The Twin Barrows.",
+        "width": 1376,
+        "height": 768
       }
     ]
   }
