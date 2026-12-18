@@ -26,7 +26,7 @@ links:
   - label: "Watch Brother's Keeper (Clean Cinema Edition)"
     url: "https://music.raggiesoft.com/the-stardust-engine/2008-our-own-frequency/brother-s-keeper/1990-clean-cinema?stage=1"
   - label: "Read Mile Marker 98 & Protocol T-10 in Book Reader"
-    url: "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/mile-marker-98-protocol-t-10-1990"
+    url: "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-2-mile-marker-98-protocol-t-10-december-10-1990/part-1-mile-marker-98-protocol-t-10-1990"
 ---
 Jonah just set two warm mugs of stovetop hot chocolate down on our oak desk here in Cloudbrook Hollow as twin-moon twilight settled over the orchard, and I am not ashamed to admit both of us got quiet for a long minute watching this one play through from start to finish.
 
