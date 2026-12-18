@@ -1,28 +1,21 @@
 {
-  "totalUpdates": 135,
+  "totalUpdates": 136,
   "perPage": 10,
   "totalPages": 14,
   "latest": {
-    "number": 135,
-    "slug": "beyond-words-cross-country-expansion-rachel-chapter-poli",
-    "title": "Beyond Words Cross-Country Expansion & Rachel Chapter Polish",
-    "summary": "Expanded the four-day cross-country bus chapter in Beyond Words into four full reading parts, polished timeline continuity across Episode 8, and smoothed prose in The Rachel Narrative.",
-    "timestamp": "2026-12-17T23:20:51-05:00",
-    "formattedEastern": "Dec 17, 2026, 11:20 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/beyond-words-cross-country-expansion-rachel-chapter-poli",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/alex-chloe.jpg",
+    "number": 136,
+    "slug": "beyond-words-christmas-eve-surprise-backstage-secret-200",
+    "title": "Beyond Words Christmas Eve Surprise, Backstage Secret & 2003 Period Messaging",
+    "summary": "Added Chloé's spoiler-guarded Thanksgiving Backstage dossier, separated January 2004 Courthouse wedding chapters across Beyond Words Story Crossroads routes, and updated 2003–2006 long-distance scenes to period-true instant messaging, speakerphone calls, and webcam still snapshots.",
+    "timestamp": "2026-12-18T10:44:34-05:00",
+    "formattedEastern": "Dec 18, 2026, 10:44 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/beyond-words-christmas-eve-surprise-backstage-secret-200",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/alex-chloe.jpg",
-        "alt": "Cover artwork for Beyond Words featuring Alex Miller and Chloé Mason.",
-        "caption": "Beyond Words now tells Alex's four-day cross-country autumn journey across four full, unhurried reading parts.",
-        "width": 1200,
-        "height": 630
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rachel.jpg",
-        "alt": "Cover artwork for The Rachel Narrative featuring Michael and his sister Rachel.",
-        "caption": "Refined Episode 15 chapter flow in The Rachel Narrative across the web library and downloadable editions.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2003_lisa_court_reveillon_hockey_rivalry.jpg",
+        "alt": "Inside the festive Mason living room on Lisa Court on Christmas Eve 2003 beside a glowing Christmas tree and plates of golden-crusted tourtière, Chloé Mason, cousin Megan Carter, and Alex Miller laugh together while family members debate hockey in the background.",
+        "caption": "Christmas Eve 2003 on Lisa Court, right after Chloé hands Alex her red-twine envelope and reveals her secret Spring 2004 class schedule.",
         "width": 1376,
         "height": 768
       }
