@@ -1,21 +1,28 @@
 {
-  "totalUpdates": 133,
+  "totalUpdates": 134,
   "perPage": 10,
   "totalPages": 14,
   "latest": {
-    "number": 133,
-    "slug": "unbroken-music-across-every-room-new-artists-directory-c",
-    "title": "Unbroken Music Across Every Room, New Artists Directory & Clearer Story Cinema Framing",
-    "summary": "Kept songs playing seamlessly when returning Home in The Listening Room, added a dedicated Artists directory in a cleaner Home • Artists • Albums • Story Cinema menu, and framed Story Cinema cleanly below the Stage header.",
-    "timestamp": "2026-12-14T23:25:00-05:00",
-    "formattedEastern": "Dec 14, 2026, 11:25 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/unbroken-music-across-every-room-new-artists-directory-c",
-    "image": "https://assets.raggiesoft.com/engine-room-records/images/og/listening-room-og.jpg",
+    "number": 134,
+    "slug": "restored-true-single-timeline-editions-for-the-rachel-na",
+    "title": "Restored True Single-Timeline Editions for The Rachel Narrative & Luna & Leo",
+    "summary": "Returned The Rachel Narrative and Luna & Leo to their focused, uninterrupted single-timeline editions—preserving the 2004–2005 winter holiday chapters and clean original cover art while parking alternate scenarios for Backstage.",
+    "timestamp": "2026-12-17T22:23:51-05:00",
+    "formattedEastern": "Dec 17, 2026, 10:23 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/restored-true-single-timeline-editions-for-the-rachel-na",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rachel.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/images/og/listening-room-og.jpg",
-        "alt": "The Listening Room — Music and Story Cinema Hub by Engine Room Records",
-        "caption": "The Listening Room's top bar now opens with Home, Artists, Albums, and Story Cinema—highlighting whichever room you are visiting while your song plays on without missing a beat.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rachel.jpg",
+        "alt": "Widescreen book cover for The Rachel Narrative showing twenty-two-year-old Michael seated barefoot on Jessica's warm Renton sofa hugging younger sister Rachel on his right and older sister Jessica in her manual wheelchair on his left while winter snow falls past a lit pine tree outside.",
+        "caption": "The Rachel Narrative — Restored to its uninterrupted single-timeline story with clean unstamped cover artwork.",
+        "width": 1376,
+        "height": 768
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/luna-leo.jpg",
+        "alt": "Widescreen book cover for Luna & Leo showing twin brother Leo smiling in his manual wheelchair on sunlit Virginia Beach grass embraced by twin sister Luna and towering best friend Olivia.",
+        "caption": "Luna & Leo — Restored to its single-timeline story on Ocean View Archives with clean unstamped cover artwork.",
         "width": 1200,
         "height": 630
       }
