@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 136,
+  "totalUpdates": 137,
   "perPage": 10,
   "totalPages": 14,
   "latest": {
-    "number": 136,
-    "slug": "beyond-words-christmas-eve-surprise-backstage-secret-200",
-    "title": "Beyond Words Holiday Chapters, Spoiler-Guarded Backstage Lore & 2003 Period Messaging",
-    "summary": "Expanded autumn and Christmas Eve chapters on Lisa Court with a spoiler-guarded RaggieSoft Backstage companion dossier, separated early-2004 chapters across Beyond Words Story Crossroads routes, and updated 2002–2006 long-distance scenes to period-true instant messaging, speakerphone calls, and webcam still snapshots.",
-    "timestamp": "2026-12-18T10:44:34-05:00",
-    "formattedEastern": "Dec 18, 2026, 10:44 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/beyond-words-christmas-eve-surprise-backstage-secret-200",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg",
+    "number": 137,
+    "slug": "lexic-n-valdaur-n-759-word-desktop-dictionary-web-downlo",
+    "title": "Lexicòn Valdauràn 759-Word Desktop Dictionary & Web Downloader Polish",
+    "summary": "Refreshed the Windows web downloader for Lexicòn Valdauràn and RaggieSoft Delivery Studio so every modern PC downloads smoothly, alongside the expanded 759-word nine-language dictionary.",
+    "timestamp": "2026-12-18T11:08:47-05:00",
+    "formattedEastern": "Dec 18, 2026, 11:08 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/lexic-n-valdaur-n-759-word-desktop-dictionary-web-downlo",
+    "image": "https://assets.raggiesoft.com/raggiesoft-studio/boxes/og-delivery-studio.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2003_vdu_monarch_commons_autumn_tour.jpg",
-        "alt": "Beneath golden October foliage along a brick campus walkway at Virginia Dominion University in Fall 2003, twenty-one-year-old Megan Carter points out Monarch Commons while walking beside eighteen-year-old Alex Miller in his spoked manual wheelchair.",
-        "caption": "Autumn 2003 in Tidewater, as Megan Carter and Sarah Jenkins anchor Alex's freshman fall on the East Coast Story Crossroads routes of Beyond Words.",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/raggiesoft-studio/boxes/og-delivery-studio.jpg",
+        "alt": "RaggieSoft Delivery Studio emblem and desktop installer showcase card.",
+        "caption": "Freshly signed web and offline installers for Lexicòn Valdauràn and RaggieSoft Delivery Studio.",
+        "width": 1200,
+        "height": 630
       }
     ]
   }
