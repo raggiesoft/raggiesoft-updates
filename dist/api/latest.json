@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 137,
+  "totalUpdates": 138,
   "perPage": 10,
   "totalPages": 14,
   "latest": {
-    "number": 137,
-    "slug": "lexic-n-valdaur-n-759-word-desktop-dictionary-web-downlo",
-    "title": "Lexicòn Valdauràn 759-Word Desktop Dictionary & Web Downloader Polish",
-    "summary": "Refreshed the Windows web downloader for Lexicòn Valdauràn and RaggieSoft Delivery Studio so every modern PC downloads smoothly, alongside the expanded 759-word nine-language dictionary.",
-    "timestamp": "2026-12-18T11:08:47-05:00",
-    "formattedEastern": "Dec 18, 2026, 11:08 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/lexic-n-valdaur-n-759-word-desktop-dictionary-web-downlo",
-    "image": "https://assets.raggiesoft.com/raggiesoft-studio/boxes/og-delivery-studio.jpg",
+    "number": 138,
+    "slug": "beyond-words-1992-2003-visual-restoration-arcade-rescue",
+    "title": "Beyond Words 1992–2003 Visual Restoration, Arcade Rescue & Lisa Court Artwork",
+    "summary": "Added new illustrated scenes for the 1998 Chesapeake Bay Mall arcade rescue, the 2002 four-parents college meeting, and Christmas Eve 2003 on Lisa Court, alongside twelve period-accurate 1992–2003 visual remasters.",
+    "timestamp": "2026-12-18T11:54:44-05:00",
+    "formattedEastern": "Dec 18, 2026, 11:54 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/beyond-words-1992-2003-visual-restoration-arcade-rescue",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2002_lisa_court_whats_next_four_parents_meeting.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-studio/boxes/og-delivery-studio.jpg",
-        "alt": "RaggieSoft Delivery Studio emblem and desktop installer showcase card.",
-        "caption": "Freshly signed web and offline installers for Lexicòn Valdauràn and RaggieSoft Delivery Studio.",
-        "width": 1200,
-        "height": 630
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2002_lisa_court_whats_next_four_parents_meeting.jpg",
+        "alt": "On an October 2002 Sunday evening inside the warm Miller family living room on Lisa Court, all four parents present college brochures across the living-room oak table while seventeen-year-old Alex Miller sits quietly in his spoked manual wheelchair with his beige 1999 laptop communicator and Chloé Mason looks toward him with protective concern.",
+        "caption": "Sunday evening, October 27, 2002 on Lisa Court: the four-parents college conversation that opens Beyond Words's first Story Crossroads signpost.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
