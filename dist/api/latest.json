@@ -1,42 +1,35 @@
 {
-  "totalUpdates": 142,
+  "totalUpdates": 143,
   "perPage": 10,
   "totalPages": 15,
   "latest": {
-    "number": 142,
-    "slug": "ad-astra-five-chapter-remaster-brothers-keeper-finale-fl",
-    "title": "Ad Astra Five-Chapter Remaster, Brother's Keeper Finale & Fluid Story Cinema™ Embeds",
-    "summary": "Remastered twenty-seven cinema plates across From Blueprints to the Stars: The U.S.S. Ad Astra, completed all ten frames of Brother's Keeper, and added fluid website embeds across The Listening Room.",
-    "timestamp": "2026-12-18T17:50:24-05:00",
-    "formattedEastern": "Dec 18, 2026, 5:50 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/ad-astra-five-chapter-remaster-brothers-keeper-finale-fl",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-04c-leaving-atmosphere-starfield-deck.jpg",
+    "number": 143,
+    "slug": "1986-progress-street-basement-continuity-remaster-for-st",
+    "title": "1986 Progress Street Basement Continuity Remaster for Story Cinema™",
+    "summary": "Matched the 1986 Progress Street basement stairs, wood-paneled workbench wall, family upright piano, and five hot-chocolate mugs across Chapter 1 of From Blueprints to the Stars: The U.S.S. Ad Astra.",
+    "timestamp": "2026-12-18T18:56:59-05:00",
+    "formattedEastern": "Dec 18, 2026, 6:56 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/1986-progress-street-basement-continuity-remaster-for-st",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-03-basement-rejected-redtag-1986.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-studio/studio-04c-leaving-atmosphere-starfield-deck.jpg",
-        "alt": "The Stardust Engine performing aboard the U.S.S. Ad Astra diamond-plate performance deck with Ryan O'Connell secured by four-point floor tie-downs and a front-buckled five-point flight harness before a glowing deep-space nebula viewport",
-        "caption": "Chapter 4 of From Blueprints to the Stars: Leaving Earth's atmosphere aboard U.S.S. Ad Astra with locked four-point floor tie-downs and front-buckled five-point flight harness.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-03-basement-rejected-redtag-1986.jpg",
+        "alt": "Standing shoulder-to-shoulder around the 1986 Progress Street basement oak table beside the full-height open-riser wooden stairs and fieldstone wall, Evan, Tyler, Ryan, Cassidy, and Holly draft spacecraft geometry beside a one-dollar partnership agreement and five mugs of hot chocolate.",
+        "caption": "Chapter 1, Page 5 — The one-dollar family partnership agreement beside five mugs of hot chocolate and the open wooden stairs up to Aunt Martha's kitchen.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/e002-c006-p001-singing-lava-tube-and-cove.jpg",
-        "alt": "Looking out the quartz-crystal portal of Caelum-IV's Cathedral Lava Tube onto steaming turquoise geothermal pools beneath ringed Vespera as Holly tests the water from dry basalt rock beside Ryan, Cassidy, Evan, and Tyler",
-        "caption": "Trust Nothing, Test Everything on Caelum-IV: Testing the warm obsidian geothermal pools from dry basalt rock beneath Vespera's rings.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-04-basement-fullband-blueprint-jam-1986.jpg",
+        "alt": "Live 1986 Progress Street basement tape session beside the open wooden stairs and fieldstone wall showing Ryan on cherry-sunburst guitar, Tyler on drums, Evan on bass, Cassidy singing at her wood-cheeked synthesizer, and Holly at the four-track open-reel deck.",
+        "caption": "Chapter 1, Page 6 — Full-volume 1986 basement tape session in Aunt Martha's farmhouse studio.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-19-touchdown-mother-grove-starport.jpg",
-        "alt": "The Stardust Engine striking a triumphant final chord on the North End-Stage of U.S.S. Aethelgard beneath open crystal dome petals hovering over Caelum-IV's Planetary Nature Preserve",
-        "caption": "Chapter 5 finale aboard U.S.S. Aethelgard: Sixty-five thousand passengers remain safely aboard beneath open crystal dome petals over Caelum-IV's Planetary Nature Preserve.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-brothers-keeper-35mm/bk90-07-unbolted-armrest-acoustic-piano-duet.jpg",
-        "alt": "Warm 1991 35mm film photograph of Cassidy playing Aunt Martha's walnut upright piano beside Ryan playing acoustic guitar in his manual wheelchair with the right armrest unbolted inside the Progress Street NE living room",
-        "caption": "Brother's Keeper (1990s 35mm Film Edition): Cassidy at Aunt Martha's family upright piano beside Ryan in the Progress Street NE living room.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-02-basement-breadboard-model-1986.jpg",
+        "alt": "Against the reverse-angle wood-paneled workbench wall of the 1986 Progress Street basement, Ryan probes a copper-coil test core wired to Cassidy's synthesizer while Evan, Tyler, and Holly watch a green sine-wave trace lock on the oscilloscope beside the brushed-aluminum X-1 Stardust scale model.",
+        "caption": "Chapter 1, Page 3 — Reverse camera angle facing the opposite wood-paneled workbench wall.",
         "width": 1344,
         "height": 756
       }
