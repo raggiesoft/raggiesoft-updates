@@ -1,37 +1,30 @@
 {
-  "totalUpdates": 144,
+  "totalUpdates": 145,
   "perPage": 10,
   "totalPages": 15,
   "latest": {
-    "number": 144,
-    "slug": "new-scene-illustrations-across-the-stardust-engine-escap",
-    "title": "New Scene Illustrations Across The Stardust Engine & Escape Velocity: Ad Astra",
-    "summary": "Added thirty-one clean widescreen scene illustrations across fourteen chapters of The Stardust Engine and Escape Velocity: Ad Astra in the Book Reader.",
-    "timestamp": "2026-12-18T19:17:00-05:00",
-    "formattedEastern": "Dec 18, 2026, 7:17 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/new-scene-illustrations-across-the-stardust-engine-escap",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg",
+    "number": 145,
+    "slug": "the-planetarium-doors-are-open",
+    "title": "The Planetarium Doors Are Open",
+    "summary": "The Engine Room Records Planetarium is open. Take a seat under the copper dome for The Stardust Engine's Twin Moons double feature, with lyrics overhead, a real moon report for Blacksburg, and a gentle comfort mode.",
+    "timestamp": "2026-12-18T20:32:58-05:00",
+    "formattedEastern": "Dec 18, 2026, 8:32 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/the-planetarium-doors-are-open",
+    "image": "https://assets.raggiesoft.com/raggiesoft-planetarium/images/fortress-exterior-twilight.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg",
-        "alt": "At crisp autumn twilight on Industrial Park Road in Blacksburg, guests in maroon CPI hoodies and a visitor in a manual wheelchair arrive outside the copper-domed Engine Room Records Planetarium atop The Fortress.",
-        "caption": "The Stardust Engine, Book 4 — Premiere night outside the copper-domed Engine Room Records Planetarium on Industrial Park Road.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-planetarium/images/fortress-exterior-twilight.jpg",
+        "alt": "The Engine Room Records building at dusk, its copper dome glowing above brick and gray stone, with visitors walking toward the lit planetarium entrance.",
+        "caption": "The copper dome at twilight, just before the house lights go down.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-06-anchors-weight-zero-g-skylight-piano.jpg",
-        "alt": "Inside the U.S.S. Ad Astra's Burmese-teak midship observation lounge at zero gravity beneath ten skylights framing distant sapphire Earth, Ryan and Cassidy float hand in hand above Ryan's deck-anchored manual wheelchair.",
-        "caption": "Escape Velocity: Ad Astra, Book 2 — Floating hand in hand beneath the ten observation skylights in synchronous Moon 1 orbit.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-19-touchdown-mother-grove-starport.jpg",
-        "alt": "Hovering in golden-violet twilight above Caelum-IV's Planetary Nature Preserve, sixty-five thousand fans remain aboard the U.S.S. Aethelgard's crystal stadium bowl overlooking glowing bio-silica fronds beneath ringed Vespera.",
-        "caption": "Escape Velocity: Ad Astra, Epilogue — Sixty-five thousand hometown neighbors gazing out across Caelum-IV's Planetary Nature Preserve aboard the U.S.S. Aethelgard.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/raggiesoft-planetarium/images/dome-penumbra.jpg",
+        "alt": "Inside the dome with the lights down: a ringed planet in eclipse glowing on the ceiling above rows of red seats and a brass star projector.",
+        "caption": "Chapter seven, the Penumbra, as both shows slip behind the planet.",
+        "width": 625,
+        "height": 298
       }
     ]
   }
