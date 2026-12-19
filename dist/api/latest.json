@@ -1,38 +1,16 @@
 {
-  "totalUpdates": 146,
+  "totalUpdates": 147,
   "perPage": 10,
   "totalPages": 15,
   "latest": {
-    "number": 146,
-    "slug": "twin-moons-under-the-story-dome-work-in-progress-screeni",
-    "title": "Twin Moons Under the Story Dome: Work-in-Progress Screenings & Fictional Dome Tour",
-    "summary": "Step inside the fictional Engine Room Records Planetarium and The Listening Room for Work-in-Progress Story Cinema™ screenings of Sanctuary (Zero-G) and Mile Marker 98, complete with animated Dome Theater orbital previews while remaining scenes are built.",
-    "timestamp": "2026-12-18T21:36:32-05:00",
-    "formattedEastern": "Dec 18, 2026, 9:36 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/twin-moons-under-the-story-dome-work-in-progress-screeni",
-    "image": "https://assets.raggiesoft.com/engine-room-records/playlists/planetarium-sanctuary-zero-g/social-preview.jpg",
-    "images": [
-      {
-        "url": "https://assets.raggiesoft.com/engine-room-records/playlists/planetarium-sanctuary-zero-g/social-preview.jpg",
-        "alt": "Story Cinema™ Feature card for Sanctuary (Zero-G) — Planetarium Show 1 by The Stardust Engine",
-        "caption": "Show 1: Sanctuary (Zero-G) — now screening as a 10-chapter Work-in-Progress Story Cinema™ Feature across both the Planetarium Dome and The Listening Room.",
-        "width": 1200,
-        "height": 630
-      },
-      {
-        "url": "https://assets.raggiesoft.com/engine-room-records/playlists/planetarium-mile-marker-98/social-preview.jpg",
-        "alt": "Story Cinema™ Feature card for Mile Marker 98 — Planetarium Show 2 by The Stardust Engine",
-        "caption": "Show 2: Mile Marker 98 — crossing the exact same Chapter 7 Penumbra eclipse shadow on the homeward orbit.",
-        "width": 1200,
-        "height": 630
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-planetarium/images/dome-house-lights-up.jpg",
-        "alt": "Inside the fictional Engine Room Records Planetarium dome theater with warm cove house lights illuminated around the brass star projector and front-row wheelchair spaces",
-        "caption": "Inside the Story Dome: an online tour of the fictional copper-domed theater from the story world of The Stardust Engine.",
-        "width": 625,
-        "height": 273
-      }
-    ]
+    "number": 147,
+    "slug": "a-fourth-chair-saved-on-every-road",
+    "title": "A Fourth Chair Saved on Every Road",
+    "summary": "A Fourth Chair Saved on Every Road",
+    "timestamp": "2026-12-19T09:00:54-05:00",
+    "formattedEastern": "Dec 19, 2026, 9:00 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/a-fourth-chair-saved-on-every-road",
+    "image": null,
+    "images": []
   }
 }
