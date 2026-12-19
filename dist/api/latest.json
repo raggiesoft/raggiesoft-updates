@@ -1,35 +1,35 @@
 {
-  "totalUpdates": 143,
+  "totalUpdates": 144,
   "perPage": 10,
   "totalPages": 15,
   "latest": {
-    "number": 143,
-    "slug": "1986-progress-street-basement-continuity-remaster-for-st",
-    "title": "1986 Progress Street Basement Continuity Remaster for Story Cinema™",
-    "summary": "Matched the 1986 Progress Street basement stairs, wood-paneled workbench wall, family upright piano, and five hot-chocolate mugs across Chapter 1 of From Blueprints to the Stars: The U.S.S. Ad Astra.",
-    "timestamp": "2026-12-18T18:56:59-05:00",
-    "formattedEastern": "Dec 18, 2026, 6:56 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/1986-progress-street-basement-continuity-remaster-for-st",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-03-basement-rejected-redtag-1986.jpg",
+    "number": 144,
+    "slug": "new-scene-illustrations-across-the-stardust-engine-escap",
+    "title": "New Scene Illustrations Across The Stardust Engine & Escape Velocity: Ad Astra",
+    "summary": "Added thirty-one clean widescreen scene illustrations across fourteen chapters of The Stardust Engine and Escape Velocity: Ad Astra in the Book Reader.",
+    "timestamp": "2026-12-18T19:17:00-05:00",
+    "formattedEastern": "Dec 18, 2026, 7:17 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/new-scene-illustrations-across-the-stardust-engine-escap",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-03-basement-rejected-redtag-1986.jpg",
-        "alt": "Standing shoulder-to-shoulder around the 1986 Progress Street basement oak table beside the full-height open-riser wooden stairs and fieldstone wall, Evan, Tyler, Ryan, Cassidy, and Holly draft spacecraft geometry beside a one-dollar partnership agreement and five mugs of hot chocolate.",
-        "caption": "Chapter 1, Page 5 — The one-dollar family partnership agreement beside five mugs of hot chocolate and the open wooden stairs up to Aunt Martha's kitchen.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-01-industrial-park-planetarium-arrival-dusk.jpg",
+        "alt": "At crisp autumn twilight on Industrial Park Road in Blacksburg, guests in maroon CPI hoodies and a visitor in a manual wheelchair arrive outside the copper-domed Engine Room Records Planetarium atop The Fortress.",
+        "caption": "The Stardust Engine, Book 4 — Premiere night outside the copper-domed Engine Room Records Planetarium on Industrial Park Road.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-04-basement-fullband-blueprint-jam-1986.jpg",
-        "alt": "Live 1986 Progress Street basement tape session beside the open wooden stairs and fieldstone wall showing Ryan on cherry-sunburst guitar, Tyler on drums, Evan on bass, Cassidy singing at her wood-cheeked synthesizer, and Holly at the four-track open-reel deck.",
-        "caption": "Chapter 1, Page 6 — Full-volume 1986 basement tape session in Aunt Martha's farmhouse studio.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-06-anchors-weight-zero-g-skylight-piano.jpg",
+        "alt": "Inside the U.S.S. Ad Astra's Burmese-teak midship observation lounge at zero gravity beneath ten skylights framing distant sapphire Earth, Ryan and Cassidy float hand in hand above Ryan's deck-anchored manual wheelchair.",
+        "caption": "Escape Velocity: Ad Astra, Book 2 — Floating hand in hand beneath the ten observation skylights in synchronous Moon 1 orbit.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-x0-blueprints/x0-02-basement-breadboard-model-1986.jpg",
-        "alt": "Against the reverse-angle wood-paneled workbench wall of the 1986 Progress Street basement, Ryan probes a copper-coil test core wired to Cassidy's synthesizer while Evan, Tyler, and Holly watch a green sine-wave trace lock on the oscilloscope beside the brushed-aluminum X-1 Stardust scale model.",
-        "caption": "Chapter 1, Page 3 — Reverse camera angle facing the opposite wood-paneled workbench wall.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-crucible-live/live-19-touchdown-mother-grove-starport.jpg",
+        "alt": "Hovering in golden-violet twilight above Caelum-IV's Planetary Nature Preserve, sixty-five thousand fans remain aboard the U.S.S. Aethelgard's crystal stadium bowl overlooking glowing bio-silica fronds beneath ringed Vespera.",
+        "caption": "Escape Velocity: Ad Astra, Epilogue — Sixty-five thousand hometown neighbors gazing out across Caelum-IV's Planetary Nature Preserve aboard the U.S.S. Aethelgard.",
         "width": 1344,
         "height": 756
       }
