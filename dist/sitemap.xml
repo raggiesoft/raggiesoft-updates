@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://updates.raggiesoft.com/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/2</loc>
@@ -61,12 +61,16 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
+    <loc>https://updates.raggiesoft.com/page/16</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
     <loc>https://updates.raggiesoft.com/about</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/archive</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch</loc>
@@ -667,5 +671,9 @@
   <url>
     <loc>https://updates.raggiesoft.com/entry/expanded-twin-moons-story-cinema-chapters-across-both-fi</loc>
     <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://updates.raggiesoft.com/entry/completing-the-full-seventy-eight-plate-twin-moons-story</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>

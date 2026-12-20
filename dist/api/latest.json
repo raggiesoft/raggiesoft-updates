@@ -1,42 +1,42 @@
 {
-  "totalUpdates": 150,
+  "totalUpdates": 151,
   "perPage": 10,
-  "totalPages": 15,
+  "totalPages": 16,
   "latest": {
-    "number": 150,
-    "slug": "expanded-twin-moons-story-cinema-chapters-across-both-fi",
-    "title": "Expanded Twin Moons Story Cinema™ Chapters Across Both Fictional Planetarium Dome Shows",
-    "summary": "Expanded every song across Show 1: Sanctuary (Zero-G) and Show 2: Mile Marker 98 into rich multi-plate Story Cinema™ chapters in The Listening Room and our online fictional Engine Room Records Planetarium dome theater.",
-    "timestamp": "2026-12-19T22:50:44-05:00",
-    "formattedEastern": "Dec 19, 2026, 10:50 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/expanded-twin-moons-story-cinema-chapters-across-both-fi",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-41-goldilocks-zone-habitable-gold-ring-orbit.jpg",
+    "number": 151,
+    "slug": "completing-the-full-seventy-eight-plate-twin-moons-story",
+    "title": "Completing the Full Seventy-Eight-Plate Twin Moons Story Cinema™ Planetarium Double Feature",
+    "summary": "Added the final post-midnight Mile Marker 98 Story Cinema™ plates—Ryan's emerald telemetry reflection, the Star City window vigil over both docked vessels, and the crew-built seated panoramic viewport—completing all seventy-eight widescreen plates across Show 1 and Show 2.",
+    "timestamp": "2026-12-20T01:05:11-05:00",
+    "formattedEastern": "Dec 20, 2026, 1:05 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/completing-the-full-seventy-eight-plate-twin-moons-story",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-32-mayday-emerald-coordinates-ryan-face.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-41-goldilocks-zone-habitable-gold-ring-orbit.jpg",
-        "alt": "Inside the fictional circular Engine Room Records Planetarium dome theater as front-row wheelchair patrons and guests watch concentric habitable-zone rings and ringed Vespera projected overhead",
-        "caption": "Show 1: Sanctuary (Zero-G) maps the golden-emerald habitable ring overhead inside our fictional online dome theater.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-32-mayday-emerald-coordinates-ryan-face.jpg",
+        "alt": "Tight close-up of Ryan O'Connell inside the frost-rimmed Survey Pod 02 cockpit lifting his corded radio mic as bright emerald-green telemetry light and a sine-wave pulse reflect across his rectangular glasses",
+        "caption": "Mayday: The Intercept — Cassidy's incoming emerald coordinate stream reflects across Ryan's glasses in the freezing pod.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-35-sanctuary-zero-g-five-family-skylight-float.jpg",
-        "alt": "All five cousins floating weightlessly hand in hand beneath ringed Vespera inside U.S.S. Ad Astra's warm teak skylight lounge",
-        "caption": "Weightless five-cousin harmony aboard U.S.S. Ad Astra during the title finale of Show 1: Sanctuary (Zero-G).",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-33-anchors-hold-two-hulls-docked-ward-window.jpg",
+        "alt": "Nighttime window vigil inside Star City: Orbital Ward showing Cassidy resting one palm against the curved glass while holding Ryan's hand in his manual wheelchair as U.S.S. Ad Astra and salvaged Survey Pod 02 rest moored side by side outside",
+        "caption": "The Anchor's Hold — Cassidy and Ryan watch both U.S.S. Ad Astra and salvaged Survey Pod 02 moored safely side by side outside Star City: Orbital Ward.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-31-impact-buoy98-silent-aftermath-outro.jpg",
-        "alt": "Weathered cylindrical orbital navigation buoy 98 with its glowing emerald beacon dome in the foreground while powerless Survey Pod 02 drifts quietly toward ringed Vespera",
-        "caption": "Orbital navigation buoy 98 stands silent watch across the ice ring during Show 2: Mile Marker 98.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-34-artificial-gravity-lowered-seated-viewport.jpg",
+        "alt": "Warm teak observation alcove aboard U.S.S. Ad Astra showing Ryan smiling in his manual wheelchair beside a custom knee-height panoramic viewport overlooking golden cosmic dust and ringed Vespera alongside Cassidy, Holly, Evan, and Tyler",
+        "caption": "Artificial Gravity — Evan, Tyler, Holly, and Cassidy unveil a custom seated-height panoramic viewport aboard U.S.S. Ad Astra so cosmic dust streams past at Ryan's eye level.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-30-touchdown-porch-ramp-dusk-homecoming.jpg",
-        "alt": "Dusk outside Aunt Martha's white clapboard farmhouse as Ryan rolls up the wooden front-porch ramp with Cassidy holding his rear push-handles while U.S.S. Ad Astra rests in the rear meadow under two pale moons",
-        "caption": "Rolling home up Aunt Martha's front-porch ramp under two pale evening moons at the close of Show 2: Mile Marker 98.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-37-anchors-weight-zero-g-piano-patch-cables-solo.jpg",
+        "alt": "Weightless close-medium detail inside U.S.S. Ad Astra's teak skylight lounge showing Cassidy's hands on her upright piano beneath her wood-cheeked analog synthesizer as colorful patch cables and a small antique brass anchor charm float in zero gravity",
+        "caption": "The Anchor's Weight — Colorful patch cables and a small brass anchor charm drift weightlessly above Cassidy's keys during Show 1: Sanctuary (Zero-G).",
         "width": 1344,
         "height": 756
       }
