@@ -1,35 +1,35 @@
 {
-  "totalUpdates": 156,
+  "totalUpdates": 157,
   "perPage": 10,
   "totalPages": 16,
   "latest": {
-    "number": 156,
-    "slug": "live-in-chicago-dual-story-cinema-features-the-1989-conc",
-    "title": "Live in Chicago Dual Story Cinema™ Features: The 1989 Concert Truth & The 1990 Airbrushed Cut",
-    "summary": "Premiere of both seven-chapter Live in Chicago Story Cinema™ features in The Listening Room—pairing the real October 14, 1989 opening-act concert and Holly's backstage reconstructions against Apex Records' airbrushed 1990 pastel-heart fantasy, plus new chapter illustrations in Book Reader.",
-    "timestamp": "2026-12-20T09:12:45-05:00",
-    "formattedEastern": "Dec 20, 2026, 9:12 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/live-in-chicago-dual-story-cinema-features-the-1989-conc",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12-track6-spine-to-spine-closeup-solo.jpg",
+    "number": 157,
+    "slug": "live-in-chicago-expanded-across-eighty-two-story-cinema",
+    "title": "Live in Chicago Expanded Across Eighty-Two Story Cinema Scenes",
+    "summary": "Expanded both seven-chapter Story Cinema editions of The Stardust Engine's Live in Chicago across eighty-two full-song visual cuts—pairing forty-five archival 1989 concert and backstage scenes with Apex Records' thirty-seven airbrushed 1990 promotional illustrations—plus a new autumn 1990 chapter part in The Book Reader.",
+    "timestamp": "2026-12-20T17:22:39-05:00",
+    "formattedEastern": "Dec 20, 2026, 5:22 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/live-in-chicago-expanded-across-eighty-two-story-cinema",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s01-empty-center-mic-coiled-cable-to-cassidy.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12-track6-spine-to-spine-closeup-solo.jpg",
-        "alt": "Ryan O'Connell on cherry-sunburst electric guitar standing pressed firmly back-to-back against his sister Cassidy O'Connell behind her two-tier synthesizer under warm amber and cobalt concert spotlights.",
-        "caption": "Show 1 (The True Concert — October 14, 1989): Ryan pivots flush against Cassidy's spine during the guitar solo of My Anchor Holds to keep his sister upright through the rest of the thirty-minute opening slot.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s01-empty-center-mic-coiled-cable-to-cassidy.jpg",
+        "alt": "On the bare unpainted plywood opening-act stage in Chicago on October 14, 1989, Ryan O'Connell's center microphone stand sits unattended in the spotlight while his twenty-foot coiled guitar cable stretches taut across the wood to Cassidy's keyboard stand where Ryan stands right beside his sister.",
+        "caption": "Show 1 (1989 True Concert): Ryan abandoning his center microphone stand for the rest of the night, stretching twenty feet of coiled guitar cable across bare plywood to stay within arm's reach of Cassidy.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-13-dressing-room-3-collapse-and-sentries.jpg",
-        "alt": "Inside dimly lit Dressing Room 3 under a single warm amber lamp, Cassidy sobs in Ryan's arms beneath his wool coat while Ryan tears up, Holly holds them both tight, and twins Evan and Tyler stand sentry before the bolted number 3 door.",
-        "caption": "Holly's Engine Room Records Archival Reconstruction: behind the bolted steel door of Dressing Room 3 after the final chord, Cassidy lets twenty minutes of pent-up terror pour out in Ryan's arms while Holly holds them close and Evan and Tyler stand guard.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s03b-holly-stage-left-watching-ryan-anchor.jpg",
+        "alt": "Just inside the dark Stage-Left black velour curtain beside the glowing monitor desk, twenty-year-old Holly O'Connell hugs her yellow legal pad and watches Ryan sing right beside Cassidy's keyboard before thousands of golden lighter flames across the filling arena.",
+        "caption": "Show 1 (1989 True Concert): After sprinting backstage to dim Dressing Room 3, twenty-year-old Holly watches quietly from the Stage-Left curtain edge as thousands of lighter flames rise across the filling bowl.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-chicago-apex/chi90-apex-02-track1-wide-neon-heart-dream-stage.jpg",
-        "alt": "Hand-airbrushed 1990 pastel-pink and electric-cyan concert illustration of Cassidy in glam makeup, hoop earrings, round glasses, and acid-wash denim beside Ryan in a pastel color-block windbreaker under three giant glowing neon hearts while the drummer and bassist remain dark rear silhouettes.",
-        "caption": "Show 2 (The 1990 Apex Records Airbrushed Promo Cut): the sugary pastel-pink and electric-cyan corporate fantasy Los Angeles painted over the master tape, preserved in the historical archive with Holly's disclaimer stamp.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-chicago-apex/chi90-t3-s02-painted-chicago-skyline-sunset-backdrop.jpg",
+        "alt": "Hand-airbrushed 1990 pastel-pink and electric-cyan promotional concert illustration showing Cassidy and Ryan in their eyeglasses performing atop lit acrylic floor squares in front of a painted neon Chicago skyline backdrop and three glowing neon hearts.",
+        "caption": "Show 2 (1990 Apex Promo Cut): Creative Services' over-the-top pastel airbrush fantasy—complete with painted neon Chicago skylines, dual-circuit neon hearts, and the twins banished to rear dry-ice silhouettes.",
         "width": 1344,
         "height": 756
       }
