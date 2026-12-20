@@ -1,42 +1,42 @@
 {
-  "totalUpdates": 153,
+  "totalUpdates": 154,
   "perPage": 10,
   "totalPages": 16,
   "latest": {
-    "number": 153,
-    "slug": "solo-survey-pod-02-wreckage-family-spine-board-rescue-ac",
-    "title": "Solo Survey Pod 02 Wreckage & Family Spine-Board Rescue Across Mile Marker 98",
-    "summary": "Remastered Chapters 1 through 4 of Show 2: Mile Marker 98 so Ryan flies Survey Pod 02 completely solo, is pinned behind the buckled helm beam in the debris collision, and is extricated onto a flat rigid medevac spine board by Cassidy, Holly, Evan, and Tyler en route to Star City: Orbital Ward.",
-    "timestamp": "2026-12-20T06:50:11-05:00",
-    "formattedEastern": "Dec 20, 2026, 6:50 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/solo-survey-pod-02-wreckage-family-spine-board-rescue-ac",
+    "number": 154,
+    "slug": "orbital-search-rescue-medevac-and-full-star-city-orbital",
+    "title": "Orbital Search & Rescue Medevac and Full Star City: Orbital Ward Rehabilitation Arc in Mile Marker 98",
+    "summary": "Updated Chapters 4 and 5 of Show 2: Mile Marker 98 so an armored Orbital Search & Rescue Medevac Cutter and pressurized EVA flight paramedics extricate Ryan while his family stays on his radio line and meets him at Star City: Orbital Ward for his full physical rehabilitation journey.",
+    "timestamp": "2026-12-20T07:11:50-05:00",
+    "formattedEastern": "Dec 20, 2026, 7:11 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/orbital-search-rescue-medevac-and-full-star-city-orbital",
     "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-04-mayday-cyan-bow-ring-rescue.jpg",
     "images": [
       {
         "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-04-mayday-cyan-bow-ring-rescue.jpg",
-        "alt": "Inside the buckled, frost-rimmed wreckage of Survey Pod 02 showing solo Ryan O'Connell pinned across the lap and waist by a twisted dark-steel console beam while holding a corded radio mic beside a glowing emerald radar scope as U.S.S. Ad Astra arrives head-on outside",
-        "caption": "Mayday: The Intercept — Pinned solo behind the buckled helm beam inside Survey Pod 02, Ryan calls across the ice belt as U.S.S. Ad Astra arrives head-on with the family aboard.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-32-mayday-emerald-coordinates-ryan-face.jpg",
-        "alt": "Close-up of solo Ryan O'Connell pinned behind the buckled dark-steel helm beam inside the frost-rimmed Survey Pod 02 cockpit as Cassidy's emerald coordinate pulse reflects in his glasses",
-        "caption": "Mayday: The Intercept — Cassidy's incoming emerald telemetry flickers across Ryan's glasses inside the freezing pod wreckage.",
+        "alt": "Inside the buckled wreckage of Survey Pod 02 showing solo Ryan pinned behind the helm beam holding his radio mic as an armored white-and-orange Orbital Search & Rescue Medevac Cutter arrives head-on with searchlights and emergency strobes",
+        "caption": "Mayday: The Intercept — Hearing his family and Emergency Rescue over the radio, Ryan watches the armored Orbital Medevac Cutter arrive head-on.",
         "width": 1344,
         "height": 756
       },
       {
         "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-14-mayday-boarding-tube-family-rescue.jpg",
-        "alt": "Circular airlock rescue between pried-open Survey Pod 02 with a yellow hydraulic rescue spreader and warm U.S.S. Ad Astra as twin cousins Evan and Tyler carry Ryan immobilized flat on a rigid orbital medevac spine board under Aunt Martha's patchwork quilt while Cassidy holds his hand and Holly guides clearance",
-        "caption": "Mayday: The Intercept — Having pried back the buckled console beam, Evan and Tyler carry Ryan flat on a rigid medevac spine board under Aunt Martha's quilt as Cassidy and Holly rush him toward Star City: Orbital Ward.",
+        "alt": "Three pressurized EVA flight paramedics in white-and-orange trauma suits carrying Ryan immobilized flat on a rigid spine board with emergency oxygen and a live radio headset from Survey Pod 02 into the Orbital Medevac Cutter",
+        "caption": "Mayday: The Intercept — Pressurized EVA flight paramedics carry Ryan on a rigid trauma spine board with oxygen while his headset keeps Cassidy's voice in his ears.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-01-roche-limit-tidal-shear-cockpit.jpg",
-        "alt": "Inside the Survey Pod 02 cockpit with the co-pilot seat empty as solo pilot Ryan O'Connell braces at the throttles before fracturing Moon 2 and ringed Vespera",
-        "caption": "Moon 2 (Roche Limit) — Ryan pilots Survey Pod 02 solo away from U.S.S. Ad Astra before the debris-field strike.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-05b-star-city-orbital-ward-protocol-t10.jpg",
+        "alt": "Inside Star City: Orbital Ward showing Ryan propped in his white diagnostic hospital bed wearing a thoracic recovery brace while Cassidy holds his hand beside her sleeper-sofa alongside Holly, Evan, and Tyler",
+        "caption": "Star City: Orbital Ward — Meeting Ryan at the orbital hospital, the family gathers around his diagnostic bed beside Cassidy's sleeper-sofa.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-37-orbital-ward-slide-board-transfer-training.jpg",
+        "alt": "Inside Star City: Orbital Ward's curved spinal rehabilitation gym overlooking a glowing blue planet as Ryan transfers across a wooden slide-board from the blue therapy mat into his wheelchair with Cassidy bracing the frame, Evan and Tyler spotting, and Holly logging notes",
+        "caption": "Star City: Orbital Ward — Mirroring Brother's Keeper in high orbit, Ryan works across a wooden transfer slide-board with Cassidy, Evan, Tyler, and Holly.",
         "width": 1344,
         "height": 756
       }
