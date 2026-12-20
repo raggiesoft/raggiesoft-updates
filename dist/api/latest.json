@@ -1,28 +1,35 @@
 {
-  "totalUpdates": 155,
+  "totalUpdates": 156,
   "perPage": 10,
   "totalPages": 16,
   "latest": {
-    "number": 155,
-    "slug": "transmitted-from-star-city-orbital-ward-homecoming-porch",
-    "title": "Transmitted From Star City: Orbital Ward — Homecoming Porch Ramp Lore & Title Polish",
-    "summary": "Standardized Star City: Orbital Ward across the entire library, discography, and online planetarium dome, and woven in the eleven-week transmission back to Blacksburg that had Aunt Martha's wooden front-porch ramp ready and waiting at touchdown.",
-    "timestamp": "2026-12-20T07:34:49-05:00",
-    "formattedEastern": "Dec 20, 2026, 7:34 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/transmitted-from-star-city-orbital-ward-homecoming-porch",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-30-touchdown-porch-ramp-dusk-homecoming.jpg",
+    "number": 156,
+    "slug": "live-in-chicago-dual-story-cinema-features-the-1989-conc",
+    "title": "Live in Chicago Dual Story Cinema™ Features: The 1989 Concert Truth & The 1990 Airbrushed Cut",
+    "summary": "Premiere of both seven-chapter Live in Chicago Story Cinema™ features in The Listening Room—pairing the real October 14, 1989 opening-act concert and Holly's backstage reconstructions against Apex Records' airbrushed 1990 pastel-heart fantasy, plus new chapter illustrations in Book Reader.",
+    "timestamp": "2026-12-20T09:12:45-05:00",
+    "formattedEastern": "Dec 20, 2026, 9:12 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/live-in-chicago-dual-story-cinema-features-the-1989-conc",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12-track6-spine-to-spine-closeup-solo.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-30-touchdown-porch-ramp-dusk-homecoming.jpg",
-        "alt": "Dusk outside Aunt Martha's white clapboard farmhouse on Progress Street NE as Ryan rolls up the newly built wooden front-porch ramp with Cassidy at his rear push-handles while U.S.S. Ad Astra rests in the rear meadow",
-        "caption": "Twin Moons: Touchdown — Built at home from blueprints transmitted ahead during Ryan's stay at Star City: Orbital Ward, the new wooden ramp welcomes him up toward the glowing front porch.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-12-track6-spine-to-spine-closeup-solo.jpg",
+        "alt": "Ryan O'Connell on cherry-sunburst electric guitar standing pressed firmly back-to-back against his sister Cassidy O'Connell behind her two-tier synthesizer under warm amber and cobalt concert spotlights.",
+        "caption": "Show 1 (The True Concert — October 14, 1989): Ryan pivots flush against Cassidy's spine during the guitar solo of My Anchor Holds to keep his sister upright through the rest of the thirty-minute opening slot.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-10-twin-moons-touchdown-sunset-homecoming.jpg",
-        "alt": "Golden-hour sunset in the meadow behind Aunt Martha's Progress Street NE farmhouse with its newly built wooden porch ramp as Ryan rolls off U.S.S. Ad Astra onto home soil with Cassidy, Holly, Evan, and Tyler",
-        "caption": "Twin Moons: Touchdown — Wheels down on solid Virginia ground behind Progress Street NE after eleven weeks of orbital recovery.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-13-dressing-room-3-collapse-and-sentries.jpg",
+        "alt": "Inside dimly lit Dressing Room 3 under a single warm amber lamp, Cassidy sobs in Ryan's arms beneath his wool coat while Ryan tears up, Holly holds them both tight, and twins Evan and Tyler stand sentry before the bolted number 3 door.",
+        "caption": "Holly's Engine Room Records Archival Reconstruction: behind the bolted steel door of Dressing Room 3 after the final chord, Cassidy lets twenty minutes of pent-up terror pour out in Ryan's arms while Holly holds them close and Evan and Tyler stand guard.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-chicago-apex/chi90-apex-02-track1-wide-neon-heart-dream-stage.jpg",
+        "alt": "Hand-airbrushed 1990 pastel-pink and electric-cyan concert illustration of Cassidy in glam makeup, hoop earrings, round glasses, and acid-wash denim beside Ryan in a pastel color-block windbreaker under three giant glowing neon hearts while the drummer and bassist remain dark rear silhouettes.",
+        "caption": "Show 2 (The 1990 Apex Records Airbrushed Promo Cut): the sugary pastel-pink and electric-cyan corporate fantasy Los Angeles painted over the master tape, preserved in the historical archive with Holly's disclaimer stamp.",
         "width": 1344,
         "height": 756
       }
