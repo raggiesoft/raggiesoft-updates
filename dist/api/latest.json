@@ -1,37 +1,44 @@
 {
-  "totalUpdates": 148,
+  "totalUpdates": 149,
   "perPage": 10,
   "totalPages": 15,
   "latest": {
-    "number": 148,
-    "slug": "beyond-words-four-keys-from-day-one-stanstead-wedding-pa",
-    "title": "Beyond Words — Four Keys From Day One & Stanstead Wedding Party",
-    "summary": "Welcomed Sarah Jenkins into the three-bedroom household from day one alongside Megan, Alex, and Chloé across every Story Crossroads route, updated the October 2010 Stanstead wedding party, and added seventeen new and remastered live-action photographs.",
-    "timestamp": "2026-12-19T20:54:57-05:00",
-    "formattedEastern": "Dec 19, 2026, 8:54 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/beyond-words-four-keys-from-day-one-stanstead-wedding-pa",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_grooms_suite_megan_sarah_helping_alex.jpg",
+    "number": 149,
+    "slug": "the-twin-moons-double-feature-younger-sister-holly-in-st",
+    "title": "The Twin Moons Double Feature & Younger-Sister Holly in Starfield Calibration",
+    "summary": "Completed all twenty chapters of The Stardust Engine's online Engine Room Records Planetarium Story Cinema™ double feature — Sanctuary (Zero-G) and Mile Marker 98 — and refreshed four Starfield Calibration scenes so Holly O'Connell shines as the band's youngest sister.",
+    "timestamp": "2026-12-19T21:44:28-05:00",
+    "formattedEastern": "Dec 19, 2026, 9:44 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/the-twin-moons-double-feature-younger-sister-holly-in-st",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-15-perimeter-theater-company-choir-dome.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_grooms_suite_megan_sarah_helping_alex.jpg",
-        "alt": "Inside the sunlit groom's suite at Le Manoir Massawippi on October 8, 2010, twenty-eight-year-old Best Woman Megan Carter in emerald green straightens twenty-five-year-old groom Alex Miller's black silk bow tie while twenty-eight-year-old Groomswoman Sarah Jenkins in deep sapphire pins a white rose boutonnière to his charcoal tuxedo lapel alongside his proud father James.",
-        "caption": "Wedding morning in Stanstead — Best Woman Megan Carter and Groomswoman Sarah Jenkins helping Alex get ready together in the groom's suite before walking him down the lakeside terrace aisle.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-15-perimeter-theater-company-choir-dome.jpg",
+        "alt": "Inside the circular Engine Room Records Planetarium dome theater as a thirty-two-voice theater-company choir sings in two illuminated semicircular tiers along the walnut perimeter risers beneath a sweeping Twin Moons galaxy projection.",
+        "caption": "Show 1 Finale (Sanctuary: Zero G) — Thirty-two theater-company voices rise along the walnut perimeter gallery just before Cassidy intercepts Ryan's distant call from Moon 2.",
+        "width": 1344,
+        "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2006_delivery_day_first_standing_hug.jpg",
-        "alt": "Inside their sunlit Virginia Beach apartment in October 2005 with blue, green, yellow, and teal ceramic mugs lined along the kitchen counter, twenty-year-old Alex Miller stands securely supported in his Quantum Glide standing wheelchair sharing his first eye-to-eye hug with Chloé Miller while housemates Megan Carter and Sarah Jenkins beam side by side through happy tears.",
-        "caption": "Four brass keys, four desks, and four signature ceramic mugs from day one — blue, green, yellow, and Sarah's Vancouver Cascades teal on Delivery Day.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-06-anchors-hold-sleeper-sofa-embrace.jpg",
+        "alt": "Nighttime inside the curved Star City Orbital Ward recovery suite beside Cassidy's cream three-cushion sleeper-sofa with her white pillow placed closest to Ryan under Aunt Martha's patchwork quilt, showing Cassidy wrapping both arms around Ryan in his manual wheelchair.",
+        "caption": "Show 2 (The Anchor's Hold) — Rising from her bedside sleeper-sofa where her pillow rests right beside Ryan under Aunt Martha's patchwork quilt, Cassidy holds her brother steady under starlight.",
+        "width": 1344,
+        "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/alex-chloe/2010_stanstead_terrace_standing_vows_ceremony.jpg",
-        "alt": "Beneath a white floral arch on the flagstone lakeside terrace of Le Manoir Massawippi overlooking vibrant autumn hills across Lake Massawippi, twenty-five-year-old Alex Miller stands supported eye-to-eye with bride Chloé Miller while Best Woman Megan Carter in emerald green and Groomswoman Sarah Jenkins in deep sapphire stand on Alex's side and cousin Maid of Honour Isabelle Leclerc in autumn burgundy holds Chloé's bouquet on Chloé's side.",
-        "caption": "Eye-to-eye bilingual vows above Lake Massawippi, flanked by Best Woman Megan and Groomswoman Sarah on Alex's side and Maid of Honour Isabelle Leclerc on Chloé's side.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-10-twin-moons-touchdown-sunset-homecoming.jpg",
+        "alt": "Golden-hour Appalachian sunset in the meadow behind Aunt Martha's white clapboard farmhouse on Progress Street NE beneath two luminous pale moons, showing U.S.S. Ad Astra landed with her boarding ramp lowered as Ryan propels his wheelchair forward with Cassidy holding his rear push-handles alongside Holly, Evan, and Tyler.",
+        "caption": "Show 2 Finale (Twin Moons: Touchdown) — Touching down behind Aunt Martha's Progress Street NE farmhouse under a twin-moon Blue Ridge sunset before the Planetarium Narrator raises the warm house lights.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-2011-starfield-calibration/sc11-02-03-spectrum-consoles-five-family-callback.jpg",
+        "alt": "Inside U.S.S. Ad Astra's curved rainbow spectrograph and open-reel tape bay, Ryan sings and plays sunburst acoustic guitar in his wheelchair with Cassidy resting her hands on his shoulders, strawberry-blonde twins Evan and Tyler on bass and drums, and youngest sister Holly smiling at the mixing desk with her clipboard.",
+        "caption": "Starfield Calibration Remaster — Youngest sister Holly O'Connell running the family mix with her tied-back ponytail and clipboard alongside Ryan, Cassidy, Evan, and Tyler.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
