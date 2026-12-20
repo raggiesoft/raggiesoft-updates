@@ -1,35 +1,42 @@
 {
-  "totalUpdates": 157,
+  "totalUpdates": 158,
   "perPage": 10,
   "totalPages": 16,
   "latest": {
-    "number": 157,
-    "slug": "live-in-chicago-expanded-across-eighty-two-story-cinema",
-    "title": "Live in Chicago Expanded Across Eighty-Two Story Cinema Scenes",
-    "summary": "Expanded both seven-chapter Story Cinema editions of The Stardust Engine's Live in Chicago across eighty-two full-song visual cuts—pairing forty-five archival 1989 concert and backstage scenes with Apex Records' thirty-seven airbrushed 1990 promotional illustrations—plus a new autumn 1990 chapter part in The Book Reader.",
-    "timestamp": "2026-12-20T17:22:39-05:00",
-    "formattedEastern": "Dec 20, 2026, 5:22 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/live-in-chicago-expanded-across-eighty-two-story-cinema",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s01-empty-center-mic-coiled-cable-to-cassidy.jpg",
+    "number": 158,
+    "slug": "the-afternoon-before-chicago-new-story-cinema-for-neon-h",
+    "title": "The Afternoon Before Chicago: New Story Cinema™ for Neon Hearts & Expanded Live in Chicago Canon",
+    "summary": "Added an eight-scene Story Cinema™ presentation for \"If You Walked Away\" on 1989's Neon Hearts depicting the October 14, 1989 daytime Chicago camera shoot that rewired an ordinary breakup ballad into real onstage terror hours before Live in Chicago.",
+    "timestamp": "2026-12-20T17:59:09-05:00",
+    "formattedEastern": "Dec 20, 2026, 5:59 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/the-afternoon-before-chicago-new-story-cinema-for-neon-h",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-01-chicago-afternoon-clapperboard-innocent-start.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s01-empty-center-mic-coiled-cable-to-cassidy.jpg",
-        "alt": "On the bare unpainted plywood opening-act stage in Chicago on October 14, 1989, Ryan O'Connell's center microphone stand sits unattended in the spotlight while his twenty-foot coiled guitar cable stretches taut across the wood to Cassidy's keyboard stand where Ryan stands right beside his sister.",
-        "caption": "Show 1 (1989 True Concert): Ryan abandoning his center microphone stand for the rest of the night, stretching twenty feet of coiled guitar cable across bare plywood to stay within arm's reach of Cassidy.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-01-chicago-afternoon-clapperboard-innocent-start.jpg",
+        "alt": "October 14, 1989 at 1:30 PM inside a blacked-out Chicago brick loft showing a camera assistant holding a Take 1 clapperboard while Cassidy behind her synthesizer and Ryan beside his guitar stand smile calmly in their glasses.",
+        "caption": "1:30 PM in Chicago: Take 1 begins before the record label director steps between Cassidy and Ryan to re-block the song.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s03b-holly-stage-left-watching-ryan-anchor.jpg",
-        "alt": "Just inside the dark Stage-Left black velour curtain beside the glowing monitor desk, twenty-year-old Holly O'Connell hugs her yellow legal pad and watches Ryan sing right beside Cassidy's keyboard before thousands of golden lighter flames across the filling arena.",
-        "caption": "Show 1 (1989 True Concert): After sprinting backstage to dim Dressing Room 3, twenty-year-old Holly watches quietly from the Stage-Left curtain edge as thousands of lighter flames rise across the filling bowl.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-06-holly-twins-sidelined-behind-crt-monitor.jpg",
+        "alt": "Behind the playback monitor in the dark brick loft shadows, twenty-year-old Holly writes on her yellow legal pad beside identical strawberry-blonde twins Evan and Tyler glaring at Arthur Pembrook.",
+        "caption": "Sidelined behind the playback monitor so the label can market a fake romantic duo, Holly logs every detail on her yellow legal pad beside Evan and Tyler.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1990-chicago-apex/chi90-t3-s02-painted-chicago-skyline-sunset-backdrop.jpg",
-        "alt": "Hand-airbrushed 1990 pastel-pink and electric-cyan promotional concert illustration showing Cassidy and Ryan in their eyeglasses performing atop lit acrylic floor squares in front of a painted neon Chicago skyline backdrop and three glowing neon hearts.",
-        "caption": "Show 2 (1990 Apex Promo Cut): Creative Services' over-the-top pastel airbrush fantasy—complete with painted neon Chicago skylines, dual-circuit neon hearts, and the twins banished to rear dry-ice silhouettes.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-07-take-fourteen-exit-door-slam-raw-terror.jpg",
+        "alt": "At 4:45 PM during Take 14 inside the cold steel-blue brick loft, real tears shine behind Cassidy's round glasses at the microphone while Ryan steps out through the open steel exit doorway past his abandoned guitar.",
+        "caption": "Take 14 at 4:45 PM: watching Ryan rehearse walking out the steel exit door turns a routine eighties breakup lyric into literal abandonment fear.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-08-wrap-515pm-setlist-ambush-and-vow.jpg",
+        "alt": "At 5:15 PM wrap in the Chicago loft, Cassidy wipes off pink lip gloss on a road case beneath Ryan's plaid concert flannel while Ryan holds her hand, Holly and twins Evan and Tyler stand behind them, and Arthur Pembrook holds out the revised evening setlist.",
+        "caption": "5:15 PM wrap: Pembrook springs the revised evening setlist adding \"If You Walked Away\" to that night's Live in Chicago recording.",
         "width": 1344,
         "height": 756
       }
