@@ -1,24 +1,16 @@
 {
-  "totalUpdates": 163,
+  "totalUpdates": 164,
   "perPage": 10,
   "totalPages": 17,
   "latest": {
-    "number": 163,
-    "slug": "neon-hearts-breakout-1-hit-eighties-radio-tradition",
-    "title": "Neon Hearts' Breakout #1 Hit & Eighties Radio Tradition",
-    "summary": "Expanded The Stardust Engine novel and The Listening Room liner notes to tell how 'If You Walked Away' went from a routine 1980s Side-A breakup ballad to the breakout #1 hit that rescued Neon Hearts—even as the family retired it from every live stage.",
-    "timestamp": "2026-12-20T20:53:15-05:00",
-    "formattedEastern": "Dec 20, 2026, 8:53 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/neon-hearts-breakout-1-hit-eighties-radio-tradition",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-01-chicago-afternoon-clapperboard-innocent-start.jpg",
-    "images": [
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-neon-hearts-walked-away/nh89-04-01-chicago-afternoon-clapperboard-innocent-start.jpg",
-        "alt": "Cassidy and Ryan O'Connell smiling together behind a 35mm clapperboard on the afternoon Chicago soundstage shoot for 'If You Walked Away' before the director begins separating them across the set.",
-        "caption": "October 14, 1989 afternoon Chicago shoot for 'If You Walked Away'—the Side-A heartbreak ballad that climbed to #1 nationwide and saved Neon Hearts even after the family permanently retired it from live performance.",
-        "width": 1344,
-        "height": 756
-      }
-    ]
+    "number": 164,
+    "slug": "keyboard-arrow-scrolling-full-view-backstage-dossier-car",
+    "title": "Keyboard Arrow Scrolling & Full-View Backstage Dossier Cards",
+    "summary": "Added Up and Down arrow-key scrolling and clean full-height bottom action bars across Backstage bonus dossiers in RaggieSoft Book Reader and album booklets in The Listening Room.",
+    "timestamp": "2026-12-20T22:04:29-05:00",
+    "formattedEastern": "Dec 20, 2026, 10:04 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/keyboard-arrow-scrolling-full-view-backstage-dossier-car",
+    "image": null,
+    "images": []
   }
 }

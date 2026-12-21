@@ -5,7 +5,20 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-21T01:53:15.000Z</updated>
+  <updated>2026-12-21T03:04:29.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/keyboard-arrow-scrolling-full-view-backstage-dossier-car</id>
+    <title>Update #164: Keyboard Arrow Scrolling &amp; Full-View Backstage Dossier Cards</title>
+    <link href="https://updates.raggiesoft.com/entry/keyboard-arrow-scrolling-full-view-backstage-dossier-car" rel="alternate" type="text/html" />
+    <published>2026-12-21T03:04:29.000Z</published>
+    <updated>2026-12-21T03:04:29.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Added Up and Down arrow-key scrolling and clean full-height bottom action bars across Backstage bonus dossiers in RaggieSoft Book Reader and album booklets in The Listening Room.</summary>
+    <content type="html">&lt;p&gt;Jonah just set two steaming mugs of stovetop hot chocolate beside the brass ledger clock on our oak desk here in Cloudbrook Hollow while twin-moon light settled across the orchard outside our window, and Hallie—wasting no time reminding me of her eight hours and thirty-four minutes of older-cousin seniority—tested every bonus dossier from our armchair with just the arrow keys.&lt;/p&gt;
+&lt;p&gt;Whenever you open a RaggieSoft Backstage behind-the-scenes dossier or song lyric sheet inside RaggieSoft Book Reader, or flip open a Digital Album Booklet in The Listening Room, you can now glide smoothly up and down using your keyboard&amp;#39;s Up and Down arrow keys (along with Page Up, Page Down, Home, and End) right away without reaching for the mouse or scrollbar. We also refined the Backstage dossier quick-view window so multi-line titles and date-and-place headers never crowd or trim the bottom button that takes you straight over to RaggieSoft Backstage.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/neon-hearts-breakout-1-hit-eighties-radio-tradition</id>
     <title>Update #163: Neon Hearts&#39; Breakout #1 Hit &amp; Eighties Radio Tradition</title>
