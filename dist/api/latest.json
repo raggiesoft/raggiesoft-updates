@@ -1,16 +1,24 @@
 {
-  "totalUpdates": 164,
+  "totalUpdates": 165,
   "perPage": 10,
   "totalPages": 17,
   "latest": {
-    "number": 164,
-    "slug": "keyboard-arrow-scrolling-full-view-backstage-dossier-car",
-    "title": "Keyboard Arrow Scrolling & Full-View Backstage Dossier Cards",
-    "summary": "Added Up and Down arrow-key scrolling and clean full-height bottom action bars across Backstage bonus dossiers in RaggieSoft Book Reader and album booklets in The Listening Room.",
-    "timestamp": "2026-12-20T22:04:29-05:00",
-    "formattedEastern": "Dec 20, 2026, 10:04 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/keyboard-arrow-scrolling-full-view-backstage-dossier-car",
-    "image": null,
-    "images": []
+    "number": 165,
+    "slug": "uncle-rays-kitchen-fax-the-skybox-press-kit-all-five-cou",
+    "title": "Uncle Ray's Kitchen Fax, The Skybox Press Kit & All Five Cousins Backstage in Chicago",
+    "summary": "Expanded The Stardust Engine with Uncle Ray Dalton and David Gideon's 1986 kitchen-table fax mentorship, merged the Chicago afternoon shoot chapter, and opened the VIP Skybox press kit dossier in RaggieSoft Backstage.",
+    "timestamp": "2026-12-21T18:10:51-05:00",
+    "formattedEastern": "Dec 21, 2026, 6:10 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/uncle-rays-kitchen-fax-the-skybox-press-kit-all-five-cou",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg",
+        "alt": "Inside Uncle Ray Dalton's backstage production office in Chicago, Ray Dalton leans beside the speakerphone while Ryan keeps a protective arm around Cassidy in her gray crewneck sweater, Holly takes notes on her yellow legal pad, twins Evan and Tyler stand behind them, Mac Kowalski guards the door, and Arthur Pembrook holds his thermal fax in defeat.",
+        "caption": "October 14, 1989 (10:45 PM): All five cousins stay together inside Uncle Ray Dalton's backstage production office as attorney David Gideon steps in over the speakerphone.",
+        "width": 1344,
+        "height": 756
+      }
+    ]
   }
 }
