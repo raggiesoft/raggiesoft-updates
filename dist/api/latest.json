@@ -1,24 +1,16 @@
 {
-  "totalUpdates": 169,
+  "totalUpdates": 170,
   "perPage": 10,
   "totalPages": 17,
   "latest": {
-    "number": 169,
-    "slug": "behind-neon-hearts-count-your-blessings-cydeles-worship",
-    "title": "Behind Neon Hearts: 'Count Your Blessings,' Cydele's 'Worship' & Six Weeks From Scratch",
-    "summary": "Expanded the Neon Hearts 1:1 Album Liner Vault in RaggieSoft Backstage and added a new March 1989 Studio A chapter in The Stardust Engine telling the story of the aborted gospel-pop single 'The Promise,' Cobalt Cola's 'Count Your Blessings' commercial, and the six-week scramble that created Neon Hearts.",
-    "timestamp": "2026-12-21T21:51:20-05:00",
-    "formattedEastern": "Dec 21, 2026, 9:51 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/behind-neon-hearts-count-your-blessings-cydeles-worship",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1989-neon-hearts/album-art.jpg",
-    "images": [
-      {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1989-neon-hearts/album-art.jpg",
-        "alt": "Neon Hearts (1989) album cover artwork by The Stardust Engine featuring glowing pink and electric-blue neon hearts.",
-        "caption": "Neon Hearts (1989) — never meant to exist until a twenty-four-hour television controversy forced Sunset Boulevard to scrap 'The Promise' and rush a brand-new ten-song album through Studio A in six frantic weeks.",
-        "width": 1024,
-        "height": 1024
-      }
-    ]
+    "number": 170,
+    "slug": "electric-color-1987-studio-archive-friction-timeline-pol",
+    "title": "Electric Color 1987 Studio Archive & Friction Timeline Polish",
+    "summary": "Aligned the 1987 Electric Color studio console notes with producer Vance Sterling and Apex executive Arthur Pembrook, keeping Julian Vance strictly anchored to 1992's Friction across Backstage, The Listening Room, and the Stardust archives.",
+    "timestamp": "2026-12-22T06:29:19-05:00",
+    "formattedEastern": "Dec 22, 2026, 6:29 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/electric-color-1987-studio-archive-friction-timeline-pol",
+    "image": null,
+    "images": []
   }
 }
