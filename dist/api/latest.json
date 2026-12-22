@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 168,
+  "totalUpdates": 169,
   "perPage": 10,
   "totalPages": 17,
   "latest": {
-    "number": 168,
-    "slug": "a-calmer-first-class-home-for-raggiesoft-backstage-book",
-    "title": "A Calmer, First-Class Home for RaggieSoft Backstage, Book Reader & The Listening Room",
-    "summary": "Reorganized RaggieSoft Backstage into dedicated novel, album liner vault, world guide, and numbers pages with chapter-by-chapter plot spoiler protection, and tidied the RaggieSoft Book Reader home shelves to match.",
-    "timestamp": "2026-12-21T21:36:42-05:00",
-    "formattedEastern": "Dec 21, 2026, 9:36 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/a-calmer-first-class-home-for-raggiesoft-backstage-book",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/og/oceanview-archives.jpg",
+    "number": 169,
+    "slug": "behind-neon-hearts-count-your-blessings-cydeles-worship",
+    "title": "Behind Neon Hearts: 'Count Your Blessings,' Cydele's 'Worship' & Six Weeks From Scratch",
+    "summary": "Expanded the Neon Hearts 1:1 Album Liner Vault in RaggieSoft Backstage and added a new March 1989 Studio A chapter in The Stardust Engine telling the story of the aborted gospel-pop single 'The Promise,' Cobalt Cola's 'Count Your Blessings' commercial, and the six-week scramble that created Neon Hearts.",
+    "timestamp": "2026-12-21T21:51:20-05:00",
+    "formattedEastern": "Dec 21, 2026, 9:51 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/behind-neon-hearts-count-your-blessings-cydeles-worship",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1989-neon-hearts/album-art.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/og/oceanview-archives.jpg",
-        "alt": "Ocean View Archives literary crest and warm reading sanctuary emblem",
-        "caption": "Organized shelves, authentic book jackets and square album sleeves, and chapter-aware plot spoiler protection across our three companion apps.",
-        "width": 1200,
-        "height": 630
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1989-neon-hearts/album-art.jpg",
+        "alt": "Neon Hearts (1989) album cover artwork by The Stardust Engine featuring glowing pink and electric-blue neon hearts.",
+        "caption": "Neon Hearts (1989) — never meant to exist until a twenty-four-hour television controversy forced Sunset Boulevard to scrap 'The Promise' and rush a brand-new ten-song album through Studio A in six frantic weeks.",
+        "width": 1024,
+        "height": 1024
       }
     ]
   }
