@@ -1,21 +1,28 @@
 {
-  "totalUpdates": 165,
+  "totalUpdates": 166,
   "perPage": 10,
   "totalPages": 17,
   "latest": {
-    "number": 165,
-    "slug": "uncle-rays-kitchen-fax-the-skybox-press-kit-all-five-cou",
-    "title": "Uncle Ray's Kitchen Fax, The Skybox Press Kit & All Five Cousins Backstage in Chicago",
-    "summary": "Expanded The Stardust Engine with Uncle Ray Dalton and David Gideon's 1986 kitchen-table fax mentorship, merged the Chicago afternoon shoot chapter, and opened the VIP Skybox press kit dossier in RaggieSoft Backstage.",
-    "timestamp": "2026-12-21T18:10:51-05:00",
-    "formattedEastern": "Dec 21, 2026, 6:10 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/uncle-rays-kitchen-fax-the-skybox-press-kit-all-five-cou",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg",
+    "number": 166,
+    "slug": "rebuilding-the-midwest-horizon-arena-true-1989-end-stage",
+    "title": "Rebuilding The Midwest Horizon Arena: True 1989 End-Stage Story Cinema for Live in Chicago",
+    "summary": "Rebuilt twenty-two archival concert plates across The Stardust Engine's October 14, 1989 Live in Chicago performance and novel chapters with unified open-wing arena staging, floor folding-chair blocks, Monitor World side views, and the under-bowl portal into Dressing Room 3.",
+    "timestamp": "2026-12-21T19:25:20-05:00",
+    "formattedEastern": "Dec 21, 2026, 7:25 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/rebuilding-the-midwest-horizon-arena-true-1989-end-stage",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s05-packed-standing-bowl-final-solo.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-14-ray-dalton-david-gideon-speakerphone.jpg",
-        "alt": "Inside Uncle Ray Dalton's backstage production office in Chicago, Ray Dalton leans beside the speakerphone while Ryan keeps a protective arm around Cassidy in her gray crewneck sweater, Holly takes notes on her yellow legal pad, twins Evan and Tyler stand behind them, Mac Kowalski guards the door, and Arthur Pembrook holds his thermal fax in defeat.",
-        "caption": "October 14, 1989 (10:45 PM): All five cousins stay together inside Uncle Ray Dalton's backstage production office as attorney David Gideon steps in over the speakerphone.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t7-s05-packed-standing-bowl-final-solo.jpg",
+        "alt": "From behind The Stardust Engine on the bare-plywood stage apron in Chicago, Ryan rips his closing guitar solo right beside Cassidy's synthesizer with his center mic stand left empty behind him while thousands of fans stand cheering across all three floor folding-chair blocks and the packed arena bowl.",
+        "caption": "7:58 PM Finale Bookend: Twenty-eight minutes after walking out before scattered early arrivals, Ryan solos beside Cassidy in front of a packed, standing Chicago arena.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-1989-chicago-true/chi89-t6-s03b-holly-stage-left-watching-ryan-anchor.jpg",
+        "alt": "From the open Monitor World wing behind Gordy's wood-trimmed mixing console, twenty-year-old Holly watches Ryan stand shoulder-to-shoulder beside Cassidy's synthesizer as warm lighter flames glow across the filling floor folding chairs and stadium tiers.",
+        "caption": "Monitor World Side View: Holly stands beside monitor engineer Gordy watching Ryan anchor Cassidy during My Anchor Holds as lighter flames rise across the bowl.",
         "width": 1344,
         "height": 756
       }
