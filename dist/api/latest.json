@@ -1,23 +1,30 @@
 {
-  "totalUpdates": 171,
+  "totalUpdates": 173,
   "perPage": 10,
   "totalPages": 18,
   "latest": {
-    "number": 171,
-    "slug": "behind-friction-1992-orbital-shuttle-re-entry-the-lost-c",
-    "title": "Behind Friction (1992): Orbital Shuttle Re-Entry & The Lost Chicago Warning",
-    "summary": "Added a new RaggieSoft Backstage dossier and updated The Stardust Engine's 1992 Friction chapters and track archives—clarifying how Julian Vance's studio title led the cosmos-loving band to write about orbital shuttle re-entry while remaining completely unaware of Cydele's rumored Sanctuary project or Shot 12.",
-    "timestamp": "2026-12-22T06:52:09-05:00",
-    "formattedEastern": "Dec 22, 2026, 6:52 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/behind-friction-1992-orbital-shuttle-re-entry-the-lost-c",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1992-friction/album-art.jpg",
+    "number": 173,
+    "slug": "a-clearer-full-story-map-original-storyline-trails-for-s",
+    "title": "A Clearer Full Story Map & Original Storyline Trails for Story Crossroads",
+    "summary": "Redesigned the Full Story Map across RaggieSoft Book Reader so off-route sub-branches tuck neatly inside their parent choices with fixed Signpost numbers, instant deep jumping, shareable route links across devices, and Original Storyline presets.",
+    "timestamp": "2026-12-23T15:07:54-05:00",
+    "formattedEastern": "Dec 23, 2026, 3:07 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/a-clearer-full-story-map-original-storyline-trails-for-s",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/og/waystation/waystation-home-og.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/1992-friction/album-art.jpg",
-        "alt": "Cassidy O'Connell's 1992 Friction concept artwork showing an orbital space shuttle glowing crimson and gold through atmospheric re-entry.",
-        "caption": "Cassidy O'Connell's 1992 space shuttle atmospheric re-entry artwork, created when the band believed Apex Records was finally letting them explore the cosmos.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/og/waystation/waystation-home-og.jpg",
+        "alt": "Nolan and his companions standing on the stone terrace of the Waystation beneath Vaeloria's twin moons beside a glowing stained-glass archway",
+        "caption": "In The Waystation Beneath Twin Moons, downstream sub-branches now stay tucked neatly inside their parent Signpost until you open that drawer or choose that path.",
+        "width": 1200,
+        "height": 630
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/library-hero/alex-chloe.jpg",
+        "alt": "Alex seated in his wheelchair on a sunlit park walkway sharing a tablet screen with Chloe and a smiling friend",
+        "caption": "Novels that began as linear stories—including Beyond Words and Nichole—now highlight their Original Storyline right on the Full Story Map.",
+        "width": 2400,
+        "height": 1260
       }
     ]
   }
