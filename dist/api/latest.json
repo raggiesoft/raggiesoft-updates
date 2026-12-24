@@ -1,28 +1,35 @@
 {
-  "totalUpdates": 175,
+  "totalUpdates": 176,
   "perPage": 10,
   "totalPages": 18,
   "latest": {
-    "number": 175,
-    "slug": "new-novel-in-ocean-view-archives-rebecca-to-the-rescue",
-    "title": "New Novel in Ocean View Archives: Rebecca to the Rescue",
-    "summary": "Introducing Rebecca to the Rescue in RaggieSoft Book Reader—following twenty-three-year-old Rebecca Fletcher and her younger brother Preston as they leave heartbreak behind in Roanoke for an off-grid cottage sanctuary two thousand eight hundred fifty feet up in the Appalachian clouds.",
-    "timestamp": "2026-12-24T00:33:50-05:00",
-    "formattedEastern": "Dec 24, 2026, 12:33 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/new-novel-in-ocean-view-archives-rebecca-to-the-rescue",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
+    "number": 176,
+    "slug": "rebecca-to-the-rescue-five-illustrated-chapters-in-eldri",
+    "title": "Rebecca to the Rescue: Five Illustrated Chapters in Eldridge County",
+    "summary": "Expanded Rebecca to the Rescue across five illustrated chapters following Rebecca and Preston Fletcher from their childhood garden and shared computer room through Preston's snowy mountain rescue to Rebecca's sky-cottage.",
+    "timestamp": "2026-12-24T14:39:30-05:00",
+    "formattedEastern": "Dec 24, 2026, 2:39 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-five-illustrated-chapters-in-eldri",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-back-garden-raised-beds-siblings.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
-        "alt": "Rebecca's warm lantern-lit grey fieldstone sky-cottage with its two-story stone turret, glass sunroom wing, cliffside safety guardrail, and steaming mineral spring pond perched high above swirling Appalachian storm clouds",
-        "caption": "Rebecca to the Rescue opens today in RaggieSoft Book Reader across web, Mac, iPhone, iPad, and Windows.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-back-garden-raised-beds-siblings.jpg",
+        "alt": "Seventeen-year-old Rebecca Fletcher crouches on the smooth stone garden path beside thirteen-year-old Preston in his folding wheelchair at a raised cedar strawberry bed while pointing out a brown cottontail rabbit nibbling clover on the sunlit lawn.",
+        "caption": "Chapter 1: Raised cedar strawberry beds, smooth stone walkways, and a quiet afternoon visitor behind the Fletcher family home.",
         "width": 1200,
-        "height": 630
+        "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-sky-cottage-rainy-threshold.jpg",
-        "alt": "At 2,850 feet in the mountain rain clouds, Rebecca pushes Preston's folding manual wheelchair along a level wet flagstone walkway past a steaming mineral spring pond toward her glowing stone cottage",
-        "caption": "Chapter 1: Two Thousand Eight Hundred Fifty Feet follows Rebecca and Preston from the rain-drenched Appalachian hollow floor up a six-and-a-half-minute tree-trunk elevator climb into the clouds.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-thunderstorm-queen-bed-sibling-comfort.jpg",
+        "alt": "Inside Rebecca's honey-oak bedroom with potted windowsill herbs and home-automation circuits on her study desk, Rebecca wraps a protective arm around Preston on her patchwork-quilted queen bed while summer thunderstorm rain streaks the window.",
+        "caption": "Chapter 1: Safe harbor from a summer thunderstorm in Rebecca's bedroom.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-september-snow-breeze-block-extraction.jpg",
+        "alt": "At the carved-walnut entrance of Mount Horeb Tabernacle with early-season September snow swirling past open concrete screen blocks, Rebecca braces the wide door and guides Preston's wheelchair out toward her waiting SUV.",
+        "caption": "Chapter 4: Rebecca brings Preston home out of early September mountain snow along State Route 20.",
         "width": 1200,
         "height": 675
       }
