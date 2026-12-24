@@ -1,35 +1,35 @@
 {
-  "totalUpdates": 176,
+  "totalUpdates": 177,
   "perPage": 10,
   "totalPages": 18,
   "latest": {
-    "number": 176,
-    "slug": "rebecca-to-the-rescue-five-illustrated-chapters-in-eldri",
-    "title": "Rebecca to the Rescue: Five Illustrated Chapters in Eldridge County",
-    "summary": "Expanded Rebecca to the Rescue across five illustrated chapters following Rebecca and Preston Fletcher from their childhood garden and shared computer room through Preston's snowy mountain rescue to Rebecca's sky-cottage.",
-    "timestamp": "2026-12-24T14:39:30-05:00",
-    "formattedEastern": "Dec 24, 2026, 2:39 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-five-illustrated-chapters-in-eldri",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-back-garden-raised-beds-siblings.jpg",
+    "number": 177,
+    "slug": "rebecca-to-the-rescue-chapters-6-8-maiden-name-restored",
+    "title": "Rebecca to the Rescue: Chapters 6–8, Maiden Name Restored, and First Day at Sterling Plaza",
+    "summary": "Added three new illustrated chapters to Rebecca to the Rescue following Preston's warm mineral-spring recovery and court guardianship settlement, Rebecca finishing her divorce and reclaiming her maiden surname, and brother and sister starting winter classes side by side at Meridian Community College inside Sterling Plaza.",
+    "timestamp": "2026-12-24T15:30:01-05:00",
+    "formattedEastern": "Dec 24, 2026, 3:30 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-chapters-6-8-maiden-name-restored",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-geothermal-spring-pond-hydrotherapy.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-back-garden-raised-beds-siblings.jpg",
-        "alt": "Seventeen-year-old Rebecca Fletcher crouches on the smooth stone garden path beside thirteen-year-old Preston in his folding wheelchair at a raised cedar strawberry bed while pointing out a brown cottontail rabbit nibbling clover on the sunlit lawn.",
-        "caption": "Chapter 1: Raised cedar strawberry beds, smooth stone walkways, and a quiet afternoon visitor behind the Fletcher family home.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-geothermal-spring-pond-hydrotherapy.jpg",
+        "alt": "At two thousand eight hundred fifty feet above a bright sea of white valley clouds, Rebecca and Preston soak in modest swimwear inside the warm emerald mineral spring pond beside the stone cottage while Preston's folding wheelchair rests beside the slate transfer bench.",
+        "caption": "Chapter 6: Morning mineral-spring warmth above the valley cloud sea before heading downtown to Eldridge County Superior Court.",
         "width": 1200,
         "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-thunderstorm-queen-bed-sibling-comfort.jpg",
-        "alt": "Inside Rebecca's honey-oak bedroom with potted windowsill herbs and home-automation circuits on her study desk, Rebecca wraps a protective arm around Preston on her patchwork-quilted queen bed while summer thunderstorm rain streaks the window.",
-        "caption": "Chapter 1: Safe harbor from a summer thunderstorm in Rebecca's bedroom.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-divorce-discovery-matt-truth-revealed.jpg",
+        "alt": "Inside a walnut-paneled Meridian City law conference room with hundred-thirty-five-story Sterling Plaza rising outside the rainy window, Rebecca sits poised beside her family attorney across from a defeated Matt Caldwell signing the final settlement papers.",
+        "caption": "Chapter 7: Uncovering the full subpoenaed truth downtown and restoring Rebecca Evelyn Fletcher's maiden surname.",
         "width": 1200,
         "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-september-snow-breeze-block-extraction.jpg",
-        "alt": "At the carved-walnut entrance of Mount Horeb Tabernacle with early-season September snow swirling past open concrete screen blocks, Rebecca braces the wide door and guides Preston's wheelchair out toward her waiting SUV.",
-        "caption": "Chapter 4: Rebecca brings Preston home out of early September mountain snow along State Route 20.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-mcc-floor8-companion-lab-bench.jpg",
+        "alt": "Eight stories above Meridian City and Eldridge Bay inside a bright plant-science classroom in Sterling Plaza, Preston sits at a front-center accessible lab bench in his wheelchair smiling across his open notebook at Rebecca seated right beside him.",
+        "caption": "Chapter 8: Free transit rides on matching college badges and first-day lab partners on Floor Eight of Sterling Plaza.",
         "width": 1200,
         "height": 675
       }
