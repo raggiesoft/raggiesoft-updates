@@ -1,35 +1,21 @@
 {
-  "totalUpdates": 177,
+  "totalUpdates": 178,
   "perPage": 10,
   "totalPages": 18,
   "latest": {
-    "number": 177,
-    "slug": "rebecca-to-the-rescue-chapters-6-8-maiden-name-restored",
-    "title": "Rebecca to the Rescue: Chapters 6–8, Maiden Name Restored, and First Day at Sterling Plaza",
-    "summary": "Added three new illustrated chapters to Rebecca to the Rescue following Preston's warm mineral-spring recovery and court guardianship settlement, Rebecca finishing her divorce and reclaiming her maiden surname, and brother and sister starting winter classes side by side at Meridian Community College inside Sterling Plaza.",
-    "timestamp": "2026-12-24T15:30:01-05:00",
-    "formattedEastern": "Dec 24, 2026, 3:30 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-chapters-6-8-maiden-name-restored",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-geothermal-spring-pond-hydrotherapy.jpg",
+    "number": 178,
+    "slug": "pocket-transit-schedules-arrive-in-raggiesoft-book-reade",
+    "title": "Pocket Transit Schedules Arrive in RaggieSoft Book Reader — Starting with MTA Route 348",
+    "summary": "Readers can now open interactive Pocket Bus & Rail Timetables right inside any chapter across the web, Windows, and Mac/iPhone/iPad Book Reader apps—debuting with Meridian Transit Authority Route 348 in Rebecca to the Rescue.",
+    "timestamp": "2026-12-24T16:55:39-05:00",
+    "formattedEastern": "Dec 24, 2026, 4:55 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/pocket-transit-schedules-arrive-in-raggiesoft-book-reade",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b8-concourse-bank-a-mcc-elevators.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-geothermal-spring-pond-hydrotherapy.jpg",
-        "alt": "At two thousand eight hundred fifty feet above a bright sea of white valley clouds, Rebecca and Preston soak in modest swimwear inside the warm emerald mineral spring pond beside the stone cottage while Preston's folding wheelchair rests beside the slate transfer bench.",
-        "caption": "Chapter 6: Morning mineral-spring warmth above the valley cloud sea before heading downtown to Eldridge County Superior Court.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-divorce-discovery-matt-truth-revealed.jpg",
-        "alt": "Inside a walnut-paneled Meridian City law conference room with hundred-thirty-five-story Sterling Plaza rising outside the rainy window, Rebecca sits poised beside her family attorney across from a defeated Matt Caldwell signing the final settlement papers.",
-        "caption": "Chapter 7: Uncovering the full subpoenaed truth downtown and restoring Rebecca Evelyn Fletcher's maiden surname.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-mcc-floor8-companion-lab-bench.jpg",
-        "alt": "Eight stories above Meridian City and Eldridge Bay inside a bright plant-science classroom in Sterling Plaza, Preston sits at a front-center accessible lab bench in his wheelchair smiling across his open notebook at Rebecca seated right beside him.",
-        "caption": "Chapter 8: Free transit rides on matching college badges and first-day lab partners on Floor Eight of Sterling Plaza.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b8-concourse-bank-a-mcc-elevators.jpg",
+        "alt": "Inside the 1974 board-formed concrete and brushed-brass Level B8 Metro Transit Concourse beneath Sterling Plaza, Preston Fletcher rolls his folding manual wheelchair past the accessible fare gates while his sister Rebecca Fletcher smiles beside him toward the Bank A Meridian Community College elevators.",
+        "caption": "After riding the 6:35 AM inbound MTA Route 348 bus from Forest Point Drive Northeast to the Orange Line Metro, Preston and Rebecca arrive together beneath Sterling Plaza for winter quarter.",
         "width": 1200,
         "height": 675
       }
