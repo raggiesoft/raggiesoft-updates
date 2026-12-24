@@ -1,23 +1,30 @@
 {
-  "totalUpdates": 174,
+  "totalUpdates": 175,
   "perPage": 10,
   "totalPages": 18,
   "latest": {
-    "number": 174,
-    "slug": "the-1996-american-dream-event-daleville-exit-150-cassidy",
-    "title": "The 1996 'American Dream' Event: Daleville Exit 150, Cassidy's Nine-Step Quick Pick & The Fortress Trust",
-    "summary": "Added a new full-length Book 4 chapter Part in The Stardust Engine, a companion RaggieSoft Backstage dossier, a dedicated Daleville 1996 archive page, and full interactive corporate organization charts on Engine Room Records.",
-    "timestamp": "2026-12-23T16:25:20-05:00",
-    "formattedEastern": "Dec 23, 2026, 4:25 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/the-1996-american-dream-event-daleville-exit-150-cassidy",
-    "image": "https://assets.raggiesoft.com/stardust-engine/images/band-members/family-portraits/artist-header-all.jpg",
+    "number": 175,
+    "slug": "new-novel-in-ocean-view-archives-rebecca-to-the-rescue",
+    "title": "New Novel in Ocean View Archives: Rebecca to the Rescue",
+    "summary": "Introducing Rebecca to the Rescue in RaggieSoft Book Reader—following twenty-three-year-old Rebecca Fletcher and her younger brother Preston as they leave heartbreak behind in Roanoke for an off-grid cottage sanctuary two thousand eight hundred fifty feet up in the Appalachian clouds.",
+    "timestamp": "2026-12-24T00:33:50-05:00",
+    "formattedEastern": "Dec 24, 2026, 12:33 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/new-novel-in-ocean-view-archives-rebecca-to-the-rescue",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/stardust-engine/images/band-members/family-portraits/artist-header-all.jpg",
-        "alt": "The Stardust Engine family unit—Evan Wright, Cassidy O'Connell, Ryan O'Connell, Holly O'Connell, and Tyler Wright—inside their debt-free Blacksburg studio.",
-        "caption": "After four lean independent years, Cassidy's two-dollar Quick Pick off Interstate 81 Exit 150 in Daleville gave Holly the resources to build The Fortress in Blacksburg completely debt-free.",
-        "width": 2752,
-        "height": 1536
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
+        "alt": "Rebecca's warm lantern-lit grey fieldstone sky-cottage with its two-story stone turret, glass sunroom wing, cliffside safety guardrail, and steaming mineral spring pond perched high above swirling Appalachian storm clouds",
+        "caption": "Rebecca to the Rescue opens today in RaggieSoft Book Reader across web, Mac, iPhone, iPad, and Windows.",
+        "width": 1200,
+        "height": 630
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-sky-cottage-rainy-threshold.jpg",
+        "alt": "At 2,850 feet in the mountain rain clouds, Rebecca pushes Preston's folding manual wheelchair along a level wet flagstone walkway past a steaming mineral spring pond toward her glowing stone cottage",
+        "caption": "Chapter 1: Two Thousand Eight Hundred Fifty Feet follows Rebecca and Preston from the rain-drenched Appalachian hollow floor up a six-and-a-half-minute tree-trunk elevator climb into the clouds.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
