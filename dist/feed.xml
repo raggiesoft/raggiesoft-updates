@@ -5,7 +5,23 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-25T02:48:05.000Z</updated>
+  <updated>2026-12-25T04:03:11.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/flush-left-navigation-rail-visual-galleries-agentic-craf</id>
+    <title>Update #188: Flush-Left Navigation Rail, Visual Galleries &amp; Agentic Craft Case Study on Michael&#39;s Portfolio</title>
+    <link href="https://updates.raggiesoft.com/entry/flush-left-navigation-rail-visual-galleries-agentic-craf" rel="alternate" type="text/html" />
+    <published>2026-12-25T04:03:11.000Z</published>
+    <updated>2026-12-25T04:03:11.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Added a flush-left interior navigation rail across 50 portfolio sub-pages, visual galleries across project case studies, and a new behind-the-scenes study on low-strain multimodal software craftsmanship and human quality review.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/portfolio/images/case-studies/case-09-rejected-lobby-freight-door.jpg&quot; width=&quot;1344&quot; height=&quot;756&quot; alt=&quot;Early rejected architectural draft where an industrial steel freight elevator entrance and wooden dolly were placed directly beside the red carpet of a public lobby shaft&quot; /&gt;&lt;figcaption&gt;Before human review: when asked for a freight elevator alongside a passenger elevator, the first automated draft placed an industrial freight door right onto the public lobby carpet.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/milepost-124-peelle-vertical-freight-bay.jpg&quot; width=&quot;1200&quot; height=&quot;675&quot; alt=&quot;Corrected architectural plate showing a dedicated concrete shipping and receiving loading dock with roll-up bay doors, stacked pallets, a platform scale, and its own separate freight elevator&quot; /&gt;&lt;figcaption&gt;After human direction: separating the public passenger lobby from a dedicated back-of-house shipping and receiving loading dock.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Jonah just brought two steaming mugs of stovetop hot chocolate over to our oak desk here in Cloudbrook Hollow while twin-moon frost settles along the orchard eaves outside our window—and yes, before he tries taking credit for keeping the ledger lantern trimmed tonight, I reminded him that eight hours and thirty-four minutes of older-cousin seniority still counts on winter evenings.&lt;/p&gt;
+&lt;p&gt;Tonight we are sharing a thoughtful refresh over on Michael&amp;#39;s personal engineering portfolio at michaelpragsdale.com. Every interior page—all fifty project, studio, career, and study sub-pages—now docks a persistent navigation rail flush against the left edge of the screen beneath a streamlined single-row top bar, making it effortless to hop between sibling projects and page sections with far less scrolling, while keeping the main front dossier wide and centered.&lt;/p&gt;
+&lt;p&gt;Michael also published a new ninth case study exploring how low-strain multimodal software direction—balancing hand-friendly typing ergonomics for cerebral palsy with text-first flexibility when situational mutism makes voice tools unavailable—works hand in hand with human architectural review. To show why a careful human eye always stays in charge, the study includes a three-part visual comparison from a recent building set where an automated first draft bolted a heavy freight elevator door straight onto a carpeted public lobby shaft, right before Michael caught the shortcut and separated the public passenger hall from a proper back-of-house loading dock—alongside new visual showcases across the RaggieSoft Studio and desktop application studies.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/ten-new-raggiesoft-backstage-features-across-rebecca-bar</id>
     <title>Update #187: Ten New RaggieSoft Backstage Features Across Rebecca, Bare Rock &amp; Sterling Plaza</title>

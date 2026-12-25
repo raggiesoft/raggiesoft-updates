@@ -1,21 +1,28 @@
 {
-  "totalUpdates": 187,
+  "totalUpdates": 188,
   "perPage": 10,
   "totalPages": 19,
   "latest": {
-    "number": 187,
-    "slug": "ten-new-raggiesoft-backstage-features-across-rebecca-bar",
-    "title": "Ten New RaggieSoft Backstage Features Across Rebecca, Bare Rock & Sterling Plaza",
-    "summary": "Launched companion RaggieSoft Backstage shelves and world guides for Rebecca to the Rescue, Bare Rock, Milepost 124 Outpost, Eldridge–Meridian Transit Authority, and 135-story Sterling Plaza.",
-    "timestamp": "2026-12-24T21:48:05-05:00",
-    "formattedEastern": "Dec 24, 2026, 9:48 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/ten-new-raggiesoft-backstage-features-across-rebecca-bar",
-    "image": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/rebecca-taproot-grotto-smart-vault.jpg",
+    "number": 188,
+    "slug": "flush-left-navigation-rail-visual-galleries-agentic-craf",
+    "title": "Flush-Left Navigation Rail, Visual Galleries & Agentic Craft Case Study on Michael's Portfolio",
+    "summary": "Added a flush-left interior navigation rail across 50 portfolio sub-pages, visual galleries across project case studies, and a new behind-the-scenes study on low-strain multimodal software craftsmanship and human quality review.",
+    "timestamp": "2026-12-24T23:03:11-05:00",
+    "formattedEastern": "Dec 24, 2026, 11:03 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/flush-left-navigation-rail-visual-galleries-agentic-craf",
+    "image": "https://assets.raggiesoft.com/portfolio/images/case-studies/case-09-rejected-lobby-freight-door.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/rebecca-taproot-grotto-smart-vault.jpg",
-        "alt": "Beneath the massive living root buttresses of Rebecca Fletcher's ancient beanstalk-tree trunk sits a dry concrete smart-home relay vault and brushed-steel elevator landing beside a clear emerald taproot mineral spring pool.",
-        "caption": "Inside Level B1 of Rebecca Fletcher's 2,850-foot beanstalk sanctuary: the Taproot Grotto and local light-alert relay vault.",
+        "url": "https://assets.raggiesoft.com/portfolio/images/case-studies/case-09-rejected-lobby-freight-door.jpg",
+        "alt": "Early rejected architectural draft where an industrial steel freight elevator entrance and wooden dolly were placed directly beside the red carpet of a public lobby shaft",
+        "caption": "Before human review: when asked for a freight elevator alongside a passenger elevator, the first automated draft placed an industrial freight door right onto the public lobby carpet.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/milepost-124-peelle-vertical-freight-bay.jpg",
+        "alt": "Corrected architectural plate showing a dedicated concrete shipping and receiving loading dock with roll-up bay doors, stacked pallets, a platform scale, and its own separate freight elevator",
+        "caption": "After human direction: separating the public passenger lobby from a dedicated back-of-house shipping and receiving loading dock.",
         "width": 1200,
         "height": 675
       }
