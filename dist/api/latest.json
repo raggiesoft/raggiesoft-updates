@@ -1,37 +1,30 @@
 {
-  "totalUpdates": 192,
+  "totalUpdates": 193,
   "perPage": 10,
   "totalPages": 20,
   "latest": {
-    "number": 192,
-    "slug": "1974-cascade-folded-plate-subway-vaults-the-level-b8-nin",
-    "title": "1974 Cascade Folded-Plate Subway Vaults & The Level B8 Nineties Food Court Threshold",
-    "summary": "Updated EMTA's 1974 underground stations with original Pacific Northwest folded-plate concrete and 1974 bronze-door elevators, added Sterling Plaza's Level B8 1974-to-1990s Mall Food Court threshold and rolling security grille, and synced Chapter 4 with Taylor, Andy, Cindy, and Cassie Dougan.",
-    "timestamp": "2026-12-25T09:53:49-05:00",
-    "formattedEastern": "Dec 25, 2026, 9:53 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/1974-cascade-folded-plate-subway-vaults-the-level-b8-nin",
-    "image": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era1a-1974-civic-center-coffered-vault.jpg",
+    "number": 193,
+    "slug": "rebecca-to-the-rescue-sunroom-bedroom-permanent-guardian",
+    "title": "Rebecca to the Rescue: Sunroom Bedroom, Permanent Guardianship & Restoring the Fletcher Name",
+    "summary": "Expanded Chapters 7 and 8 of Rebecca to the Rescue into six illustrated parts covering Preston's converted sunroom second bedroom, permanent guardianship protections, and Rebecca reclaiming her maiden surname across every card in her wallet.",
+    "timestamp": "2026-12-25T14:03:39-05:00",
+    "formattedEastern": "Dec 25, 2026, 2:03 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-sunroom-bedroom-permanent-guardian",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p002-sunroom-bedroom-conversion-door-and-curtains.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era1a-1974-civic-center-coffered-vault.jpg",
-        "alt": "Underground at 1974 Civic Center / Courthouse Station, angular Pacific Northwest folded-plate Douglas-fir board-formed concrete mountain-ridge girders, warm cedar-slat bays, and split-faced basalt walls with a 1974 geometric ceramic frieze frame a solid 1974 concrete-and-bronze elevator tower labeled Station Entrance and a Blue Line train.",
-        "caption": "Civic Center / Courthouse Station (1974) — Pacific Northwest folded-plate concrete, cedar acoustic slats, basalt walls, and an authentic 1974 solid metal-door elevator.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p002-sunroom-bedroom-conversion-door-and-curtains.jpg",
+        "alt": "Inside the newly converted sunroom bedroom of Rebecca Fletcher's cloud-level cottage, Preston smiles from his wheelchair beside his oak full bed and open white beadboard bedroom door while Rebecca draws thick forest-green blackout curtains and Evelyn and Martin arrange sweaters in his dresser.",
+        "caption": "Chapter 7, Part 2 — Converting the glass sunroom into Preston's private, curtain-lined second bedroom with its own locking door.",
+        "width": 1344,
+        "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/sterling-plaza-b8-fare-control-1990s-food-court.jpg",
-        "alt": "On Level B8 of Sterling Plaza Station, paid-zone escalators and the platform elevator sit behind glass fare gates beside the brushed-brass EMTA Express Elevator to the Ground Floor Lobby, while across a brass floor seam under an overhead rolling metal security grille the station opens directly into the bright teal-and-coral tile and neon space-frame coves of the 1990s Mall Food Court.",
-        "caption": "Sterling Plaza Station Entrance (Level B8) — where 1974 brutalist concrete meets the 1990s Mall Food Court across an overhead rolling security grille.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b9-metro-platform-center-elevator-arrival.jpg",
-        "alt": "On the open-track upper-level Orange and Yellow Line platform at Sterling Plaza Station, Preston Fletcher rolls his chrome folding wheelchair toward the open center-platform elevator labeled Station Entrance and Red, Silver & Blue Lines ahead of paid-zone escalators while Rebecca smiles beside him.",
-        "caption": "Rebecca to the Rescue Chapter 9 — Preston and Rebecca arriving on Sterling Plaza's open-track upper platform.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p003-wa-dol-fletcher-driver-license-restored.jpg",
+        "alt": "At the lowered accessible Station 3 counter of Washington Driver Licensing and ID Services, Rebecca smiles as she signs her restored maiden surname Rebecca E. Fletcher on the signature pad while Preston grins beside her in his wheelchair holding his matching state identification receipt.",
+        "caption": "Chapter 8, Part 3 — Forty-eight hours after updating Social Security, Rebecca signs her restored maiden surname at Station Three.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
