@@ -7,12 +7,12 @@ areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-route-348-forest-point-ramp-boarding.jpg"
     alt: "At the evergreen bus shelter at Forest Point Drive Northeast, a forty-foot green-and-silver Meridian Transit Authority Route 348 bus equipped with a folded stainless-steel three-bike rack across its front bumper lowers its curbside ramp onto a continuous sidewalk as Preston rolls aboard independently while Rebecca smiles behind him."
     caption: "Chapter 8 — Route 348 at Forest Point Drive Northeast, complete with a folded stainless-steel three-bike rack across the front bumper and continuous ramped intersection sidewalks."
 links:
   - label: "Read Chapter 8 of Rebecca to the Rescue"
-    url: "https://books.raggiesoft.com/rebecca/e001/c008/p001"
+    url: "https://books.raggiesoft.com/rebecca/e001/c009/p001"
 ---
 Jonah just dusted a pinch of nutmeg over our hot chocolate mugs here at the Cloudbrook Hollow desk while we polished a favorite Pacific Northwest commuter detail in Chapter 8 of Rebecca to the Rescue.
 

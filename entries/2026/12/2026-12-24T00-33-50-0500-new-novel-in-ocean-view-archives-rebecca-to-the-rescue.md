@@ -12,7 +12,7 @@ images:
   - url: "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg"
     alt: "Rebecca's warm lantern-lit grey fieldstone sky-cottage with its two-story stone turret, glass sunroom wing, cliffside safety guardrail, and steaming mineral spring pond perched high above swirling Appalachian storm clouds"
     caption: "Rebecca to the Rescue opens today in RaggieSoft Book Reader across web, Mac, iPhone, iPad, and Windows."
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-sky-cottage-rainy-threshold.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-sky-cottage-rainy-threshold.jpg"
     alt: "At 2,850 feet in the mountain rain clouds, Rebecca pushes Preston's folding manual wheelchair along a level wet flagstone walkway past a steaming mineral spring pond toward her glowing stone cottage"
     caption: "Two Thousand Eight Hundred Fifty Feet follows Rebecca and Preston from the rain-drenched Eldridge County hollow floor up a six-and-a-half-minute tree-trunk elevator climb into the clouds."
 links:

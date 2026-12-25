@@ -9,7 +9,7 @@ areas:
   - "Books & Stories"
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-b8-concourse-bank-a-mcc-elevators.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b8-concourse-bank-a-mcc-elevators.jpg"
     alt: "Inside the 1974 board-formed concrete and brushed-brass Level B8 Metro Transit Concourse beneath Sterling Plaza, Preston Fletcher rolls his folding manual wheelchair past the accessible fare gates while his sister Rebecca Fletcher smiles beside him toward the Bank A Meridian Community College elevators."
     caption: "After riding the 6:35 AM inbound MTA Route 348 bus from Forest Point Drive Northeast to the Orange Line Metro, Preston and Rebecca arrive together beneath Sterling Plaza for winter quarter."
 links:

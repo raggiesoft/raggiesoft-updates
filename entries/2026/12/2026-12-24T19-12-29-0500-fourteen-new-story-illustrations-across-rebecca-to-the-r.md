@@ -7,13 +7,13 @@ areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-courthouse-plaza-fletcher-name-restored.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-courthouse-plaza-fletcher-name-restored.jpg"
     alt: "Outside on the sunlit granite plaza of Eldridge County Superior Court with the stepped concrete-and-steel tower of Sterling Plaza rising three blocks behind them, nineteen-year-old Preston Fletcher beams in his wheelchair slapping a joyful double high-five with his older sister Rebecca Evelyn Fletcher while their proud parents Martin and Evelyn smile beside them."
     caption: "Chapter 7 — Preston and newly restored Rebecca Evelyn Fletcher celebrate on the Eldridge County Superior Court plaza beneath the soaring 135-story silhouette of Sterling Plaza."
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-route-348-forest-point-ramp-boarding.jpg"
     alt: "At a misty evergreen bus shelter at Forest Point Drive Northeast, a green-and-silver Meridian Transit Authority Route 348 bus lowers its curbside ramp onto the sidewalk as Preston rolls aboard independently while Rebecca stands smiling behind him with her college backpack."
     caption: "Chapter 8 — First morning of winter quarter on Meridian Transit Authority Route 348 at Forest Point Drive Northeast."
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-floor1-grand-atrium-thirty-second-peek.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-floor1-grand-atrium-thirty-second-peek.jpg"
     alt: "At the open brass doorway of the Meridian Community College elevator on Floor 1, Preston pauses in his wheelchair to gaze out across the soaring three-story 1974 Grand Atrium of Sterling Plaza while Rebecca points out the vintage amber chandeliers and tall bronze-and-glass plaza walls."
     caption: "Chapter 8 — A thirty-second first-floor peek into the 1974 Grand Atrium of Sterling Plaza on the way up to Meridian Community College."
 links:

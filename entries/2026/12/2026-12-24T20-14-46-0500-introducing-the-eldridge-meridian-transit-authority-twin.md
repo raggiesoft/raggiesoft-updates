@@ -7,12 +7,12 @@ areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-route-348-forest-point-ramp-boarding.jpg"
     alt: "At the evergreen bus shelter at Forest Point Drive Northeast beneath a green-and-white EMTA 348 transit sign featuring a white twin-peak mountain emblem, a forty-foot green-and-silver Route 348 coach with a folded front three-bike rack lowers its curbside ramp onto a continuous sidewalk as Preston rolls aboard independently while Rebecca smiles behind him."
     caption: "Chapter 8 — Preston and Rebecca board Eldridge-Meridian Transit Authority Route 348 beneath the new twin-peak EMTA 348 stop sign at Forest Point Drive Northeast."
 links:
   - label: "Read Chapter 8 of Rebecca to the Rescue"
-    url: "https://books.raggiesoft.com/rebecca/e001/c008/p001"
+    url: "https://books.raggiesoft.com/rebecca/e001/c009/p001"
 ---
 Jonah just stirred two cinnamon sticks into a fresh kettle of stovetop hot chocolate here at our Cloudbrook Hollow desk while we stamped a proud Pacific Northwest identity across Eldridge County's transit lines.
 

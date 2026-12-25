@@ -13,7 +13,7 @@ images:
   - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c001-p001-thunderstorm-queen-bed-sibling-comfort.jpg"
     alt: "Inside Rebecca's honey-oak bedroom with potted windowsill herbs and home-automation circuits on her study desk, Rebecca wraps a protective arm around Preston on her patchwork-quilted queen bed while summer thunderstorm rain streaks the window."
     caption: "Chapter 1: Safe harbor from a summer thunderstorm in Rebecca's bedroom."
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p002-september-snow-breeze-block-extraction.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-september-snow-breeze-block-extraction.jpg"
     alt: "At the carved-walnut entrance of Mount Horeb Tabernacle with early-season September snow swirling past open concrete screen blocks, Rebecca braces the wide door and guides Preston's wheelchair out toward her waiting SUV."
     caption: "Chapter 4: Rebecca brings Preston home out of early September mountain snow along State Route 20."
 links:

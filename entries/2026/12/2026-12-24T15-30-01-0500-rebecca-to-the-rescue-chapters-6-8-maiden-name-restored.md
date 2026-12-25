@@ -7,13 +7,13 @@ areas:
   - "Books & Crossroads"
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-geothermal-spring-pond-hydrotherapy.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-geothermal-spring-pond-hydrotherapy.jpg"
     alt: "At two thousand eight hundred fifty feet above a bright sea of white valley clouds, Rebecca and Preston soak in modest swimwear inside the warm emerald mineral spring pond beside the stone cottage while Preston's folding wheelchair rests beside the slate transfer bench."
     caption: "Chapter 6: Morning mineral-spring warmth above the valley cloud sea before heading downtown to Eldridge County Superior Court."
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-divorce-discovery-matt-truth-revealed.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-divorce-discovery-matt-truth-revealed.jpg"
     alt: "Inside a walnut-paneled Meridian City law conference room with hundred-thirty-five-story Sterling Plaza rising outside the rainy window, Rebecca sits poised beside her family attorney across from a defeated Matt Caldwell signing the final settlement papers."
     caption: "Chapter 7: Uncovering the full subpoenaed truth downtown and restoring Rebecca Evelyn Fletcher's maiden surname."
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-mcc-floor8-companion-lab-bench.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-mcc-floor8-companion-lab-bench.jpg"
     alt: "Eight stories above Meridian City and Eldridge Bay inside a bright plant-science classroom in Sterling Plaza, Preston sits at a front-center accessible lab bench in his wheelchair smiling across his open notebook at Rebecca seated right beside him."
     caption: "Chapter 8: Free transit rides on matching college badges and first-day lab partners on Floor Eight of Sterling Plaza."
 links:

@@ -8,12 +8,12 @@ areas:
   - "Lore & Worldbuilding"
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-route-348-forest-point-ramp-boarding.jpg"
     alt: "At the rain-misted Douglas-fir shelter at Forest Point Drive Northeast and 264th Avenue Northeast, a green-and-silver Eldridge-Meridian Transit Authority Route 348 coach with a front-mounted stainless bicycle rack kneels at the curb as Preston rolls up the aluminum ramp while Rebecca stands smiling behind him."
     caption: "Morning departure at Forest Point Drive Northeast on the hourly connection into Mt. Eldridge Station and Downtown Meridian."
 links:
   - label: "Read Chapter 8 of Rebecca to the Rescue"
-    url: "https://books.raggiesoft.com/rebecca/e001/c008/p001"
+    url: "https://books.raggiesoft.com/rebecca/e001/c009/p001"
 ---
 Jonah just whisked a fresh pot of stovetop hot chocolate with cinnamon and marshmallows at our oak desk here in Cloudbrook Hollow while twin-moon mist drifted across the orchard panes, and naturally I pulled my eight-hour-and-thirty-four-minute older-cousin rank to claim the warmer mug before opening our transit maps for Eldridge County.
 
