@@ -1,28 +1,35 @@
 {
-  "totalUpdates": 188,
+  "totalUpdates": 189,
   "perPage": 10,
   "totalPages": 19,
   "latest": {
-    "number": 188,
-    "slug": "flush-left-navigation-rail-visual-galleries-agentic-craf",
-    "title": "Flush-Left Navigation Rail, Visual Galleries & Agentic Craft Case Study on Michael's Portfolio",
-    "summary": "Added a flush-left interior navigation rail across 50 portfolio sub-pages, visual galleries across project case studies, and a new behind-the-scenes study on low-strain multimodal software craftsmanship and human quality review.",
-    "timestamp": "2026-12-24T23:03:11-05:00",
-    "formattedEastern": "Dec 24, 2026, 11:03 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/flush-left-navigation-rail-visual-galleries-agentic-craf",
-    "image": "https://assets.raggiesoft.com/portfolio/images/case-studies/case-09-rejected-dual-door-elevator-shaft.jpg",
+    "number": 189,
+    "slug": "fifty-years-of-meridian-metro-architecture-complete-chap",
+    "title": "Fifty Years of Meridian Metro Architecture & Complete Chapter 4 Artwork",
+    "summary": "Added a five-decade visual tour of Eldridge Metropolitan Transit Authority stations on RaggieSoft Backstage alongside three new Chapter 4 scene illustrations in Rebecca to the Rescue.",
+    "timestamp": "2026-12-24T23:56:25-05:00",
+    "formattedEastern": "Dec 24, 2026, 11:56 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/fifty-years-of-meridian-metro-architecture-complete-chap",
+    "image": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era1a-1974-civic-center-coffered-vault.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/portfolio/images/case-studies/case-09-rejected-dual-door-elevator-shaft.jpg",
-        "alt": "Rejected architectural draft showing both a gold passenger elevator door on the front of the concrete shaft and an industrial steel freight elevator door with a wooden dolly cut directly into the 90-degree right side of that exact same shaft in the public lobby",
-        "caption": "Before human review: the automated draft put the gold passenger door on the front face and the industrial freight door around the 90-degree side wall of the exact same concrete shaft right in the carpeted lobby.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era1a-1974-civic-center-coffered-vault.jpg",
+        "alt": "Sweeping subterranean coffered raw-concrete transit vault at Civic Center / Courthouse Station from 1974, glowing with indirect warm cove lighting along terracotta-tiled center island platforms as a fluted stainless-steel Blue Line train arrives.",
+        "caption": "Civic Center / Courthouse Station (1974) — the original vaulted concrete subway era in Downtown Meridian.",
+        "width": 1200,
+        "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/milepost-124-peelle-vertical-freight-bay.jpg",
-        "alt": "Corrected architectural plate showing a dedicated concrete shipping and receiving loading dock with roll-up bay doors, stacked pallets, a platform scale, and its own separate freight elevator",
-        "caption": "After human direction: separating the public passenger lobby from a dedicated back-of-house shipping and receiving loading dock.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era3b-2022-anacortes-ferry-timber-terminal.jpg",
+        "alt": "Curved white structural steel and warm Western Red Cedar coastal transit canopy at Anacortes Ferry Station overlooking Salish Sea waters and a green-and-white ferry boat at twilight.",
+        "caption": "Anacortes Ferry Terminal Station (2022) — coastal cedar, curved steel, and glass at the western end of the Orange Line.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-b4-dougan-detention-door-grate-warning.jpg",
+        "alt": "Inside a stark white-painted cinderblock basement room, barefoot siblings Naomi and Ezra Dougan whisper urgently through the small wire-mesh inspection window of a hazard-striped steel door to Preston Fletcher on the corridor side.",
+        "caption": "Chapter 4, Part 3 of Rebecca to the Rescue — Naomi and Ezra Dougan warning Preston through the lower-corridor steel door grate.",
         "width": 1200,
         "height": 675
       }
