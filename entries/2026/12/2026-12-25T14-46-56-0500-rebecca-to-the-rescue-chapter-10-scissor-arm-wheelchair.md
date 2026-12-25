@@ -9,8 +9,8 @@ areas:
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
   - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c010-p001-starry-sunroom-queen-bed-open-curtains.jpg"
-    alt: "At night inside Preston's sunroom bedroom floating 2,850 feet in open mid-air with every forest-green curtain and roof skylight pushed wide open beyond the porch swing and safety guardrail to reveal unobstructed winter stars and Orion, Preston and Rebecca sit side by side under the quilt of Preston's warm-oak Queen bed while his closed clamshell MagnaBook Pro sleeps beside the external display on his desk and his new matte-charcoal wheelchair rests parked beside the nightstand."
-    caption: "Chapter 10, Part 1 — Floating two thousand eight hundred fifty feet up in open sky, the curtains stay wide open to ten thousand winter stars."
+    alt: "At night inside Preston's sunroom bedroom floating 2,850 feet in open mid-air—with every forest-green curtain and roof skylight pushed wide open onto moonlit white paper birches, blue hydrangeas, the wooden birdhouse post, and a small Northern Saw-Whet Owl perched on a stone safety-fence pier beneath Orion—Preston and Rebecca sit side by side under the quilt of Preston's warm-oak Queen bed while his closed clamshell MagnaBook Pro sleeps beside his external display."
+    caption: "Chapter 10, Part 1 — Floating two thousand eight hundred fifty feet up in open sky, a little saw-whet owl keeps watch from the stone fence pier under Orion."
   - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c010-p002-mcc-room804-scissor-arm-magnabook-aac.jpg"
     alt: "Inside Room 804 on Floor 8 of Sterling Plaza's Meridian Community College horticulture lab, Preston sits in his new matte-charcoal manual wheelchair with its brushed-aluminum scissor-arm laptop tray deployed level across his lap holding his MagnaBook Pro and travel mouse, speaking directly with Professor Morales and classmates while Rebecca smiles proudly beside him."
     caption: "Chapter 10, Part 2 — Deploying the scissor-arm tray table in Room 804 so Preston can share his own words directly on campus."
