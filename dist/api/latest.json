@@ -1,35 +1,35 @@
 {
-  "totalUpdates": 189,
+  "totalUpdates": 190,
   "perPage": 10,
   "totalPages": 19,
   "latest": {
-    "number": 189,
-    "slug": "fifty-years-of-meridian-metro-architecture-complete-chap",
-    "title": "Fifty Years of Meridian Metro Architecture & Complete Chapter 4 Artwork",
-    "summary": "Added a five-decade visual tour of Eldridge Metropolitan Transit Authority stations on RaggieSoft Backstage alongside three new Chapter 4 scene illustrations in Rebecca to the Rescue.",
-    "timestamp": "2026-12-24T23:56:25-05:00",
-    "formattedEastern": "Dec 24, 2026, 11:56 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/fifty-years-of-meridian-metro-architecture-complete-chap",
-    "image": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era1a-1974-civic-center-coffered-vault.jpg",
+    "number": 190,
+    "slug": "new-novel-in-ocean-view-archives-bare-rock",
+    "title": "New Novel in Ocean View Archives: Bare Rock",
+    "summary": "Meet Naomi, Ezra, Joel, and Leah Dougan in Bare Rock—a six-chapter companion novel to Rebecca to the Rescue where four siblings inherit a five-level mountain bunker on State Route 20 and rebuild it into an honest bakery, trail hostel, and underground strawberry garden.",
+    "timestamp": "2026-12-25T02:50:26-05:00",
+    "formattedEastern": "Dec 25, 2026, 2:50 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/new-novel-in-ocean-view-archives-bare-rock",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/bare-rock.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era1a-1974-civic-center-coffered-vault.jpg",
-        "alt": "Sweeping subterranean coffered raw-concrete transit vault at Civic Center / Courthouse Station from 1974, glowing with indirect warm cove lighting along terracotta-tiled center island platforms as a fluted stainless-steel Blue Line train arrives.",
-        "caption": "Civic Center / Courthouse Station (1974) — the original vaulted concrete subway era in Downtown Meridian.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/bare-rock.jpg",
+        "alt": "Bare Rock book cover featuring siblings Naomi, Ezra, Joel, and Leah Dougan standing together in warm mountain flannels and leather boots inside their glass-sealed mid-century concrete breeze-block mountain lobby.",
+        "caption": "Bare Rock — Four Stories Up From Underground, now available in Ocean View Archives.",
+        "width": 1200,
+        "height": 630
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c005-p001-b3-alaskan-king-cedar-loft.jpg",
+        "alt": "Inside their rebuilt Level B3 Douglas-fir and exposed granite loft, Joel, Ezra, Leah, and Naomi Dougan relax happily side by side in warm long-sleeved flannel loungewear across their nine-foot-wide solid oak Alaskan King bed.",
+        "caption": "Chapter 5: Trading barefoot concrete and hazard stripes for warm Douglas fir, bare mountain granite, and a nine-by-nine-foot oak Alaskan King bed.",
         "width": 1200,
         "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era3b-2022-anacortes-ferry-timber-terminal.jpg",
-        "alt": "Curved white structural steel and warm Western Red Cedar coastal transit canopy at Anacortes Ferry Station overlooking Salish Sea waters and a green-and-white ferry boat at twilight.",
-        "caption": "Anacortes Ferry Terminal Station (2022) — coastal cedar, curved steel, and glass at the western end of the Orange Line.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-b4-dougan-detention-door-grate-warning.jpg",
-        "alt": "Inside a stark white-painted cinderblock basement room, barefoot siblings Naomi and Ezra Dougan whisper urgently through the small wire-mesh inspection window of a hazard-striped steel door to Preston Fletcher on the corridor side.",
-        "caption": "Chapter 4, Part 3 of Rebecca to the Rescue — Naomi and Ezra Dougan warning Preston through the lower-corridor steel door grate.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c006-p001-b2-real-strawberries-underground-greens.jpg",
+        "alt": "Inside the rebuilt Level B2 Underground Greens conservatory, nineteen-year-old Preston Fletcher sits smiling in his folding wheelchair planting living white-blossomed alpine strawberries into a thirty-inch raised cedar soil bed alongside Rebecca Fletcher and Leah and Naomi Dougan.",
+        "caption": "Chapter 6: Real soil and living alpine strawberries replace plastic daisies when Preston and Rebecca Fletcher visit Milepost 124 Outpost in spring.",
         "width": 1200,
         "height": 675
       }
