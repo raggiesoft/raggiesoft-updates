@@ -1,35 +1,35 @@
 {
-  "totalUpdates": 190,
+  "totalUpdates": 192,
   "perPage": 10,
-  "totalPages": 19,
+  "totalPages": 20,
   "latest": {
-    "number": 190,
-    "slug": "new-novel-in-ocean-view-archives-bare-rock",
-    "title": "New Novel in Ocean View Archives: Bare Rock",
-    "summary": "Meet Naomi, Ezra, Joel, and Leah Dougan in Bare Rock—a six-chapter companion novel to Rebecca to the Rescue where four siblings inherit a five-level mountain bunker on State Route 20 and rebuild it into an honest bakery, trail hostel, and underground strawberry garden.",
-    "timestamp": "2026-12-25T02:50:26-05:00",
-    "formattedEastern": "Dec 25, 2026, 2:50 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/new-novel-in-ocean-view-archives-bare-rock",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/bare-rock.jpg",
+    "number": 192,
+    "slug": "1974-cascade-folded-plate-subway-vaults-the-level-b8-nin",
+    "title": "1974 Cascade Folded-Plate Subway Vaults & The Level B8 Nineties Food Court Threshold",
+    "summary": "Updated EMTA's 1974 underground stations with original Pacific Northwest folded-plate concrete and 1974 bronze-door elevators, added Sterling Plaza's Level B8 1974-to-1990s Mall Food Court threshold and rolling security grille, and synced Chapter 4 with Taylor, Andy, Cindy, and Cassie Dougan.",
+    "timestamp": "2026-12-25T09:53:49-05:00",
+    "formattedEastern": "Dec 25, 2026, 9:53 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/1974-cascade-folded-plate-subway-vaults-the-level-b8-nin",
+    "image": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era1a-1974-civic-center-coffered-vault.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/bare-rock.jpg",
-        "alt": "Bare Rock book cover featuring siblings Naomi, Ezra, Joel, and Leah Dougan standing together in warm mountain flannels and leather boots inside their glass-sealed mid-century concrete breeze-block mountain lobby.",
-        "caption": "Bare Rock — Four Stories Up From Underground, now available in Ocean View Archives.",
-        "width": 1200,
-        "height": 630
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c005-p001-b3-alaskan-king-cedar-loft.jpg",
-        "alt": "Inside their rebuilt Level B3 Douglas-fir and exposed granite loft, Joel, Ezra, Leah, and Naomi Dougan relax happily side by side in warm long-sleeved flannel loungewear across their nine-foot-wide solid oak Alaskan King bed.",
-        "caption": "Chapter 5: Trading barefoot concrete and hazard stripes for warm Douglas fir, bare mountain granite, and a nine-by-nine-foot oak Alaskan King bed.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-era1a-1974-civic-center-coffered-vault.jpg",
+        "alt": "Underground at 1974 Civic Center / Courthouse Station, angular Pacific Northwest folded-plate Douglas-fir board-formed concrete mountain-ridge girders, warm cedar-slat bays, and split-faced basalt walls with a 1974 geometric ceramic frieze frame a solid 1974 concrete-and-bronze elevator tower labeled Station Entrance and a Blue Line train.",
+        "caption": "Civic Center / Courthouse Station (1974) — Pacific Northwest folded-plate concrete, cedar acoustic slats, basalt walls, and an authentic 1974 solid metal-door elevator.",
         "width": 1200,
         "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c006-p001-b2-real-strawberries-underground-greens.jpg",
-        "alt": "Inside the rebuilt Level B2 Underground Greens conservatory, nineteen-year-old Preston Fletcher sits smiling in his folding wheelchair planting living white-blossomed alpine strawberries into a thirty-inch raised cedar soil bed alongside Rebecca Fletcher and Leah and Naomi Dougan.",
-        "caption": "Chapter 6: Real soil and living alpine strawberries replace plastic daisies when Preston and Rebecca Fletcher visit Milepost 124 Outpost in spring.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/sterling-plaza-b8-fare-control-1990s-food-court.jpg",
+        "alt": "On Level B8 of Sterling Plaza Station, paid-zone escalators and the platform elevator sit behind glass fare gates beside the brushed-brass EMTA Express Elevator to the Ground Floor Lobby, while across a brass floor seam under an overhead rolling metal security grille the station opens directly into the bright teal-and-coral tile and neon space-frame coves of the 1990s Mall Food Court.",
+        "caption": "Sterling Plaza Station Entrance (Level B8) — where 1974 brutalist concrete meets the 1990s Mall Food Court across an overhead rolling security grille.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-b9-metro-platform-center-elevator-arrival.jpg",
+        "alt": "On the open-track upper-level Orange and Yellow Line platform at Sterling Plaza Station, Preston Fletcher rolls his chrome folding wheelchair toward the open center-platform elevator labeled Station Entrance and Red, Silver & Blue Lines ahead of paid-zone escalators while Rebecca smiles beside him.",
+        "caption": "Rebecca to the Rescue Chapter 9 — Preston and Rebecca arriving on Sterling Plaza's open-track upper platform.",
         "width": 1200,
         "height": 675
       }
