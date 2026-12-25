@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 186,
+  "totalUpdates": 187,
   "perPage": 10,
   "totalPages": 19,
   "latest": {
-    "number": 186,
-    "slug": "the-wheel-and-the-wrench-how-holly-evan-and-tyler-keep-t",
-    "title": "The Wheel and the Wrench: How Holly, Evan, and Tyler Keep the Rolling Sanctuary Running",
-    "summary": "Updated The Stardust Engine novels, Fleet & Band profiles, Backstage dossiers, and the Lore Encyclopedia with the family's post-1990 driving and in-house mechanic rule.",
-    "timestamp": "2026-12-24T21:42:31-05:00",
-    "formattedEastern": "Dec 24, 2026, 9:42 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/the-wheel-and-the-wrench-how-holly-evan-and-tyler-keep-t",
-    "image": "https://assets.raggiesoft.com/stardust-engine/images/fleet/2002-sainte-claire-45h3-iron-horse.jpg",
+    "number": 187,
+    "slug": "ten-new-raggiesoft-backstage-features-across-rebecca-bar",
+    "title": "Ten New RaggieSoft Backstage Features Across Rebecca, Bare Rock & Sterling Plaza",
+    "summary": "Launched companion RaggieSoft Backstage shelves and world guides for Rebecca to the Rescue, Bare Rock, Milepost 124 Outpost, Eldridge–Meridian Transit Authority, and 135-story Sterling Plaza.",
+    "timestamp": "2026-12-24T21:48:05-05:00",
+    "formattedEastern": "Dec 24, 2026, 9:48 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/ten-new-raggiesoft-backstage-features-across-rebecca-bar",
+    "image": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/rebecca-taproot-grotto-smart-vault.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/stardust-engine/images/fleet/2002-sainte-claire-45h3-iron-horse.jpg",
-        "alt": "The Stardust Engine's 2002 Sainte-Claire 45H3 stainless-steel motorcoach The Iron Horse with its mid-ship hydraulic wheelchair lift deployed.",
-        "caption": "Inside the heated maintenance bay at Stardust Studios, Tyler Wright, Evan Wright, and Holly O'Connell don't just hold commercial licenses to drive The Iron Horse and the Progress Street shuttles—all three are qualified mechanics who inspect and repair every engine, airbrake line, and wheelchair lift themselves.",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/rebecca-taproot-grotto-smart-vault.jpg",
+        "alt": "Beneath the massive living root buttresses of Rebecca Fletcher's ancient beanstalk-tree trunk sits a dry concrete smart-home relay vault and brushed-steel elevator landing beside a clear emerald taproot mineral spring pool.",
+        "caption": "Inside Level B1 of Rebecca Fletcher's 2,850-foot beanstalk sanctuary: the Taproot Grotto and local light-alert relay vault.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
