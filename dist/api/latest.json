@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 185,
+  "totalUpdates": 186,
   "perPage": 10,
   "totalPages": 19,
   "latest": {
-    "number": 185,
-    "slug": "submerging-the-iceberg-ten-quiet-years-inside-stardust-s",
-    "title": "Submerging the Iceberg: Ten Quiet Years Inside Stardust Studios (2005–2015)",
-    "summary": "Three new Book 5 chapters of The Stardust Engine and a companion Backstage story reveal how Holly O'Connell spent the band's ten-year hiatus building their quiet Blacksburg and Century City sanctuary ahead of Reignition.",
-    "timestamp": "2026-12-24T21:12:15-05:00",
-    "formattedEastern": "Dec 24, 2026, 9:12 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/submerging-the-iceberg-ten-quiet-years-inside-stardust-s",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2015-reignition/album-art.jpg",
+    "number": 186,
+    "slug": "the-wheel-and-the-wrench-how-holly-evan-and-tyler-keep-t",
+    "title": "The Wheel and the Wrench: How Holly, Evan, and Tyler Keep the Rolling Sanctuary Running",
+    "summary": "Updated The Stardust Engine novels, Fleet & Band profiles, Backstage dossiers, and the Lore Encyclopedia with the family's post-1990 driving and in-house mechanic rule.",
+    "timestamp": "2026-12-24T21:42:31-05:00",
+    "formattedEastern": "Dec 24, 2026, 9:42 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/the-wheel-and-the-wrench-how-holly-evan-and-tyler-keep-t",
+    "image": "https://assets.raggiesoft.com/stardust-engine/images/fleet/2002-sainte-claire-45h3-iron-horse.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2015-reignition/album-art.jpg",
-        "alt": "Album cover artwork for The Stardust Engine's 2015 return record Reignition.",
-        "caption": "Six weeks before Reignition arrived in autumn 2015, Holly O'Connell gathered Ryan, Cassidy, Evan, and Tyler inside The Bridge at Stardust Studios to sign the quiet paperwork that inspired Track 3, 'The Iceberg: Submerged.'",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/stardust-engine/images/fleet/2002-sainte-claire-45h3-iron-horse.jpg",
+        "alt": "The Stardust Engine's 2002 Sainte-Claire 45H3 stainless-steel motorcoach The Iron Horse with its mid-ship hydraulic wheelchair lift deployed.",
+        "caption": "Inside the heated maintenance bay at Stardust Studios, Tyler Wright, Evan Wright, and Holly O'Connell don't just hold commercial licenses to drive The Iron Horse and the Progress Street shuttles—all three are qualified mechanics who inspect and repair every engine, airbrake line, and wheelchair lift themselves.",
+        "width": 1376,
+        "height": 768
       }
     ]
   }
