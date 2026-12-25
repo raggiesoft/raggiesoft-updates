@@ -7,9 +7,9 @@ areas:
   - "Websites"
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
-  - url: "https://assets.raggiesoft.com/portfolio/images/case-studies/case-09-rejected-lobby-freight-door.jpg"
-    alt: "Early rejected architectural draft where an industrial steel freight elevator entrance and wooden dolly were placed directly beside the red carpet of a public lobby shaft"
-    caption: "Before human review: when asked for a freight elevator alongside a passenger elevator, the first automated draft placed an industrial freight door right onto the public lobby carpet."
+  - url: "https://assets.raggiesoft.com/portfolio/images/case-studies/case-09-rejected-dual-door-elevator-shaft.jpg"
+    alt: "Rejected architectural draft showing both a gold passenger elevator door on the front of the concrete shaft and an industrial steel freight elevator door with a wooden dolly cut directly into the 90-degree right side of that exact same shaft in the public lobby"
+    caption: "Before human review: the automated draft put the gold passenger door on the front face and the industrial freight door around the 90-degree side wall of the exact same concrete shaft right in the carpeted lobby."
     href: "https://michaelpragsdale.com/case-studies/agentic-multimodal-accessibility"
   - url: "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/milepost-124-peelle-vertical-freight-bay.jpg"
     alt: "Corrected architectural plate showing a dedicated concrete shipping and receiving loading dock with roll-up bay doors, stacked pallets, a platform scale, and its own separate freight elevator"
