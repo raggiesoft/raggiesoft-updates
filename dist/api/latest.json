@@ -1,28 +1,21 @@
 {
-  "totalUpdates": 180,
+  "totalUpdates": 181,
   "perPage": 10,
-  "totalPages": 18,
+  "totalPages": 19,
   "latest": {
-    "number": 180,
-    "slug": "unified-downtown-meridian-skyline-updated-fortress-in-th",
-    "title": "Unified Downtown Meridian Skyline & Updated Fortress in the Clouds Cover",
-    "summary": "Refined the hundred-thirty-five-story Sterling Plaza tower to blend naturally into the Downtown Meridian City skyline across both Rebecca to the Rescue and the refreshed Fortress in the Clouds cover.",
-    "timestamp": "2026-12-24T19:23:17-05:00",
-    "formattedEastern": "Dec 24, 2026, 7:23 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/unified-downtown-meridian-skyline-updated-fortress-in-th",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/library-hero/ashley-tower.jpg",
+    "number": 181,
+    "slug": "washington-state-front-bike-racks-accessible-sidewalk-ra",
+    "title": "Washington State Front Bike Racks & Accessible Sidewalk Ramps on Route 348",
+    "summary": "Updated the Route 348 Forest Point morning boarding illustration in Chapter 8 of Rebecca to the Rescue with a front-mounted stainless three-bike rack, continuous sidewalks, and corner curb ramps.",
+    "timestamp": "2026-12-24T19:40:20-05:00",
+    "formattedEastern": "Dec 24, 2026, 7:40 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/washington-state-front-bike-racks-accessible-sidewalk-ra",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/library-hero/ashley-tower.jpg",
-        "alt": "Looking steeply up the stepped warm-grey granite and dark-bronze glass facade of hundred-thirty-five-story Sterling Plaza into swirling Pacific Northwest storm clouds beneath the classic serif title Fortress in the Clouds.",
-        "caption": "Refreshed cover artwork for Fortress in the Clouds featuring the stepped granite-and-bronze silhouette of Sterling Plaza.",
-        "width": 2400,
-        "height": 1260
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p001-courthouse-plaza-fletcher-name-restored.jpg",
-        "alt": "Outside on the sunlit granite plaza of Eldridge County Superior Court with the stepped granite-and-bronze tower of Sterling Plaza rising naturally in the downtown distance, nineteen-year-old Preston Fletcher beams in his wheelchair trading a joyful double high-five with his sister Rebecca Evelyn Fletcher while their proud parents Martin and Evelyn smile beside them.",
-        "caption": "Chapter 7 of Rebecca to the Rescue — Rebecca and Preston celebrate on the courthouse plaza with the refined Downtown Meridian tower three blocks behind them.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c008-p001-route-348-forest-point-ramp-boarding.jpg",
+        "alt": "At the evergreen bus shelter at Forest Point Drive Northeast, a forty-foot green-and-silver Meridian Transit Authority Route 348 bus equipped with a folded stainless-steel three-bike rack across its front bumper lowers its curbside ramp onto a continuous sidewalk as Preston rolls aboard independently while Rebecca smiles behind him.",
+        "caption": "Chapter 8 — Route 348 at Forest Point Drive Northeast, complete with a folded stainless-steel three-bike rack across the front bumper and continuous ramped intersection sidewalks.",
         "width": 1200,
         "height": 675
       }
