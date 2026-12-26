@@ -1,16 +1,31 @@
 {
-  "totalUpdates": 200,
+  "totalUpdates": 201,
   "perPage": 10,
-  "totalPages": 20,
+  "totalPages": 21,
   "latest": {
-    "number": 200,
-    "slug": "meridian-elevated-viaducts-salish-sea-horizons-in-ruby-m",
-    "title": "Meridian Elevated Viaducts & Salish Sea Horizons in Ruby Mountain",
-    "summary": "Connected Johnny Vance's mainland journey in Ruby Mountain across Meridian City's elevated green steel highway viaducts and Birdsview gateway, alongside new Bellingham transit and Salish Sea University worldbuilding.",
-    "timestamp": "2026-12-26T10:49:31-05:00",
-    "formattedEastern": "Dec 26, 2026, 10:49 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/meridian-elevated-viaducts-salish-sea-horizons-in-ruby-m",
-    "image": null,
-    "images": []
+    "number": 201,
+    "slug": "rebecca-to-the-rescue-chapter-2-grows-with-authentic-bea",
+    "title": "Rebecca to the Rescue Chapter 2 Grows With Authentic Bear Hugs, Cozy Sunday Cuddles & Meridian Orange Line Rides",
+    "summary": "Expanded Chapter 2 of Rebecca to the Rescue to thirteen chronological high-school scenes with five new hug-and-cuddle illustrations, unbreakable sibling hello-and-goodbye hugs, and updated Meridian Orange Line train displays and first-person station announcements.",
+    "timestamp": "2026-12-26T12:28:31-05:00",
+    "formattedEastern": "Dec 26, 2026, 12:28 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-chapter-2-grows-with-authentic-bea",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p012b-twelfth-grade-orange-line-metro-cuddle.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p012b-twelfth-grade-orange-line-metro-cuddle.jpg",
+        "alt": "Inside a sunlit stainless-steel Meridian Orange Line railcar gliding along the tree-lined Interstate 96 median with a center ceiling sign announcing Next Station: Eldridge Creek and an arrow pointing left to the opening doors, seventeen-year-old Preston sits in his manual wheelchair while Kendra cuddles warmly against his shoulder.",
+        "caption": "Car Three on the Meridian Orange Line — featuring the new center ceiling Next Station & Doors arrow sign, active-side Doors This Side indicator, and Preston & Kendra's quiet Saturday ride home from the waterfront.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p011-fletcher-foyer-sibling-greeting-hug.jpg",
+        "alt": "Inside the Fletchers' zero-step craftsman front foyer overlooking blooming purple lavender, seventeen-year-old Preston wraps both arms around newlywed older sister Rebecca in their warm hello bear hug while Kendra smiles affectionately nearby.",
+        "caption": "Hello hugs and goodbye hugs — Preston and Rebecca's unbreakable sibling tradition in the Fletchers' craftsman foyer.",
+        "width": 1344,
+        "height": 756
+      }
+    ]
   }
 }
