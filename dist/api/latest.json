@@ -1,37 +1,30 @@
 {
-  "totalUpdates": 197,
+  "totalUpdates": 198,
   "perPage": 10,
   "totalPages": 20,
   "latest": {
-    "number": 197,
-    "slug": "seven-sleeves-on-the-listening-table-custom-disc-covers",
-    "title": "Seven Sleeves on the Listening Table: Custom Disc Covers & Individual Disc Booklets for From Plastic Sky to Emancipation",
-    "summary": "Hallie and Jonah lay out all seven square disc sleeves across the Cloudbrook Hollow table—introducing custom artwork for Sunset Boulevard Neon, Draper & Progress Blueprints, and Without the Leash alongside dedicated liner-note pages for every disc in The Stardust Engine's 73-song Emancipation box set.",
-    "timestamp": "2026-12-26T01:10:41-05:00",
-    "formattedEastern": "Dec 26, 2026, 1:10 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/seven-sleeves-on-the-listening-table-custom-disc-covers",
-    "image": "https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-5-draper-and-progress-blueprints.jpg",
+    "number": 198,
+    "slug": "rebecca-to-the-rescue-chapter-2-high-school-lab-partners",
+    "title": "Rebecca to the Rescue Chapter 2: High-School Lab Partners, Raised Tomato Beds & Class of 2023 Graduation",
+    "summary": "Expanded Chapter 2 of Rebecca to the Rescue with two new illustrated high-school story parts following Preston and Kendra from eleventh-grade chemistry labs and Saturday tomato staking through their Class of 2023 backyard graduation barbecue.",
+    "timestamp": "2026-12-26T09:55:47-05:00",
+    "formattedEastern": "Dec 26, 2026, 9:55 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-chapter-2-high-school-lab-partners",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p002-eleventh-grade-dignity-and-nonverbal-fluency.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-5-draper-and-progress-blueprints.jpg",
-        "alt": "Album cover for Disc 5 of From Plastic Sky to Emancipation: Draper & Progress Blueprints by The Stardust Engine, showing Aunt Martha's walnut upright piano, Ryan's steel-string acoustic guitar, Holly's shoebox cassette recorder with the red Record key pressed, a coin-filled mason jar, a blue starship blueprint, and a steaming mug of hot chocolate.",
-        "caption": "Disc 5 — Draper & Progress Blueprints: Aunt Martha's walnut upright piano, Ryan's acoustic guitar, Holly's shoebox cassette deck with Record pressed down, the $150 keyboard mason jar, and hot chocolate.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p002-eleventh-grade-dignity-and-nonverbal-fluency.jpg",
+        "alt": "Inside the sunny Eldridge High School science classroom, sixteen-year-old Kendra Sloane in a soft teal cardigan stands calmly beside Preston Fletcher's wheelchair gesturing toward his plotted titration graph as a substitute teacher looks down in respectful realization.",
+        "caption": "Chapter 2, Part 2 — Standing up for Preston's chemistry calculations in eleventh grade.",
+        "width": 1344,
+        "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-4-sunset-boulevard-neon.jpg",
-        "alt": "Album cover for Disc 4 of From Plastic Sky to Emancipation: Sunset Boulevard Neon by The Stardust Engine, showing a translucent magenta-and-cyan 12-inch remix vinyl record spinning on a dark DJ turntable beside a 7-inch open-reel promo tape with white splicing tape.",
-        "caption": "Disc 4 — Sunset Boulevard Neon: Twelve-inch nightclub remix vinyl spinning under late-1980s neon palm reflections beside a razor-spliced broadcast promo reel.",
-        "width": 1024,
-        "height": 1024
-      },
-      {
-        "url": "https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-6-without-the-leash.jpg",
-        "alt": "Album cover for Disc 6 of From Plastic Sky to Emancipation: Without the Leash by The Stardust Engine, showing an unbranded cherry-sunburst electric guitar plugged into a glowing vacuum-tube rock amplifier stack beside two-tier analog synthesizers and an un-muted mixing console.",
-        "caption": "Disc 6 — Without the Leash: Every guitar amplifier, two-tier synthesizer, and studio fader pushed wide open under cosmic starlight.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p003-senior-graduation-backyard-terrace-bbq.jpg",
+        "alt": "Out on the sunny flagstone backyard terrace of the Fletchers' craftsman ranch house beside the raised cedar strawberry beds, seventeen-year-old Preston in his wheelchair and seventeen-year-old Kendra wear matching navy Class of 2023 graduation caps and gowns while Rebecca snaps their photo and Evelyn and Martin applaud.",
+        "caption": "Chapter 2, Part 3 — Celebrating Class of 2023 graduation day on the backyard stone terrace.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }

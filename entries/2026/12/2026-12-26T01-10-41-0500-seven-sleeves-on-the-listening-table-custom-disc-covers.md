@@ -2,7 +2,7 @@
 timestamp: "2026-12-26T01:10:41-05:00"
 slug: "seven-sleeves-on-the-listening-table-custom-disc-covers"
 title: "Seven Sleeves on the Listening Table: Custom Disc Covers & Individual Disc Booklets for From Plastic Sky to Emancipation"
-summary: "Hallie and Jonah lay out all seven square disc sleeves across the Cloudbrook Hollow table—introducing custom artwork for Sunset Boulevard Neon, Draper & Progress Blueprints, and Without the Leash alongside dedicated liner-note pages for every disc in The Stardust Engine's 73-song Emancipation box set."
+summary: "Hallie and Jonah lay out all seven square disc sleeves across the Cloudbrook Hollow table—introducing custom artwork for Sunset Boulevard Neon, Draper & Progress Blueprints, and Without the Leash alongside dedicated liner-note pages for every disc in The Stardust Engine's 72-song Emancipation box set."
 areas:
   - "Websites"
 byline: "Hallie Sutton & Jonah Holbrook"
