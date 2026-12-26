@@ -1,23 +1,30 @@
 {
-  "totalUpdates": 206,
+  "totalUpdates": 207,
   "perPage": 10,
   "totalPages": 21,
   "latest": {
-    "number": 206,
-    "slug": "double-tap-cleared-to-fly-stream-the-flight-path-live-wi",
-    "title": "Double-Tap, Cleared to Fly: Stream 'The Flight Path' Live With Crimson Node, 300 Horns & Gordy's Final Mix",
-    "summary": "Hallie and Jonah raise two steaming mugs of hot chocolate as Song #60 of Live at the Crucible—a seven-minute-and-seventeen-second stadium finale uniting The Stardust Engine, Crimson Node, all 300 CPI Marching Forgers, and retiring sound engineer Gordy alongside Matt, Sarah, and Holly at the mixing board—goes live in The Listening Room!",
-    "timestamp": "2026-12-26T14:31:07-05:00",
-    "formattedEastern": "Dec 26, 2026, 2:31 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/double-tap-cleared-to-fly-stream-the-flight-path-live-wi",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-operation-anvil/album-art.jpg",
+    "number": 207,
+    "slug": "nineteen-years-of-pink-health-inspector-slips-across-reb",
+    "title": "Nineteen Years of Pink Health-Inspector Slips Across Rebecca to the Rescue and Bare Rock",
+    "summary": "Expanded both Eldridge County companion novels with parallel county health-inspector Initiative 901 breeze-block scenes, new illustrations, and Rebecca's upgraded sixteen-inch MagnaBook Pro.",
+    "timestamp": "2026-12-26T15:02:16-05:00",
+    "formattedEastern": "Dec 26, 2026, 3:02 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/nineteen-years-of-pink-health-inspector-slips-across-reb",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p002-health-inspector-i901-breeze-block-logs.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-operation-anvil/album-art.jpg",
-        "alt": "Live at the Crucible: Operation Anvil cover artwork showing blazing fourth-quarter stadium floodlights, rainbow crowd wristbands, 300 Marching Forgers on stage, and midnight fireworks over Gothic limestone arches",
-        "caption": "Now streaming on Live at the Crucible and Live at the Crucible: Operation Anvil — 'The Flight Path (feat. Crimson Node)' (7:17), featuring 300 Marching Forgers and Gordy's final soundboard mix alongside Matt, Sarah, and Holly.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p002-health-inspector-i901-breeze-block-logs.jpg",
+        "alt": "Around the warm round oak dining table in Rebecca's sky-cottage kitchen over steaming soup bowls with her sixteen-inch MagnaBook Pro open on the white desk behind Preston, Preston taps bright-pink Initiative 901 county violation sheets alongside Rebecca, Evelyn, and Martin.",
+        "caption": "Rebecca to the Rescue (Chapter 7, Part 2) — Preston, Rebecca, Evelyn, and Martin uncover nineteen years of bright-pink county health-inspector Initiative 901 citations around the sky-cottage dining table.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c003-p001-health-inspector-i901-breeze-block-logs.jpg",
+        "alt": "On the red carpet of the unglazed 1964 concrete breeze-block ground-floor lobby beside the curved-glass gift-shop counter and small wooden No Smoking sign, Andy, Cindy, Taylor, and Cassie Dougan examine nineteen years of bright-pink county health-inspector citations.",
+        "caption": "Bare Rock (Chapter 3, Part 1) — Andy, Cindy, Taylor, and Cassie discover the exact same nineteen-year pink Initiative 901 violation stack pushing them to glaze the freezing ground-floor breeze blocks.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
