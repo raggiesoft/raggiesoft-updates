@@ -1,30 +1,37 @@
 {
-  "totalUpdates": 198,
+  "totalUpdates": 199,
   "perPage": 10,
   "totalPages": 20,
   "latest": {
-    "number": 198,
-    "slug": "rebecca-to-the-rescue-chapter-2-high-school-lab-partners",
-    "title": "Rebecca to the Rescue Chapter 2: High-School Lab Partners, Raised Tomato Beds & Class of 2023 Graduation",
-    "summary": "Expanded Chapter 2 of Rebecca to the Rescue with two new illustrated high-school story parts following Preston and Kendra from eleventh-grade chemistry labs and Saturday tomato staking through their Class of 2023 backyard graduation barbecue.",
-    "timestamp": "2026-12-26T09:55:47-05:00",
-    "formattedEastern": "Dec 26, 2026, 9:55 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-chapter-2-high-school-lab-partners",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p002-eleventh-grade-dignity-and-nonverbal-fluency.jpg",
+    "number": 199,
+    "slug": "sunset-boulevard-neon-draper-progress-blueprints-and-wit",
+    "title": "Sunset Boulevard Neon, Draper & Progress Blueprints, and Without the Leash Arrive as Standalone Albums",
+    "summary": "All three archival bonus discs from The Stardust Engine's From Plastic Sky to Emancipation box set are now available to stream and download as their own standalone albums in The Listening Room—while preserving the 2016 Crucible debut of Ignition!",
+    "timestamp": "2026-12-26T10:05:54-05:00",
+    "formattedEastern": "Dec 26, 2026, 10:05 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/sunset-boulevard-neon-draper-progress-blueprints-and-wit",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-sunset-boulevard-neon/album-art.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p002-eleventh-grade-dignity-and-nonverbal-fluency.jpg",
-        "alt": "Inside the sunny Eldridge High School science classroom, sixteen-year-old Kendra Sloane in a soft teal cardigan stands calmly beside Preston Fletcher's wheelchair gesturing toward his plotted titration graph as a substitute teacher looks down in respectful realization.",
-        "caption": "Chapter 2, Part 2 — Standing up for Preston's chemistry calculations in eleventh grade.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-sunset-boulevard-neon/album-art.jpg",
+        "alt": "Cover artwork for Sunset Boulevard Neon by The Stardust Engine, showing a glowing magenta-and-cyan twelve-inch vinyl record on a midnight turntable beside a spliced promo reel.",
+        "caption": "Sunset Boulevard Neon gathers all eight 1987–1989 twelve-inch club mixes, tape-delay dubs, confiscated radio splices, and the six-minute Chain Reaction Arena Mix.",
+        "width": 1024,
+        "height": 1024
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p003-senior-graduation-backyard-terrace-bbq.jpg",
-        "alt": "Out on the sunny flagstone backyard terrace of the Fletchers' craftsman ranch house beside the raised cedar strawberry beds, seventeen-year-old Preston in his wheelchair and seventeen-year-old Kendra wear matching navy Class of 2023 graduation caps and gowns while Rebecca snaps their photo and Evelyn and Martin applaud.",
-        "caption": "Chapter 2, Part 3 — Celebrating Class of 2023 graduation day on the backyard stone terrace.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-draper-and-progress-blueprints/album-art.jpg",
+        "alt": "Cover artwork for Draper & Progress Blueprints by The Stardust Engine, showing Aunt Martha's walnut upright piano, Ryan's acoustic guitar, Holly's shoebox cassette recorder, a coin-filled mason jar, starship blueprint, and a mug of hot chocolate.",
+        "caption": "Draper & Progress Blueprints presents seventeen early 1979–1989 home cassette recordings taped by Holly O'Connell—keeping the band's 1986 stadium entrance anthem sealed inside The Crucible until its 2016 homecoming.",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-without-the-leash/album-art.jpg",
+        "alt": "Cover artwork for Without the Leash by The Stardust Engine, showing an unbranded cherry-sunburst electric guitar plugged into a glowing tube amplifier stack beside two-tier analog synthesizers and an un-muted studio mixing console.",
+        "caption": "Without the Leash un-mutes all ten uncensored 1987–1989 rock restorations, the shelved Band Club Mix, both halves of Empty Arenas back-to-back, and the 1992 emancipation demos.",
+        "width": 1024,
+        "height": 1024
       }
     ]
   }
