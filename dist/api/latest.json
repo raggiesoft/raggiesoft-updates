@@ -1,28 +1,35 @@
 {
-  "totalUpdates": 196,
+  "totalUpdates": 197,
   "perPage": 10,
   "totalPages": 20,
   "latest": {
-    "number": 196,
-    "slug": "the-emancipation-box-set-dossier-novel-scenes-box-sets-s",
-    "title": "The Emancipation Box Set Dossier, Novel Scenes, Box Sets Shelf & Other Versions",
-    "summary": "Launched the complete 7-disc, 73-song From Plastic Sky to Emancipation showcase at stardust.raggiesoft.com/emancipation-box-set, expanded The Stardust Engine novel and RaggieSoft Backstage Music Vault, and added dedicated Box Sets shelves plus Apple Music-style Other Versions switching across The Listening Room.",
-    "timestamp": "2026-12-26T00:29:36-05:00",
-    "formattedEastern": "Dec 26, 2026, 12:29 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/the-emancipation-box-set-dossier-novel-scenes-box-sets-s",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-from-plastic-sky-to-emancipation/album-art.jpg",
+    "number": 197,
+    "slug": "seven-sleeves-on-the-listening-table-custom-disc-covers",
+    "title": "Seven Sleeves on the Listening Table: Custom Disc Covers & Individual Disc Booklets for From Plastic Sky to Emancipation",
+    "summary": "Hallie and Jonah lay out all seven square disc sleeves across the Cloudbrook Hollow table—introducing custom artwork for Sunset Boulevard Neon, Draper & Progress Blueprints, and Without the Leash alongside dedicated liner-note pages for every disc in The Stardust Engine's 73-song Emancipation box set.",
+    "timestamp": "2026-12-26T01:10:41-05:00",
+    "formattedEastern": "Dec 26, 2026, 1:10 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/seven-sleeves-on-the-listening-table-custom-disc-covers",
+    "image": "https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-5-draper-and-progress-blueprints.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-from-plastic-sky-to-emancipation/album-art.jpg",
-        "alt": "Box set cover artwork for From Plastic Sky to Emancipation by The Stardust Engine, celebrating twenty years of family-owned master recordings.",
-        "caption": "From Plastic Sky to Emancipation — All 7 discs and 73 songs documented track-by-track at stardust.raggiesoft.com/emancipation-box-set.",
+        "url": "https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-5-draper-and-progress-blueprints.jpg",
+        "alt": "Album cover for Disc 5 of From Plastic Sky to Emancipation: Draper & Progress Blueprints by The Stardust Engine, showing Aunt Martha's walnut upright piano, Ryan's steel-string acoustic guitar, Holly's shoebox cassette recorder with the red Record key pressed, a coin-filled mason jar, a blue starship blueprint, and a steaming mug of hot chocolate.",
+        "caption": "Disc 5 — Draper & Progress Blueprints: Aunt Martha's walnut upright piano, Ryan's acoustic guitar, Holly's shoebox cassette deck with Record pressed down, the $150 keyboard mason jar, and hot chocolate.",
         "width": 1024,
         "height": 1024
       },
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-live-in-minneapolis/album-art.jpg",
-        "alt": "Concert cover artwork for Live in Minneapolis (October 17, 1989 at Northern Lakes Arena) showing Ryan, Cassidy, Evan, and Tyler performing onstage before a packed Twin Cities arena crowd.",
-        "caption": "Live in Minneapolis — Where Ryan's onstage family introduction caught fifteen thousand Twin Cities fans completely off guard seventy-two hours after Chicago.",
+        "url": "https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-4-sunset-boulevard-neon.jpg",
+        "alt": "Album cover for Disc 4 of From Plastic Sky to Emancipation: Sunset Boulevard Neon by The Stardust Engine, showing a translucent magenta-and-cyan 12-inch remix vinyl record spinning on a dark DJ turntable beside a 7-inch open-reel promo tape with white splicing tape.",
+        "caption": "Disc 4 — Sunset Boulevard Neon: Twelve-inch nightclub remix vinyl spinning under late-1980s neon palm reflections beside a razor-spliced broadcast promo reel.",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "url": "https://assets.raggiesoft.com/stardust-engine/images/emancipation-box-set/disc-6-without-the-leash.jpg",
+        "alt": "Album cover for Disc 6 of From Plastic Sky to Emancipation: Without the Leash by The Stardust Engine, showing an unbranded cherry-sunburst electric guitar plugged into a glowing vacuum-tube rock amplifier stack beside two-tier analog synthesizers and an un-muted mixing console.",
+        "caption": "Disc 6 — Without the Leash: Every guitar amplifier, two-tier synthesizer, and studio fader pushed wide open under cosmic starlight.",
         "width": 1024,
         "height": 1024
       }
