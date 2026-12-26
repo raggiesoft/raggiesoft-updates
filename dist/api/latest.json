@@ -1,37 +1,23 @@
 {
-  "totalUpdates": 205,
+  "totalUpdates": 206,
   "perPage": 10,
   "totalPages": 21,
   "latest": {
-    "number": 205,
-    "slug": "two-fingers-on-door-close-prestons-freight-elevator-esca",
-    "title": "Two Fingers on Door Close: Preston's Freight-Elevator Escape & Rebecca's Marblemount Rescue in Rebecca to the Rescue",
-    "summary": "Expanded Chapter 5 of Rebecca to the Rescue into a three-part real-time mountain rescue—featuring Preston's childhood one-five-nine telephone emergency signal, his tense escape up the service freight elevator, Rebecca's run from Cascade Gorge Hardware & Garden in Marblemount, her fierce front-door showdown, and CascadePass express-lane lore.",
-    "timestamp": "2026-12-26T14:19:40-05:00",
-    "formattedEastern": "Dec 26, 2026, 2:19 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/two-fingers-on-door-close-prestons-freight-elevator-esca",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-b4-freight-elevator-two-fingers-door-close.jpg",
+    "number": 206,
+    "slug": "double-tap-cleared-to-fly-stream-the-flight-path-live-wi",
+    "title": "Double-Tap, Cleared to Fly: Stream 'The Flight Path' Live With Crimson Node, 300 Horns & Gordy's Final Mix",
+    "summary": "Hallie and Jonah raise two steaming mugs of hot chocolate as Song #60 of Live at the Crucible—a seven-minute-and-seventeen-second stadium finale uniting The Stardust Engine, Crimson Node, all 300 CPI Marching Forgers, and retiring sound engineer Gordy alongside Matt, Sarah, and Holly at the mixing board—goes live in The Listening Room!",
+    "timestamp": "2026-12-26T14:31:07-05:00",
+    "formattedEastern": "Dec 26, 2026, 2:31 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/double-tap-cleared-to-fly-stream-the-flight-path-live-wi",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-operation-anvil/album-art.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-b4-freight-elevator-two-fingers-door-close.jpg",
-        "alt": "Inside the steel freight elevator cab on Level B4 of Mount Horeb Tabernacle, nineteen-year-old Preston sits in his manual wheelchair pressing two fingers side by side onto the continuous-pressure Door Close button as the vertical steel blades grind shut just ahead of an approaching security guard down the concrete corridor.",
-        "caption": "Chapter 5, Part 2 (\"Two Fingers on Door Close\") — remembering Brother Amos's tour lesson, Preston braces two fingers side by side on the continuous-pressure freight button just seconds ahead of church security.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-september-snow-breeze-block-extraction.jpg",
-        "alt": "At the outward-opened 1960s aluminum-and-glass front entrance door of Mount Horeb Tabernacle in swirling September snow, five-foot-ten Rebecca Fletcher stands squarely outside facing down a dark-suited church security guard holding Preston's wheelchair handles and demanding he release her brother.",
-        "caption": "Chapter 5, Part 3 (\"Twelve Minutes From Marblemount\") — \"My brother is a human being, never your church's property!\" Rebecca stands her ground at the snowy front threshold before transferring Preston straight into her warm front passenger seat.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p003-marblemount-hardware-store-159-distress-call.jpg",
-        "alt": "Outside Cascade Gorge Hardware and Garden in Marblemount along State Route 20 with misty North Cascades granite walls behind towering evergreens, Rebecca stands beside her van loaded with cedar beehive boards and burlap rolls as Preston's emergency phone signal comes across the line.",
-        "caption": "Cascade Gorge Hardware & Garden in Marblemount — twelve minutes down State Route 20 when Preston's three rising keypad tones punch across the line.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-operation-anvil/album-art.jpg",
+        "alt": "Live at the Crucible: Operation Anvil cover artwork showing blazing fourth-quarter stadium floodlights, rainbow crowd wristbands, 300 Marching Forgers on stage, and midnight fireworks over Gothic limestone arches",
+        "caption": "Now streaming on Live at the Crucible and Live at the Crucible: Operation Anvil — 'The Flight Path (feat. Crimson Node)' (7:17), featuring 300 Marching Forgers and Gordy's final soundboard mix alongside Matt, Sarah, and Holly.",
+        "width": 1024,
+        "height": 1024
       }
     ]
   }
