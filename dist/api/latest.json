@@ -1,42 +1,28 @@
 {
-  "totalUpdates": 195,
+  "totalUpdates": 196,
   "perPage": 10,
   "totalPages": 20,
   "latest": {
-    "number": 195,
-    "slug": "the-stardust-engine-20th-anniversary-emancipation-collec",
-    "title": "The Stardust Engine 20th-Anniversary Emancipation Collection: Live in Minneapolis, 7-Disc Archival Box Set & Two Deluxe Editions",
-    "summary": "Unsealed four companion September 19, 2012 archival releases in The Listening Room—Live in Minneapolis, the 73-track box set From Plastic Sky to Emancipation, Electric Color (Deluxe Edition), and Neon Hearts (Deluxe Edition)—alongside expanded story scenes in The Stardust Engine and behind-the-scenes stories on RaggieSoft Backstage.",
-    "timestamp": "2026-12-25T23:56:01-05:00",
-    "formattedEastern": "Dec 25, 2026, 11:56 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/the-stardust-engine-20th-anniversary-emancipation-collec",
+    "number": 196,
+    "slug": "the-emancipation-box-set-dossier-novel-scenes-box-sets-s",
+    "title": "The Emancipation Box Set Dossier, Novel Scenes, Box Sets Shelf & Other Versions",
+    "summary": "Launched the complete 7-disc, 73-song From Plastic Sky to Emancipation showcase at stardust.raggiesoft.com/emancipation-box-set, expanded The Stardust Engine novel and RaggieSoft Backstage Music Vault, and added dedicated Box Sets shelves plus Apple Music-style Other Versions switching across The Listening Room.",
+    "timestamp": "2026-12-26T00:29:36-05:00",
+    "formattedEastern": "Dec 26, 2026, 12:29 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/the-emancipation-box-set-dossier-novel-scenes-box-sets-s",
     "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-from-plastic-sky-to-emancipation/album-art.jpg",
     "images": [
       {
         "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-from-plastic-sky-to-emancipation/album-art.jpg",
-        "alt": "Album cover artwork for From Plastic Sky to Emancipation by The Stardust Engine, celebrating twenty years of family-owned master recordings.",
-        "caption": "From Plastic Sky to Emancipation — Seven discs and seventy-three tracks tracing the family's journey from Draper Road upright-piano sketches to total artistic freedom.",
+        "alt": "Box set cover artwork for From Plastic Sky to Emancipation by The Stardust Engine, celebrating twenty years of family-owned master recordings.",
+        "caption": "From Plastic Sky to Emancipation — All 7 discs and 73 songs documented track-by-track at stardust.raggiesoft.com/emancipation-box-set.",
         "width": 1024,
         "height": 1024
       },
       {
         "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-live-in-minneapolis/album-art.jpg",
-        "alt": "Concert album cover artwork for Live in Minneapolis by The Stardust Engine, glowing under golden arena stage spotlights.",
-        "caption": "Live in Minneapolis — The triumphant October 17, 1989 Northern Lakes Arena concert finally unsealed in full.",
-        "width": 1024,
-        "height": 1024
-      },
-      {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-electric-color-deluxe-edition/album-art.jpg",
-        "alt": "Deluxe two-disc album cover artwork for Electric Color (Deluxe Edition) by The Stardust Engine.",
-        "caption": "Electric Color (Deluxe Edition) — Pairing the 1987 debut album with uncensored studio restorations, club mixes, and living-room upright-piano blueprints.",
-        "width": 1024,
-        "height": 1024
-      },
-      {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-neon-hearts-deluxe-edition/album-art.jpg",
-        "alt": "Deluxe two-disc album cover artwork for Neon Hearts (Deluxe Edition) by The Stardust Engine.",
-        "caption": "Neon Hearts (Deluxe Edition) — Restoring the ten-track 1989 album alongside heavy stadium guitar mixes, arena remixes, and the paired Empty Arenas recordings.",
+        "alt": "Concert cover artwork for Live in Minneapolis (October 17, 1989 at Northern Lakes Arena) showing Ryan, Cassidy, Evan, and Tyler performing onstage before a packed Twin Cities arena crowd.",
+        "caption": "Live in Minneapolis — Where Ryan's onstage family introduction caught fifteen thousand Twin Cities fans completely off guard seventy-two hours after Chicago.",
         "width": 1024,
         "height": 1024
       }
