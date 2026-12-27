@@ -1,30 +1,37 @@
 {
-  "totalUpdates": 214,
+  "totalUpdates": 215,
   "perPage": 10,
   "totalPages": 22,
   "latest": {
-    "number": 214,
-    "slug": "before-the-distance-the-iceberg-submerged-join-live-at-t-202612",
-    "title": "Before the Distance & The Iceberg: Submerged Join Live at the Crucible",
-    "summary": "Added two powerhouse live concert recordings to The Listening Room—Cassidy O'Connell's nearly six-minute stadium performance of Before the Distance on Live at the Crucible: Commonwealth Mall and The Iceberg: Submerged closing Live at the Crucible: The Anvil Strike.",
-    "timestamp": "2026-12-27T00:00:42-05:00",
-    "formattedEastern": "Dec 27, 2026, 12:00 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/before-the-distance-the-iceberg-submerged-join-live-at-t-202612",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/album-art.jpg",
+    "number": 215,
+    "slug": "preston-in-the-middle-three-green-lanyards-hannah-moves",
+    "title": "Preston in the Middle & Three Green Lanyards: Hannah Moves Into the Sky-Cottage & Enrolls Alongside Preston and Rebecca",
+    "summary": "Expanded Chapters 4 through 11 of Rebecca to the Rescue and Chapters 7 and 8 of Bare Rock alongside twenty-nine updated Story Cinema illustrations—bringing Hannah Peterson into every post-escape chapter, establishing the household's official living-room guest sofa versus unofficial starry Queen-bed tradition with Preston in the middle, and enrolling all three classmates together at Meridian Community College and Salish Sea University.",
+    "timestamp": "2026-12-27T02:01:34-05:00",
+    "formattedEastern": "Dec 27, 2026, 2:01 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/preston-in-the-middle-three-green-lanyards-hannah-moves",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c010-p001-starry-sunroom-queen-bed-open-curtains.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/album-art.jpg",
-        "alt": "Album cover for Live at the Crucible: Commonwealth Mall by The Stardust Engine, showing a glowing crimson-and-amber Appalachian sunset over the sixty-five-thousand-seat Gothic stadium bowl in Blacksburg.",
-        "caption": "Live at the Crucible: Commonwealth Mall (Disc 2) — Home to Cassidy O'Connell's nearly six-minute May 2016 live performance of Before the Distance.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c010-p001-starry-sunroom-queen-bed-open-curtains.jpg",
+        "alt": "At night inside Preston's warm converted sunroom bedroom suspended 2,850 feet in open mid-air beneath Orion and a small Northern Saw-Whet Owl perched on the stone fence pier, Preston sits tucked happily in the middle of his warm-oak Queen bed cuddling with both Hannah Peterson and his sister Rebecca Fletcher.",
+        "caption": "Chapter 10, Part 1: Officially Hannah is temporarily on the living-room sofa; unofficially, all three curl up under Orion in whichever Queen bed they choose with Preston right in the middle.",
+        "width": 1344,
+        "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/album-art.jpg",
-        "alt": "Album cover for Live at the Crucible: The Anvil Strike by The Stardust Engine, showing warm golden-hour Blue Ridge sunlight and maroon-and-orange stage flames inside The Crucible.",
-        "caption": "Live at the Crucible: The Anvil Strike (Disc 1) — Closing with Cassidy's tribute to younger sister Holly on The Iceberg: Submerged and twins Evan and Tyler Wright's locked-in bass-and-drum finale.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-mcc-floor8-companion-lab-bench.jpg",
+        "alt": "Inside Room 804 on Floor 8 of Sterling Plaza's Meridian Community College horticulture classroom, Hannah Peterson in her slate-teal manual wheelchair, Preston Fletcher in his folding manual wheelchair, and Rebecca Fletcher in the companion chair share the front-center accessible lab workstation over a living cedar cutting.",
+        "caption": "Chapter 9, Part 1: All three housemates enrolled on the exact same Meridian Community College schedule so Hannah never spends a single class separated from her Safe Person.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c006-p001-b2-real-strawberries-underground-greens.jpg",
+        "alt": "Inside the reclaimed Level B2 Underground Greens conservatory at Milepost 124 Outpost, Taylor, Cindy, and Andy Dougan gather with Preston Fletcher, Hannah Peterson in her slate-teal manual wheelchair holding a fresh basil leaf, Rebecca Fletcher, and Cassie Dougan around thirty-inch cedar raised soil beds.",
+        "caption": "Bare Rock Chapter 7 & Rebecca Chapter 11: Real strawberries and fragrant basil thriving where plastic daisies once sat.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
