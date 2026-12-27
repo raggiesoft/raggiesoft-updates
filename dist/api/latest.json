@@ -1,30 +1,44 @@
 {
-  "totalUpdates": 210,
+  "totalUpdates": 211,
   "perPage": 10,
-  "totalPages": 21,
+  "totalPages": 22,
   "latest": {
-    "number": 210,
-    "slug": "live-at-the-crucible-twin-moons-complete-our-100th-engin",
-    "title": "Live at the Crucible: Twin Moons Complete & Our 100th Engine Room Recording",
-    "summary": "Completed all twelve live concert recordings of Live at the Crucible: Twin Moons—streaming now both as its own standalone 79-minute live planetarium album and as Disc 3 of the 60-song Live at the Crucible concert—and celebrated Engine Room Records' 100th official catalog recording on Star City: Orbital Ward.",
-    "timestamp": "2026-12-26T21:03:31-05:00",
-    "formattedEastern": "Dec 26, 2026, 9:03 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/live-at-the-crucible-twin-moons-complete-our-100th-engin",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/album-art.jpg",
+    "number": 211,
+    "slug": "simply-keep-each-other-warm-hannahs-move-in-shared-arriv",
+    "title": "Simply Keep Each Other Warm: Hannah's Move-In, Shared Arrival Lifeline & Safe-Person Cuddles",
+    "summary": "Added Chapter 4, Part 4 and six new illustrations to Rebecca to the Rescue—following Kendra moving out of Room B4-14, barefoot punished stranger Hannah Peterson curling into Preston's wheelchair lap out of shared fear the moment she arrives, their Night-One pact to keep each other warm, and warm wool-socked cuddles up at Rebecca's sky-cottage.",
+    "timestamp": "2026-12-26T21:58:03-05:00",
+    "formattedEastern": "Dec 26, 2026, 9:58 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/simply-keep-each-other-warm-hannahs-move-in-shared-arriv",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-nervous-barefoot-hannah-moves-in.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/album-art.jpg",
-        "alt": "Album cover for Live at the Crucible: Twin Moons by The Stardust Engine, showing twin sapphire-blue and molten-crimson moons glowing inside a deep-space nebula above sixty-five thousand illuminated stadium wristbands inside The Crucible.",
-        "caption": "Live at the Crucible: Twin Moons — All twelve live space-rock recordings (78 minutes and 50 seconds) are now ready to stream end to end in The Listening Room.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-nervous-barefoot-hannah-moves-in.jpg",
+        "alt": "Standing nervously just inside the open doorway of painted-cinderblock basement Room B4-14, barefoot eighteen-year-old Hannah Peterson in her narrow dark-blue glasses, torn faded-teal shirt, and belted small blue jeans hugs one small cardboard box of clothes while nineteen-year-old Preston Fletcher looks over compassionately from his wheelchair beside the single bed.",
+        "caption": "Chapter 4, Part 4: Under bare-rock no-shoes punishment, terrified stranger Hannah arrives in Room B4-14.",
+        "width": 1344,
+        "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-3-ad-astra-twin-moons-suite-og.jpg",
-        "alt": "Widescreen concert showcase banner for Disc 3 of Live at the Crucible (Twin Moons) highlighting the twelve-song 8:40 PM nightfall planetarium suite inside The Crucible.",
-        "caption": "Explore the full story behind all twelve songs—from the seamless Apoapsis suite to our 100th Engine Room Records recording on Star City: Orbital Ward—on The Stardust Engine's concert showcase.",
-        "width": 1200,
-        "height": 630
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-b4-safe-person-wheelchair-lap-cuddle.jpg",
+        "alt": "Inside Room B4-14 moments after the hallway door closes, nineteen-year-old Preston sits in his locked wheelchair hugging barefoot eighteen-year-old Hannah as the two frightened strangers curl together on his lap with her cold bare feet lifted clear off the concrete floor.",
+        "caption": "Chapter 4, Part 4: Neither knows the other yet both are afraid of what might happen next—curling together on Preston's locked wheelchair lap the moment the door shuts.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-night-one-simply-keep-each-other-warm.jpg",
+        "alt": "By the warm glow of three flameless suitcase candles inside dim basement Room B4-14 with Preston's empty wheelchair parked beside the bed, fully clothed Hannah and Preston lie respectfully side by side under the beige quilt trading small relieved smiles against the deep-granite chill.",
+        "caption": "Chapter 4, Part 4: Night One—sharing one quilt simply to keep each other warm.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c007-p002-sky-cottage-sunroom-wheelchair-lap-cuddle.jpg",
+        "alt": "Safe inside Preston's warm oak-and-glass sky-cottage sunroom bedroom two thousand eight hundred fifty feet up in the clouds, Hannah—dressed in a soft sage-green sweater that fits and thick warm cream wool socks—curls happily on Preston's lap while Rebecca brings over steaming mugs of cinnamon hot chocolate.",
+        "caption": "Chapter 7, Part 2: Warm sweaters, thick merino wool socks, cinnamon hot chocolate, and Safe-Person lap cuddles two thousand eight hundred fifty feet above the valley.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
