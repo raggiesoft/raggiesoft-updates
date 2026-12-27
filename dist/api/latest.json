@@ -1,23 +1,30 @@
 {
-  "totalUpdates": 212,
+  "totalUpdates": 214,
   "perPage": 10,
   "totalPages": 22,
   "latest": {
-    "number": 212,
-    "slug": "without-prejudice-how-mount-horeb-staged-prestons-visits",
-    "title": "Without Prejudice: How Mount Horeb Staged Preston's Visits & Hid Twelve Months Underground",
-    "summary": "Added Chapter 3, Part 3 and expanded Chapters 4 and 7 of Rebecca to the Rescue—revealing how Matt Caldwell, Kendra, and Elder Hollis tricked the Fletchers into calling off Preston's October 2023 guardianship hearing without prejudice, staged tightly supervised monthly visits with a prop trainee badge, and kept Preston from flashing 1-5-9 to protect Rebecca.",
-    "timestamp": "2026-12-26T23:16:46-05:00",
-    "formattedEastern": "Dec 26, 2026, 11:16 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/without-prejudice-how-mount-horeb-staged-prestons-visits",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c003-p003-curated-coffee-shop-supervised-visit.jpg",
+    "number": 214,
+    "slug": "before-the-distance-the-iceberg-submerged-join-live-at-t-202612",
+    "title": "Before the Distance & The Iceberg: Submerged Join Live at the Crucible",
+    "summary": "Added two powerhouse live concert recordings to The Listening Room—Cassidy O'Connell's nearly six-minute stadium performance of Before the Distance on Live at the Crucible: Commonwealth Mall and The Iceberg: Submerged closing Live at the Crucible: The Anvil Strike.",
+    "timestamp": "2026-12-27T00:00:42-05:00",
+    "formattedEastern": "Dec 27, 2026, 12:00 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/before-the-distance-the-iceberg-submerged-join-live-at-t-202612",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/album-art.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c003-p003-curated-coffee-shop-supervised-visit.jpg",
-        "alt": "Down on the heated crimson carpet of Level B1 Founders Commons beneath the woven peacock tapestry, eighteen-year-old Preston sits in his wheelchair in a pressed blue button-down with a clip-on trainee badge holding a mug of hot chocolate right in front of the tufted cognac-brown leather sofa where Rebecca and Kendra sit conversing warmly while Elder Hollis stands watch six feet behind them.",
-        "caption": "Chapter 3, Part 3: Twenty-five minutes on Level B1 Founders Commons with a prop trainee badge, steaming cinnamon hot chocolate, and Elder Hollis watching every knuckle from six feet away.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/album-art.jpg",
+        "alt": "Album cover for Live at the Crucible: Commonwealth Mall by The Stardust Engine, showing a glowing crimson-and-amber Appalachian sunset over the sixty-five-thousand-seat Gothic stadium bowl in Blacksburg.",
+        "caption": "Live at the Crucible: Commonwealth Mall (Disc 2) — Home to Cassidy O'Connell's nearly six-minute May 2016 live performance of Before the Distance.",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/album-art.jpg",
+        "alt": "Album cover for Live at the Crucible: The Anvil Strike by The Stardust Engine, showing warm golden-hour Blue Ridge sunlight and maroon-and-orange stage flames inside The Crucible.",
+        "caption": "Live at the Crucible: The Anvil Strike (Disc 1) — Closing with Cassidy's tribute to younger sister Holly on The Iceberg: Submerged and twins Evan and Tyler Wright's locked-in bass-and-drum finale.",
+        "width": 1024,
+        "height": 1024
       }
     ]
   }
