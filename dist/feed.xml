@@ -5,7 +5,20 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-27T07:01:34.000Z</updated>
+  <updated>2026-12-28T01:35:50.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/engine-room-records-catalog-verification-rights-desk-har</id>
+    <title>Update #216: Engine Room Records Catalog Verification &amp; Rights Desk Hardening</title>
+    <link href="https://updates.raggiesoft.com/entry/engine-room-records-catalog-verification-rights-desk-har" rel="alternate" type="text/html" />
+    <published>2026-12-28T01:35:50.000Z</published>
+    <updated>2026-12-28T01:35:50.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Upgraded the Engine Room Records Rights &amp; Catalog Verification Desk with verified artist lookup safeguards, dedicated verification pages for all eight bands, and stronger browser protections.</summary>
+    <content type="html">&lt;p&gt;Jonah just poured two fresh mugs of stovetop hot chocolate at our oak desk here in Cloudbrook Hollow while the winter evening settles quietly outside our village window, and since I still hold eight hours and thirty-four minutes of older-cousin seniority over him, I claimed the seat closest to the hearth while we double-checked every line of the Engine Room Records verification ledger together.&lt;/p&gt;
+&lt;p&gt;Today we gave the Engine Room Records Rights and Catalog Verification Desk a thorough safety and authenticity overhaul for music platforms and curious listeners alike. Every artist claim card and song ownership record is now locked strictly to our verified master catalog of all eight Engine Room Records musical projects, with dedicated verification pages ready for each band and a clear non-claim notice whenever someone enters an unrecognized name or song link. We also tightened browser and server protections across Engine Room Records and The Stardust Engine so every verification dossier prints and loads with rock-solid integrity.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/preston-in-the-middle-three-green-lanyards-hannah-moves</id>
     <title>Update #215: Preston in the Middle &amp; Three Green Lanyards: Hannah Moves Into the Sky-Cottage &amp; Enrolls Alongside Preston and Rebecca</title>
