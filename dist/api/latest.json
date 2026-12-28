@@ -1,35 +1,42 @@
 {
-  "totalUpdates": 220,
+  "totalUpdates": 221,
   "perPage": 10,
-  "totalPages": 22,
+  "totalPages": 23,
   "latest": {
-    "number": 220,
-    "slug": "seven-winter-months-underground-fresh-start-envelopes-in",
-    "title": "Seven Winter Months Underground & Fresh-Start Envelopes in the Banquet Hall",
-    "summary": "Expanded Chapter 4 of Rebecca to the Rescue and Chapters 3 and 4 of Bare Rock with a new mid-winter to late-summer dormitory chapter, four new and updated scene illustrations, and synchronized RaggieSoft Backstage companion dossiers.",
-    "timestamp": "2026-12-27T22:44:36-05:00",
-    "formattedEastern": "Dec 27, 2026, 10:44 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/seven-winter-months-underground-fresh-start-envelopes-in",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-kendra-moves-out-of-b4-14.jpg",
+    "number": 221,
+    "slug": "ninety-eight-pounds-warm-water-safe-candlelight-in-room",
+    "title": "Ninety-Eight Pounds, Warm Water & Safe Candlelight in Room B4-14",
+    "summary": "Added a brand-new Chapter 4, Part 6 ('Ninety-Eight Pounds and Warm Water') to Rebecca to the Rescue with four new widescreen illustrations of Preston and Hannah's quiet mid-September refuge and escape promise.",
+    "timestamp": "2026-12-27T23:08:43-05:00",
+    "formattedEastern": "Dec 27, 2026, 11:08 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/ninety-eight-pounds-warm-water-safe-candlelight-in-room",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-preston-shows-hannah-faded-wrist-marks.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-kendra-moves-out-of-b4-14.jpg",
-        "alt": "Inside windowless painted-cinderblock basement Room B4-14 beside the half-emptied white wardrobe and stripped lightbulb vanity mirror, eighteen-year-old Kendra Sloane—visibly five months pregnant in a soft roomy dusty-rose maternity tunic, charcoal maternity skirt, and cushioned tan leather flat shoes—loads her pink cosmetic case onto a rolling cart while Preston Fletcher watches in quiet shock from his folding manual wheelchair.",
-        "caption": "Rebecca to the Rescue — Chapter 4, Part 3: January 20, 2024 in Room B4-14 as Kendra packs her cart for Level B3.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-preston-shows-hannah-faded-wrist-marks.jpg",
+        "alt": "Inside candlelit painted-cinderblock Room B4-14, Preston Fletcher sits in his locked chrome wheelchair with his navy sleeves rolled back to his elbows while petite Hannah Peterson in his borrowed grey crew socks sits on the bed edge gently cradling his wrists with protective empathy.",
+        "caption": "Chapter 4, Part 6: Preston rolls back his navy sleeves in candlelit Room B4-14 to show Hannah the fading marks where the previous caretaker hurt his wrists.",
         "width": 1200,
         "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-hollis-marches-brenda-to-b4-solitary.jpg",
-        "alt": "Inside painted-cinderblock Room B4-14 beside an overturned stainless water pitcher and metal washbasin on the concrete floor, Elder Hollis and Sister Martha stand at the open doorway ordering two deacons to march disgraced caretaker Sister Brenda Vane out into the corridor while Preston Fletcher sits safely back in his braked wheelchair.",
-        "caption": "Rebecca to the Rescue — Chapter 4, Part 3: Preston's crashed water pitcher brings the hallway matron and Elder Hollis to Room B4-14.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-corridor-wheelchair-walker-linen-cart.jpg",
+        "alt": "Along a windowless painted-cinderblock service corridor of Mount Horeb Tabernacle, Preston Fletcher propels his chrome wheelchair with folded white sanctuary linens on his lap and smiles back over his shoulder at barefoot Hannah Peterson walking behind him holding his rear push-handles like a walker.",
+        "caption": "Chapter 4, Part 6: Barefoot five-foot-one Hannah holds Preston's rear wheelchair push-handles like a rolling walker down the linen corridor.",
         "width": 1200,
         "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c003-p001-banquet-hall-fresh-start-packets.jpg",
-        "alt": "Inside Covenant Banquet Hall beneath the empty cream wainscot rectangle where the founders' portrait once hung, Cassie Dougan in her royal-blue knit beanie and oatmeal wool sweater slides a fresh-start envelope across a white-draped table toward humbled Kendra Sloane in roomy maternity knitwear and cushioned winter flats, with her sleeping six-month-old baby boy bundled inside a padded infant carrier beside her chair and two suitcases.",
-        "caption": "Bare Rock — Chapter 4: Cassie Dougan hands Kendra her relocation check and certified clinic records beside her sleeping six-month-old son.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-ninety-eight-pound-teamwork-adl-help.jpg",
+        "alt": "Inside Room B4-14 beside the imitation-gold bed, petite ninety-eight-pound Hannah Peterson kneels on a folded white bath towel in Preston's borrowed grey crew socks pressing a warm folded washcloth gently against Preston's lower leg while Preston smiles down gratefully.",
+        "caption": "Chapter 4, Part 6: Ninety-eight-pound Hannah gently warms Preston's cramped calf before evening transfer.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-post-bath-warm-pajama-bed-cuddle.jpg",
+        "alt": "Softly lit by three amber battery-powered candles in Room B4-14 with clean white bath towels drying over the footboard and Preston's wheelchair parked beside the bed, Preston and Hannah cuddle peacefully asleep in clean long-sleeve cotton sleep shirts beneath the beige quilt.",
+        "caption": "Chapter 4, Part 6: Safe, peaceful sleep in clean cotton sleep shirts by amber candlelight.",
         "width": 1200,
         "height": 675
       }
