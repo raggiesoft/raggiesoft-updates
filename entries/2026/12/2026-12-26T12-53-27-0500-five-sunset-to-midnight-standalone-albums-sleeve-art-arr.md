@@ -14,7 +14,7 @@ images:
   - url: "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/album-art.jpg"
     alt: "Cover artwork for Live at the Crucible: Commonwealth Mall showing a blazing crimson-amber Appalachian sunset over the packed Gothic stadium bowl"
     caption: "7:30 PM Appalachian Sunset — Live at the Crucible: Commonwealth Mall (Disc 2 Standalone Live Album, 14 Songs)."
-  - url: "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/album-art.jpg"
+  - url: "https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/twin-moons-2026-12-26-cover.jpg"
     alt: "Cover artwork for Live at the Crucible: Twin Moons showing twin sapphire and molten-crimson moons in a starry nebula above 65,000 glowing wristbands"
     caption: "8:40 PM Pitch-Black Nightfall — Live at the Crucible: Twin Moons (Disc 3 Standalone Live Album, 12-Song Planetarium Suite)."
   - url: "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency/album-art.jpg"

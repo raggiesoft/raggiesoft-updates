@@ -1,37 +1,30 @@
 {
-  "totalUpdates": 224,
+  "totalUpdates": 225,
   "perPage": 10,
   "totalPages": 23,
   "latest": {
-    "number": 224,
-    "slug": "crimson-node-chapter-8-forger-maroon-three-hundred-horns",
-    "title": "Crimson Node Chapter 8: Forger Maroon, Three Hundred Horns & Coming Home From The Crucible",
-    "summary": "Read all three Parts of Crimson Node's surprise May 21, 2016 stadium finale with The Stardust Engine inside The Crucible—illustrated with six story-specific backstage, press-box, and garage-studio scenes alongside the live concert gallery.",
-    "timestamp": "2026-12-27T23:57:40-05:00",
-    "formattedEastern": "Dec 27, 2026, 11:57 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/crimson-node-chapter-8-forger-maroon-three-hundred-horns",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c008-p001-green-room-courtney-cpi-maroon.jpg",
+    "number": 225,
+    "slug": "an-evening-with-the-stardust-engine-live-at-the-crucible",
+    "title": "An Evening with The Stardust Engine — Live at the Crucible Expands to 6 Discs & 69 Songs",
+    "summary": "Expands the May 21, 2016 Blacksburg homecoming concert album to six compact discs and sixty-nine songs—giving Cassidy's Sanctuary (Moon 1) and Ryan's Mile Marker 98 (Moon 2) their own dedicated Planetarium discs alongside three accessible backstage intermissions.",
+    "timestamp": "2026-12-28T00:52:11-05:00",
+    "formattedEastern": "Dec 28, 2026, 12:52 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/an-evening-with-the-stardust-engine-live-at-the-crucible",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1/album-art.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c008-p001-green-room-courtney-cpi-maroon.jpg",
-        "alt": "Inside a warm lamp-lit backstage hospitality room beneath the Ironstone arches of The Crucible, Courtney Evans Miller beams wearing her new CPI Maroon cotton shirt in front of Matt Miller in his manual wheelchair while Sarah, Shiloh, Emily, Rachel, Jessica, and Holly smile around them.",
-        "caption": "Fourteen years after five Ironheads wore Navy Blue and Old Gold into Charlottesville, proud UP alumna Courtney Evans Miller pulls on Forger Maroon backstage for Matt.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1/album-art.jpg",
+        "alt": "Cover artwork for Live at the Crucible: Sanctuary (Disc 3) by The Stardust Engine showing a luminous sapphire Moon 1 and shimmering Goldilocks orbital ring above sixty-five thousand glowing stadium wristbands",
+        "caption": "Disc 3 — Live at the Crucible: Sanctuary (Moon 1 Planetarium, 11 songs): Featuring \"Silent Ocean (Mare Tranquillitatis),\" \"Goldilocks Zone,\" and the 120-voice CPI Theatre Company & University Choir on \"Sanctuary: Zero G.\"",
+        "width": 1024,
+        "height": 1024
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c008-p002-backstage-tunnel-pre-launch-double-tap.jpg",
-        "alt": "Inside the rough-cut Ironstone South End Zone tunnel mouth behind Stage Left while 65,000 fans cheer outside, Rachel, Courtney, Emily, Shiloh, Jessica, and Dr. Sarah gather around Matt Miller's wheelchair for a quiet two-finger double-tap launch check.",
-        "caption": "Tucked inside the South End Zone tunnel pocket behind Rachel's dark-red drum kit, the band locks in their double-tap green light with Matt before walking up the ramp.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c008-p003-confetti-tunnel-two-bands-reunion.jpg",
-        "alt": "Inside the confetti-dusted Ironstone tunnel mouth after the final encore, Ryan O'Connell and Matt Miller sit wheel to wheel surrounded by Cassidy, Evan, Tyler, Holly, retiring sound engineer Gordy, Courtney, Dr. Sarah, Shiloh, Emily, Jessica, and Rachel.",
-        "caption": "Rainbow confetti in the South End Zone tunnel as two Virginia garage bands and retiring veteran engineer Gordy celebrate closing out thirty years on the road.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-mile-marker-98-moon-2/album-art.jpg",
+        "alt": "Cover artwork for Live at the Crucible: Mile Marker 98 (Disc 4) by The Stardust Engine showing a fracturing molten-crimson Moon 2 crossing the Roche Limit above sixty-five thousand glowing crimson and amber wristbands",
+        "caption": "Disc 4 — Live at the Crucible: Mile Marker 98 (Moon 2 Planetarium, 10 songs): Featuring \"Roche Limit,\" \"Fragmentation: Debris Field,\" \"Star City: Orbital Ward,\" \"The Anchor's Hold,\" \"Artificial Gravity,\" and \"Twin Moons: Touchdown.\"",
+        "width": 1024,
+        "height": 1024
       }
     ]
   }

@@ -8,7 +8,7 @@ areas:
   - "Websites"
 byline: "Hallie Sutton & Jonah Holbrook"
 images:
-  - url: "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-twin-moons/album-art.jpg"
+  - url: "https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/twin-moons-2026-12-26-cover.jpg"
     alt: "Album cover for Live at the Crucible: Twin Moons by The Stardust Engine, showing twin sapphire-blue and molten-crimson moons glowing inside a deep-space nebula above sixty-five thousand illuminated stadium wristbands inside The Crucible."
     caption: "Live at the Crucible: Twin Moons — All twelve live space-rock recordings (78 minutes and 50 seconds) are now ready to stream end to end in The Listening Room."
   - url: "https://assets.raggiesoft.com/stardust-engine/images/live-at-the-crucible/disc-3-ad-astra-twin-moons-suite-og.jpg"
@@ -16,11 +16,11 @@ images:
     caption: "Explore the full story behind all twelve songs—from the seamless Apoapsis suite to our 100th Engine Room Records recording on Star City: Orbital Ward—on The Stardust Engine's concert showcase."
 links:
   - label: "Stream Live at the Crucible: Twin Moons"
-    url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-twin-moons"
+    url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-mile-marker-98-moon-2"
   - label: "Open Complete 5-Disc Live at the Crucible"
     url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible"
   - label: "Explore the Disc 3 Twin Moons Dossier"
-    url: "https://stardust.raggiesoft.com/live-at-the-crucible/disc-3-ad-astra-twin-moons-suite"
+    url: "https://stardust.raggiesoft.com/live-at-the-crucible/disc-4-mile-marker-98-moon-2-planetarium"
 ---
 Jonah just topped off two thick ceramic mugs of dark-chocolate peppermint hot chocolate at our oak desk here in Cloudbrook Hollow while Vaeloria's own twin moons climb above the snow-dusted orchard ridge outside our window—which made me, Hallie (still proudly claiming my eight-hour-and-thirty-four-minute older-cousin rank), grin from ear to ear, because tonight we get to welcome listeners aboard The Stardust Engine's complete twelve-song Twin Moons voyage!
 

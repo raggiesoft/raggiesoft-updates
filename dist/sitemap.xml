@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://updates.raggiesoft.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/2</loc>
@@ -22,11 +22,11 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/6</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/7</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/8</loc>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/22</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/23</loc>
@@ -94,11 +94,11 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/about</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/archive</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch</loc>
@@ -995,5 +995,9 @@
   <url>
     <loc>https://updates.raggiesoft.com/entry/crimson-node-chapter-8-forger-maroon-three-hundred-horns</loc>
     <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://updates.raggiesoft.com/entry/an-evening-with-the-stardust-engine-live-at-the-crucible</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>
