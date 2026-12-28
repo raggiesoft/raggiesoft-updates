@@ -1,30 +1,44 @@
 {
-  "totalUpdates": 225,
+  "totalUpdates": 226,
   "perPage": 10,
   "totalPages": 23,
   "latest": {
-    "number": 225,
-    "slug": "an-evening-with-the-stardust-engine-live-at-the-crucible",
-    "title": "An Evening with The Stardust Engine — Live at the Crucible Expands to 6 Discs & 69 Songs",
-    "summary": "Expands the May 21, 2016 Blacksburg homecoming concert album to six compact discs and sixty-nine songs—giving Cassidy's Sanctuary (Moon 1) and Ryan's Mile Marker 98 (Moon 2) their own dedicated Planetarium discs alongside three accessible backstage intermissions.",
-    "timestamp": "2026-12-28T00:52:11-05:00",
-    "formattedEastern": "Dec 28, 2026, 12:52 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/an-evening-with-the-stardust-engine-live-at-the-crucible",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1/album-art.jpg",
+    "number": 226,
+    "slug": "crimson-node-the-heavy-crane-father-daughter-iron-the-th",
+    "title": "Crimson Node: The Heavy Crane, Father-Daughter Iron & The Three-Way Meat Budget",
+    "summary": "Discover how six-foot-eleven David Miller and six-foot-four Sarah Miller build lifelong drug-free strength across four eras of Crimson Node—from their Virginia Beach garage to the Adults House shared home gym, The UP weight room, and Sunday dual-scale meal prep.",
+    "timestamp": "2026-12-28T01:15:47-05:00",
+    "formattedEastern": "Dec 28, 2026, 1:15 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/crimson-node-the-heavy-crane-father-daughter-iron-the-th",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c003-p001-kempsville-garage-david-sarah-zercher-1997.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1/album-art.jpg",
-        "alt": "Cover artwork for Live at the Crucible: Sanctuary (Disc 3) by The Stardust Engine showing a luminous sapphire Moon 1 and shimmering Goldilocks orbital ring above sixty-five thousand glowing stadium wristbands",
-        "caption": "Disc 3 — Live at the Crucible: Sanctuary (Moon 1 Planetarium, 11 songs): Featuring \"Silent Ocean (Mare Tranquillitatis),\" \"Goldilocks Zone,\" and the 120-voice CPI Theatre Company & University Choir on \"Sanctuary: Zero G.\"",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e001-c003-p001-kempsville-garage-david-sarah-zercher-1997.jpg",
+        "alt": "Inside the Kempsville garage in November 1997, six-foot-eleven David Miller spots eighteen-year-old Sarah Miller on a front-cradled Zercher squat while sixteen-year-old Matt Miller logs her sets from his manual wheelchair.",
+        "caption": "November 1997 in Virginia Beach: once Sarah commits to becoming Matt's lifelong adult co-guardian, six-foot-eleven David teaches her how to build clean, drug-free carrying strength.",
+        "width": 1200,
+        "height": 675
       },
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-mile-marker-98-moon-2/album-art.jpg",
-        "alt": "Cover artwork for Live at the Crucible: Mile Marker 98 (Disc 4) by The Stardust Engine showing a fracturing molten-crimson Moon 2 crossing the Roche Limit above sixty-five thousand glowing crimson and amber wristbands",
-        "caption": "Disc 4 — Live at the Crucible: Mile Marker 98 (Moon 2 Planetarium, 10 songs): Featuring \"Roche Limit,\" \"Fragmentation: Debris Field,\" \"Star City: Orbital Ward,\" \"The Anchor's Hold,\" \"Artificial Gravity,\" and \"Twin Moons: Touchdown.\"",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e003-c001-p002-adults-house-garage-home-gym-1999.jpg",
+        "alt": "Inside the converted two-car garage shared home gym of the Adults House in Northern Albemarle County, David spots Sarah in the tall power cage while Shiloh works lat pulldowns, Courtney practices a goblet squat beside Rachel and Emily, and Matt tracks sets from his wheelchair.",
+        "caption": "July 1999 in Northern Albemarle County: while the Kids House garage becomes a recording studio, the Adults House garage next door becomes the whole family's barrier-free home gym.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e003-c001-p002-three-way-meat-budget-sunday-meal-prep.jpg",
+        "alt": "Inside the sunlit Adults House kitchen, David and Sarah weigh trays of roasted chicken, sirloin steak, rice, and broccoli into royal-blue and charcoal-lid glass containers while Uncle Casper holds up the butcher receipt and three fingers beside Matt, Courtney, Linda, and Katrina.",
+        "caption": "Uncle Casper's famous Sunday kitchen audit: the Meat Department Budget divides cleanly into three equal thirds—three Siberian Huskies, one medical student, and David.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c004-p001-up-weight-room-natural-four-plates-2003.jpg",
+        "alt": "Inside the sunlit red-brick North Grounds Weight Room at The University of the Piedmont, six-foot-four third-year medical student Sarah Miller holds a four-plate hex-bar deadlift beside her insulated meal cooler while Matt, Shiloh, Courtney, and two amazed varsity athletes look on.",
+        "caption": "Autumn 2003 on North Grounds: four plates of raw Virginia iron, an insulated six-pack cooler of blue-lid steak and rice, and zero shortcuts.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
