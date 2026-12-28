@@ -1,16 +1,31 @@
 {
-  "totalUpdates": 217,
+  "totalUpdates": 218,
   "perPage": 10,
   "totalPages": 22,
   "latest": {
-    "number": 217,
-    "slug": "engine-room-records-artist-verification-catalog-ledger-p",
-    "title": "Engine Room Records Artist Verification & Catalog Ledger Polish",
-    "summary": "Added direct streaming store album cards, version-labeled demo titles, commercial release filtering, and clearer catalog number labels on the Engine Room Records verification ledger.",
-    "timestamp": "2026-12-27T21:19:51-05:00",
-    "formattedEastern": "Dec 27, 2026, 9:19 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/engine-room-records-artist-verification-catalog-ledger-p",
-    "image": null,
-    "images": []
+    "number": 218,
+    "slug": "living-strictly-in-the-moment-chronology-perspective-pol",
+    "title": "Living Strictly in the Moment: Chronology & Perspective Polish Across Rebecca to the Rescue and Bare Rock",
+    "summary": "Completed a full chapter-by-chapter narrative immersion pass across all forty-four installments of Rebecca to the Rescue and Bare Rock—removing early hints of future twists and narrator asides so every high-school afternoon, Sunday visit, and mountain discovery unfolds strictly in real time.",
+    "timestamp": "2026-12-27T21:21:46-05:00",
+    "formattedEastern": "Dec 27, 2026, 9:21 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/living-strictly-in-the-moment-chronology-perspective-pol",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p005-eleventh-grade-fletcher-office-rainy-friday.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c002-p005-eleventh-grade-fletcher-office-rainy-friday.jpg",
+        "alt": "Inside the Fletchers' warm honey-oak converted Playroom and Sibling Computer Office on a rainy winter Friday evening, sixteen-year-old Preston Fletcher sits in his chrome folding wheelchair at his roll-under computer desk beside sixteen-year-old Kendra Sloane examining a pressed fern binder and glowing green moisture LED while twenty-year-old Rebecca smiles fondly with ceramic mugs of cinnamon hot chocolate.",
+        "caption": "Chapter 2, Part 5: Every high-school and family scene now lives purely inside the warmth and trust of the present moment without early narrator hints.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p001-honeypot-flip-phone-distress-call.jpg",
+        "alt": "Alone on the cracked concrete floor of Room B4-14 in front of the glowing vanity mirror, nineteen-year-old Preston Fletcher sits in his chrome folding wheelchair pressing a scuffed clamshell flip phone urgently to his ear while glancing nervously toward the closed hallway door.",
+        "caption": "Chapter 5, Part 1: Preston's sixty-second emergency call and every underground discovery unfold strictly through his eyes in real time.",
+        "width": 1200,
+        "height": 675
+      }
+    ]
   }
 }
