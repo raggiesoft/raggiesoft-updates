@@ -1,23 +1,37 @@
 {
-  "totalUpdates": 219,
+  "totalUpdates": 220,
   "perPage": 10,
   "totalPages": 22,
   "latest": {
-    "number": 219,
-    "slug": "live-at-the-crucible-finale-upgrade-four-women-up-front",
-    "title": "Live at the Crucible Finale Upgrade: Four Women Up Front, Lockstep Twin Drum Kits & Three Hundred Brass Horns on The Flight Path",
-    "summary": "Upgraded the concert-closing performance of The Flight Path on Live at the Crucible and Live at the Crucible: Operation Anvil so Cassidy O'Connell, Emily Miller, Courtney Evans Miller, and Jessica Brooks sing together across the front microphones alongside Ryan O'Connell, Rachel Miller and Tyler Wright's lockstep twin drum kits, and all three hundred Marching Forgers.",
-    "timestamp": "2026-12-27T22:18:19-05:00",
-    "formattedEastern": "Dec 27, 2026, 10:18 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/live-at-the-crucible-finale-upgrade-four-women-up-front",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-crucible-flight-path/fp-01-false-blackout-rainbow-handoff-300-marching-forgers.jpg",
+    "number": 220,
+    "slug": "seven-winter-months-underground-fresh-start-envelopes-in",
+    "title": "Seven Winter Months Underground & Fresh-Start Envelopes in the Banquet Hall",
+    "summary": "Expanded Chapter 4 of Rebecca to the Rescue and Chapters 3 and 4 of Bare Rock with a new mid-winter to late-summer dormitory chapter, four new and updated scene illustrations, and synchronized RaggieSoft Backstage companion dossiers.",
+    "timestamp": "2026-12-27T22:44:36-05:00",
+    "formattedEastern": "Dec 27, 2026, 10:44 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/seven-winter-months-underground-fresh-start-envelopes-in",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-kendra-moves-out-of-b4-14.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-crucible-flight-path/fp-01-false-blackout-rainbow-handoff-300-marching-forgers.jpg",
-        "alt": "Inside the sold-out open-air night bowl of The Crucible in Blacksburg, sixty-five thousand glowing rainbow wristbands illuminate every tier up to the floodlight towers while three hundred uniformed CPI Marching Forgers hold formation on the stage risers behind The Stardust Engine.",
-        "caption": "Midnight inside The Crucible after the second false ending: sixty-five thousand rainbow wristbands refuse to go dark while all three hundred Marching Forgers stay on the risers for The Flight Path.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-kendra-moves-out-of-b4-14.jpg",
+        "alt": "Inside windowless painted-cinderblock basement Room B4-14 beside the half-emptied white wardrobe and stripped lightbulb vanity mirror, eighteen-year-old Kendra Sloane—visibly five months pregnant in a soft roomy dusty-rose maternity tunic, charcoal maternity skirt, and cushioned tan leather flat shoes—loads her pink cosmetic case onto a rolling cart while Preston Fletcher watches in quiet shock from his folding manual wheelchair.",
+        "caption": "Rebecca to the Rescue — Chapter 4, Part 3: January 20, 2024 in Room B4-14 as Kendra packs her cart for Level B3.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-hollis-marches-brenda-to-b4-solitary.jpg",
+        "alt": "Inside painted-cinderblock Room B4-14 beside an overturned stainless water pitcher and metal washbasin on the concrete floor, Elder Hollis and Sister Martha stand at the open doorway ordering two deacons to march disgraced caretaker Sister Brenda Vane out into the corridor while Preston Fletcher sits safely back in his braked wheelchair.",
+        "caption": "Rebecca to the Rescue — Chapter 4, Part 3: Preston's crashed water pitcher brings the hallway matron and Elder Hollis to Room B4-14.",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c003-p001-banquet-hall-fresh-start-packets.jpg",
+        "alt": "Inside Covenant Banquet Hall beneath the empty cream wainscot rectangle where the founders' portrait once hung, Cassie Dougan in her royal-blue knit beanie and oatmeal wool sweater slides a fresh-start envelope across a white-draped table toward humbled Kendra Sloane in roomy maternity knitwear and cushioned winter flats, with her sleeping six-month-old baby boy bundled inside a padded infant carrier beside her chair and two suitcases.",
+        "caption": "Bare Rock — Chapter 4: Cassie Dougan hands Kendra her relocation check and certified clinic records beside her sleeping six-month-old son.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
