@@ -1,58 +1,37 @@
 {
-  "totalUpdates": 227,
+  "totalUpdates": 228,
   "perPage": 10,
   "totalPages": 23,
   "latest": {
-    "number": 227,
-    "slug": "milepost-124-five-level-floor-plans-refreshed-subterrane",
-    "title": "Milepost 124 Five-Level Floor Plans & Refreshed Subterranean Scene Artwork",
-    "summary": "Published all five architectural floor plans from Star Ground down to Level B4 for Rebecca to the Rescue and Bare Rock in RaggieSoft Backstage, and refreshed nineteen interior illustrations across both novels for true-to-life masonry scale and hallway alignment.",
-    "timestamp": "2026-12-28T03:18:07-05:00",
-    "formattedEastern": "Dec 28, 2026, 3:18 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/milepost-124-five-level-floor-plans-refreshed-subterrane",
-    "image": "https://assets.raggiesoft.com/raggiesoft-backstage/images/floorplans/milepost-124-plan-01-star-ground.jpg",
+    "number": 228,
+    "slug": "three-sides-of-cassidy-oconnell-live-at-the-crucible-not",
+    "title": "Three Sides of Cassidy O'Connell Live at the Crucible: Not Your Doll, Silent Ocean & Our Own Frequency",
+    "summary": "Added three newly recorded live performances across Discs 1, 3, and 5 of Live at the Crucible in The Listening Room and on The Stardust Engine portal—spanning Cassidy's full-throttle hard-rock showstopper 'Not Your Doll,' the lunar vacuum ballad 'Silent Ocean (Mare Tranquillitatis),' and the hushed living-room duet 'Our Own Frequency.'",
+    "timestamp": "2026-12-28T22:27:07-05:00",
+    "formattedEastern": "Dec 28, 2026, 10:27 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/three-sides-of-cassidy-oconnell-live-at-the-crucible-not",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/album-art.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/floorplans/milepost-124-plan-01-star-ground.jpg",
-        "alt": "Top-down architectural floor plan of Star Ground at zero feet showing snow-dusted pines over the dashed underground footprint, the north Tolliver freight shipping bay, and the compact breeze-block highway pavilion with single-sided east escalator landing.",
-        "caption": "Star Ground (0 FT) — Compact 1964 breeze-block highway pavilion and north Tolliver shipping bay perched above the four-story underground granite footprint.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/album-art.jpg",
+        "alt": "Album cover for Live at the Crucible: The Anvil Strike showing sunlit stadium tiers and golden-orange stage energy inside The Crucible.",
+        "caption": "Disc 1 (The Anvil Strike): Cassidy steps out from behind her keyboards in black leather to unleash 'Not Your Doll' with 65,000 fans shouting every chorus back.",
+        "width": 1024,
+        "height": 1024
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/floorplans/milepost-124-plan-02-level-b1.jpg",
-        "alt": "Top-down architectural floor plan of Level B1 at minus twelve feet showing Founders Commons, the Sunday Welcome Table, checkerboard commercial kitchen, pink and blue restrooms with showers, five active K-8 classrooms, and nine unused 1964 high-school classrooms.",
-        "caption": "Level B1 (-12 FT) — Founders Commons, checkerboard kitchen, five active K–8 classrooms, and the nine dust-sheeted 1964 ghost high-school rooms.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1/album-art.jpg",
+        "alt": "Album cover for Live at the Crucible: Sanctuary showing a luminous sapphire lunar basin encircled by a golden orbital ring above starlit stadium wristbands.",
+        "caption": "Disc 3 (Sanctuary — Moon 1): Under dark Blacksburg mountain stars, 'Silent Ocean (Mare Tranquillitatis)' drifts across the Sea of Tranquility.",
+        "width": 1024,
+        "height": 1024
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/floorplans/milepost-124-plan-03-level-b2.jpg",
-        "alt": "Top-down architectural floor plan of Level B2 at minus thirty-four feet showing the north landing of the ninety-degree tall escalators, eight-table Covenant Banquet Hall, Cleft Rock Sanctuary with pipe organ and grand piano, and the Synthetic Garden of Eden courtyard.",
-        "caption": "Level B2 (-34 FT) — Tall liturgical story housing Covenant Banquet Hall, Cleft Rock Sanctuary, and the adjoining underground garden courtyard.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/floorplans/milepost-124-plan-04-level-b3.jpg",
-        "alt": "Top-down architectural floor plan of Level B3 at minus forty-six feet showing twenty-four single Women's Novice rooms highlighting Room B3-09 Hannah, the north freight and laundry corridor, two Dougan luxury suites, the infirmary, nursery, and twelve maternity rooms.",
-        "caption": "Level B3 (-46 FT) — Twenty-four single Women's Novice dorm rooms (highlighting Hannah's B3-09), the clinic and nursery wing, and the opulent east suites.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/floorplans/milepost-124-plan-05-level-b4.jpg",
-        "alt": "Top-down architectural floor plan of Level B4 at minus fifty-eight feet showing the East freight escape spur with Room B4-07, Room B4-02 filing office, eight double accessible en-suite rooms highlighting Room B4-14 Preston and Hannah, twenty-four single Men's Novice rooms, and the West Disciplinary Spur.",
-        "caption": "Level B4 (-58 FT) — Deep granite level locking Room B4-07 near the Tolliver freight shaft, Room B4-14 Preston & Hannah, twenty-four Men's Novice rooms, and the West Disciplinary Spur.",
-        "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-preston-shows-hannah-faded-wrist-marks.jpg",
-        "alt": "Inside candlelit basement Room B4-14 with fifteen rows of realistic painted cinderblocks rising from the concrete floor to the ceiling, Preston Fletcher sits in his chrome wheelchair rolling back his navy sleeves to show Hannah Peterson his healing forearms.",
-        "caption": "Refreshed true-scale cinderblock masonry across all fifteen Room B4-14 and Room B4-02 lower-level story scenes.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency/album-art.jpg",
+        "alt": "Album cover for Live at the Crucible: Our Own Frequency showing an upright piano and acoustic guitar bathed in two warm amber spotlights.",
+        "caption": "Disc 5 (Our Own Frequency): Evan and Tyler step backstage while Ryan and Cassidy strip the 65,000-seat stadium down to a quiet Progress Street living room.",
+        "width": 1024,
+        "height": 1024
       }
     ]
   }
