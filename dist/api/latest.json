@@ -1,30 +1,44 @@
 {
-  "totalUpdates": 230,
+  "totalUpdates": 231,
   "perPage": 10,
-  "totalPages": 23,
+  "totalPages": 24,
   "latest": {
-    "number": 230,
-    "slug": "live-at-the-crucible-fifty-two-to-nothing-empty-arenas-f",
-    "title": "Live at the Crucible: Fifty-Two to Nothing, Empty Arenas & Five-Song Marching Forgers Opening",
-    "summary": "Two brand-new live stadium recordings from May 21, 2016 are now streaming in The Listening Room alongside an expanded five-song CPI Marching Forgers Act I opening sequence!",
-    "timestamp": "2026-12-28T23:35:16-05:00",
-    "formattedEastern": "Dec 28, 2026, 11:35 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/live-at-the-crucible-fifty-two-to-nothing-empty-arenas-f",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/aubrie/e008/c004/p003/fifty-two-to-nothing-scoreboard.jpg",
+    "number": 231,
+    "slug": "a-stone-turret-bedroom-jasmines-brass-tags-and-clovers-c",
+    "title": "A Stone Turret Bedroom, Jasmine's Brass Tags, and Clover's Cloud-Meadow Stable",
+    "summary": "Expanded Rebecca to the Rescue and Bare Rock with Rebecca's second-story stone turret bedroom flip, the return of late service horse Jasmine's brass harness tags, and Clover—Hannah's chestnut-and-white pinto miniature service horse who adopts all three housemates into her herd.",
+    "timestamp": "2026-12-29T00:20:28-05:00",
+    "formattedEastern": "Dec 29, 2026, 12:20 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/a-stone-turret-bedroom-jasmines-brass-tags-and-clovers-c",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c011-p002-clover-adopts-all-three-humans-herd.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/aubrie/e008/c004/p003/fifty-two-to-nothing-scoreboard.jpg",
-        "alt": "Inside The Crucible during Fifty-Two to Nothing: The Norfolk Reckoning, glowing Foundry Maroon and Molten Orange numerals on the North End Zone scoreboard display CPI 52 — VDU 0 while fans in Section 104, Row A cheer.",
-        "caption": "Fifty-Two to Nothing: The Norfolk Reckoning now roars at Track 1-04 alongside all 300 uniformed CPI Marching Forgers.",
-        "width": 1376,
-        "height": 768
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c011-p002-clover-adopts-all-three-humans-herd.jpg",
+        "alt": "Inside a sunlit cedar training barn, chestnut-and-white pinto miniature service horse Clover stands beside Hannah holding Jasmine's brass tags while gently nosing Preston's hand on his wheelchair and leaning warmly toward Rebecca's palm.",
+        "caption": "Matching morning in Eldridge County: thirty-one-inch Clover smells late Jasmine's recovered brass harness tags and counts Hannah, Preston, and Rebecca all into her herd.",
+        "width": 1344,
+        "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/album-art.jpg",
-        "alt": "Cover artwork for Live at the Crucible: Commonwealth Mall (Disc 2) showing a golden-hour sunset over the 65,000-seat stadium bowl.",
-        "caption": "Empty Arenas closes Disc 2 (Live at the Crucible: Commonwealth Mall) in warm Blacksburg golden-hour sunlight right before the Sunset Dinner Intermission.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c011-p002-clover-sky-cottage-dutch-door-stable-wing.jpg",
+        "alt": "Outside the sky-cottage's newly built white board-and-batten Dutch-door garden stable wing above a white sea of clouds, Hannah walks upright beside Clover and Preston's wheelchair while Rebecca, Taylor Dougan, Evelyn, and Martin cheer.",
+        "caption": "High above the clouds, carpenter Taylor Dougan joins Rebecca and her parents to welcome Clover home to the cottage's new attached Dutch-door garden stable wing.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c011-p003-clover-rubber-boots-route-348-bus-ramp.jpg",
+        "alt": "At a misty forest bus shelter, Preston rolls his manual wheelchair up the ramp of a kneeling Route 348 transit bus followed closely by Clover in four dark rubber hoof boots steadying upright Hannah while Rebecca smiles behind them.",
+        "caption": "Four cushioned rubber hoof boots on Route 348 as Clover steadies Hannah aboard the morning bus toward Sterling Plaza.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c011-p002-ssu-horticulture-class-cleft-rock-hall.jpg",
+        "alt": "Inside sunlit wood-beamed Cleft Rock Hall between the pipe organ and grand piano, Preston leads a university plant-science seminar from his wheelchair tray beside beaming Hannah, Clover in her four rubber hoof boots, Andy, Cassie, and Rebecca.",
+        "caption": "Full circle at Milepost 124: Clover stands calmly in her four rubber hoof boots right inside reclaimed Cleft Rock Hall during Preston's autumn university seminar.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
