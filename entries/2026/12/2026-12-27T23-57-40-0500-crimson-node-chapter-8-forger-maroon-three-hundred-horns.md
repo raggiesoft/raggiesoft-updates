@@ -23,7 +23,7 @@ links:
   - label: "Read Chapter 8, Part 2: Behind the Ironstone Curtain & The Flight Path"
     url: "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-8-live-at-the-crucible-the-flight-path-may-2016/part-2-behind-the-ironstone-curtain-three-hundred-horns-the-flight-path"
   - label: "Listen to The Flight Path (feat. Crimson Node)"
-    url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-11-the-flight-path"
+    url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=6-10-the-flight-path"
 ---
 Jonah just stirred two fresh mugs of cinnamon-topped stovetop hot chocolate at our oak desk here in Cloudbrook Hollow while twin-moon starlight settled over the orchard eaves, and I didn't even have to pull my eight-hour-and-thirty-four-minute older-cousin rank to keep us up reading this finale together.
 

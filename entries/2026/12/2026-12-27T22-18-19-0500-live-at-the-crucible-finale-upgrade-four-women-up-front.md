@@ -12,9 +12,9 @@ images:
     caption: "Midnight inside The Crucible after the second false ending: sixty-five thousand rainbow wristbands refuse to go dark while all three hundred Marching Forgers stay on the risers for The Flight Path."
 links:
   - label: "Listen to The Flight Path in The Listening Room"
-    url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=5-11-the-flight-path"
+    url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible?track=6-10-the-flight-path"
   - label: "Open Live at the Crucible: Operation Anvil"
-    url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-operation-anvil?track=1-11-the-flight-path"
+    url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible-operation-anvil?track=1-10-the-flight-path"
 ---
 Jonah just set two fresh ceramic mugs of thick stovetop hot chocolate down on our oak desk here in Cloudbrook Hollow while the orchard wind rustles outside our window, and I didn't even have to pull my eight-hour-and-thirty-four-minute older-cousin rank to get first listen on tonight's stadium encore.
 
