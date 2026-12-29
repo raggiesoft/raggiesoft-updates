@@ -1,37 +1,30 @@
 {
-  "totalUpdates": 228,
+  "totalUpdates": 229,
   "perPage": 10,
   "totalPages": 23,
   "latest": {
-    "number": 228,
-    "slug": "three-sides-of-cassidy-oconnell-live-at-the-crucible-not",
-    "title": "Three Sides of Cassidy O'Connell Live at the Crucible: Not Your Doll, Silent Ocean & Our Own Frequency",
-    "summary": "Added three newly recorded live performances across Discs 1, 3, and 5 of Live at the Crucible in The Listening Room and on The Stardust Engine portal—spanning Cassidy's full-throttle hard-rock showstopper 'Not Your Doll,' the lunar vacuum ballad 'Silent Ocean (Mare Tranquillitatis),' and the hushed living-room duet 'Our Own Frequency.'",
-    "timestamp": "2026-12-28T22:27:07-05:00",
-    "formattedEastern": "Dec 28, 2026, 10:27 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/three-sides-of-cassidy-oconnell-live-at-the-crucible-not",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/album-art.jpg",
+    "number": 229,
+    "slug": "where-were-you-hiding-that-voice-cassidys-not-your-doll",
+    "title": "Where Were You Hiding That Voice? Cassidy's Not Your Doll & Courtney's Syntax Error in the Books",
+    "summary": "Expanded the novel chapters for The Stardust Engine, The Eleventh Child, and Crimson Node to capture the stunned family reactions to Cassidy O'Connell's ferocious live 'Not Your Doll' performance at The Crucible and Courtney Evans's hard-rock lead vocal on 'The Illusion: Syntax Error.'",
+    "timestamp": "2026-12-28T22:49:26-05:00",
+    "formattedEastern": "Dec 28, 2026, 10:49 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/where-were-you-hiding-that-voice-cassidys-not-your-doll",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/aubrie/e008/c004/p003/not-your-doll-cassidy-front-and-center.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-the-anvil-strike/album-art.jpg",
-        "alt": "Album cover for Live at the Crucible: The Anvil Strike showing sunlit stadium tiers and golden-orange stage energy inside The Crucible.",
-        "caption": "Disc 1 (The Anvil Strike): Cassidy steps out from behind her keyboards in black leather to unleash 'Not Your Doll' with 65,000 fans shouting every chorus back.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/aubrie/e008/c004/p003/not-your-doll-cassidy-front-and-center.jpg",
+        "alt": "Cassidy O'Connell stands fiercely at the front edge of The Crucible stadium stage in a black leather jacket over a maroon CPI shirt, gripping a tilted chrome microphone stand and belting Not Your Doll beside Ryan O'Connell in his manual wheelchair.",
+        "caption": "The Stardust Engine & The Eleventh Child (May 21, 2016): Even Ryan, Evan, Tyler, and Holly stare in stunned awe as Cassidy steps out in black leather and unleashes six minutes of stadium hard-rock thunder on 'Not Your Doll.'",
+        "width": 1376,
+        "height": 768
       },
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-sanctuary-moon-1/album-art.jpg",
-        "alt": "Album cover for Live at the Crucible: Sanctuary showing a luminous sapphire lunar basin encircled by a golden orbital ring above starlit stadium wristbands.",
-        "caption": "Disc 3 (Sanctuary — Moon 1): Under dark Blacksburg mountain stars, 'Silent Ocean (Mare Tranquillitatis)' drifts across the Sea of Tranquility.",
-        "width": 1024,
-        "height": 1024
-      },
-      {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-our-own-frequency/album-art.jpg",
-        "alt": "Album cover for Live at the Crucible: Our Own Frequency showing an upright piano and acoustic guitar bathed in two warm amber spotlights.",
-        "caption": "Disc 5 (Our Own Frequency): Evan and Tyler step backstage while Ryan and Cassidy strip the 65,000-seat stadium down to a quiet Progress Street living room.",
-        "width": 1024,
-        "height": 1024
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-05c-courtney-firewall-bridge-scream.jpg",
+        "alt": "Inside the Kids House garage under blue and crimson clamp lights, Courtney Evans leans into the studio microphone tearing out of the half-time firewall bridge into a full-throated rock scream on The Illusion: Syntax Error.",
+        "caption": "Crimson Node (1999–2002): From her first scratch pass in the garage to Cassidy O'Connell's headphones on Commonwealth Green and Rachel's birthday stereo upstairs, soft-spoken Courtney leaves two whole families wondering where she hid that hard-rock voice all along.",
+        "width": 1200,
+        "height": 675
       }
     ]
   }
