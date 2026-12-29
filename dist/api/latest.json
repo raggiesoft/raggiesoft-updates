@@ -1,28 +1,35 @@
 {
-  "totalUpdates": 232,
+  "totalUpdates": 233,
   "perPage": 10,
   "totalPages": 24,
   "latest": {
-    "number": 232,
-    "slug": "quiet-lobby-call-plates-across-rebecca-to-the-rescue-and",
-    "title": "Quiet Lobby Call Plates Across Rebecca to the Rescue and Bare Rock",
-    "summary": "Polished eighteen illustrated lobby and concourse plates across Rebecca to the Rescue, Bare Rock, and RaggieSoft Backstage so idle elevator call buttons and hall lanterns stay naturally unlit whenever no one is summoning a car.",
-    "timestamp": "2026-12-29T00:48:04-05:00",
-    "formattedEastern": "Dec 29, 2026, 12:48 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/quiet-lobby-call-plates-across-rebecca-to-the-rescue-and",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c011-p001-dougans-return-jasmine-brass-nametags.jpg",
+    "number": 233,
+    "slug": "three-hundred-horns-under-the-stage-canopy-remastered-st",
+    "title": "Three Hundred Horns Under the Stage Canopy: Remastered Story Cinema™ Scenes for The Flight Path & Crimson Node",
+    "summary": "Standardized The Crucible's covered concert stage canopy and wall-to-wall 300-piece CPI Marching Forgers risers across The Flight Path's 15-scene Story Cinema™ Presentation in The Listening Room and Chapter 8 of Crimson Node in the Book Reader.",
+    "timestamp": "2026-12-29T01:19:38-05:00",
+    "formattedEastern": "Dec 29, 2026, 1:19 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/three-hundred-horns-under-the-stage-canopy-remastered-st",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-crucible-flight-path/fp-14-final-chorus-hushed-clear-into-double-tap-cleared-to-fly.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c011-p001-dougans-return-jasmine-brass-nametags.jpg",
-        "alt": "The Dougan siblings returning Jasmine's engraved brass halter nametags to Hannah, Preston, and Rebecca in the Milepost 124 ground lobby beside the quiet unlit brass passenger elevator.",
-        "caption": "Spring reunion at Milepost 124 as the Dougan siblings return Jasmine's brass halter nametags beside the quiet, uncalled 1964 elevator.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-crucible-flight-path/fp-14-final-chorus-hushed-clear-into-double-tap-cleared-to-fly.jpg",
+        "alt": "Wide midnight concert climax inside open-air The Crucible showing all 300 uniformed CPI Marching Forgers packed wall-to-wall across left, center, and right tiered risers plus the front drumline apron beneath the covered End-Stage canopy while 65,000 fans cheer",
+        "caption": "All three hundred CPI Marching Forgers arrayed wall-to-wall across the End Zone beneath The Crucible's covered concert stage canopy during the midnight climax of 'The Flight Path.'",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c009-p001-mcc-floor6-joint-student-ids.jpg",
-        "alt": "Rebecca, Preston, and Hannah holding up their new Meridian Community College student IDs on Floor 6 in front of the quiet bronze elevator bank.",
-        "caption": "Fresh student ID cards on Floor 6 of Sterling Plaza with the bronze elevator hall lanterns resting quietly behind them.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-crucible-flight-path/fp-05-300-marching-forgers-brass-fanfare-section-104-jordan.jpg",
+        "alt": "Front Row A floor view inside The Crucible showing Jordan Fuller in his wheelchair and his family cheering in front of the CPI Marching Forgers drumline battery and 300 brass players packed across all four End-Zone blocks under the covered concert stage roof",
+        "caption": "Front-row view from the field floor as The Engine Room drumline battery and twenty-nine gleaming Sousaphones roar behind The Stardust Engine and Crimson Node.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c008-p003-confetti-tunnel-two-bands-reunion.jpg",
+        "alt": "Inside the South End Zone stone tunnel mouth beside the covered concert stage canopy of The Crucible, Ryan O'Connell and Matt Miller sit wheel to wheel surrounded by The Stardust Engine, Crimson Node, Dr. Sarah Miller, Holly O'Connell, and retiring engineer Gordy amid rainbow confetti",
+        "caption": "Midnight reunion inside the South End Zone stone tunnel in Chapter 8 of Crimson Node, right beside the covered End-Stage wing.",
         "width": 1344,
         "height": 756
       }
