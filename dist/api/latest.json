@@ -1,30 +1,30 @@
 {
-  "totalUpdates": 229,
+  "totalUpdates": 230,
   "perPage": 10,
   "totalPages": 23,
   "latest": {
-    "number": 229,
-    "slug": "where-were-you-hiding-that-voice-cassidys-not-your-doll",
-    "title": "Where Were You Hiding That Voice? Cassidy's Not Your Doll & Courtney's Syntax Error in the Books",
-    "summary": "Expanded the novel chapters for The Stardust Engine, The Eleventh Child, and Crimson Node to capture the stunned family reactions to Cassidy O'Connell's ferocious live 'Not Your Doll' performance at The Crucible and Courtney Evans's hard-rock lead vocal on 'The Illusion: Syntax Error.'",
-    "timestamp": "2026-12-28T22:49:26-05:00",
-    "formattedEastern": "Dec 28, 2026, 10:49 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/where-were-you-hiding-that-voice-cassidys-not-your-doll",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/aubrie/e008/c004/p003/not-your-doll-cassidy-front-and-center.jpg",
+    "number": 230,
+    "slug": "live-at-the-crucible-fifty-two-to-nothing-empty-arenas-f",
+    "title": "Live at the Crucible: Fifty-Two to Nothing, Empty Arenas & Five-Song Marching Forgers Opening",
+    "summary": "Two brand-new live stadium recordings from May 21, 2016 are now streaming in The Listening Room alongside an expanded five-song CPI Marching Forgers Act I opening sequence!",
+    "timestamp": "2026-12-28T23:35:16-05:00",
+    "formattedEastern": "Dec 28, 2026, 11:35 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/live-at-the-crucible-fifty-two-to-nothing-empty-arenas-f",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/aubrie/e008/c004/p003/fifty-two-to-nothing-scoreboard.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/aubrie/e008/c004/p003/not-your-doll-cassidy-front-and-center.jpg",
-        "alt": "Cassidy O'Connell stands fiercely at the front edge of The Crucible stadium stage in a black leather jacket over a maroon CPI shirt, gripping a tilted chrome microphone stand and belting Not Your Doll beside Ryan O'Connell in his manual wheelchair.",
-        "caption": "The Stardust Engine & The Eleventh Child (May 21, 2016): Even Ryan, Evan, Tyler, and Holly stare in stunned awe as Cassidy steps out in black leather and unleashes six minutes of stadium hard-rock thunder on 'Not Your Doll.'",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/aubrie/e008/c004/p003/fifty-two-to-nothing-scoreboard.jpg",
+        "alt": "Inside The Crucible during Fifty-Two to Nothing: The Norfolk Reckoning, glowing Foundry Maroon and Molten Orange numerals on the North End Zone scoreboard display CPI 52 — VDU 0 while fans in Section 104, Row A cheer.",
+        "caption": "Fifty-Two to Nothing: The Norfolk Reckoning now roars at Track 1-04 alongside all 300 uniformed CPI Marching Forgers.",
         "width": 1376,
         "height": 768
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/syntax-error-05c-courtney-firewall-bridge-scream.jpg",
-        "alt": "Inside the Kids House garage under blue and crimson clamp lights, Courtney Evans leans into the studio microphone tearing out of the half-time firewall bridge into a full-throated rock scream on The Illusion: Syntax Error.",
-        "caption": "Crimson Node (1999–2002): From her first scratch pass in the garage to Cassidy O'Connell's headphones on Commonwealth Green and Rachel's birthday stereo upstairs, soft-spoken Courtney leaves two whole families wondering where she hid that hard-rock voice all along.",
-        "width": 1200,
-        "height": 675
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2016-live-at-the-crucible-commonwealth-mall/album-art.jpg",
+        "alt": "Cover artwork for Live at the Crucible: Commonwealth Mall (Disc 2) showing a golden-hour sunset over the 65,000-seat stadium bowl.",
+        "caption": "Empty Arenas closes Disc 2 (Live at the Crucible: Commonwealth Mall) in warm Blacksburg golden-hour sunlight right before the Sunset Dinner Intermission.",
+        "width": 1024,
+        "height": 1024
       }
     ]
   }
