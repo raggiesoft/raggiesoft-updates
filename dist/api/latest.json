@@ -1,38 +1,16 @@
 {
-  "totalUpdates": 233,
+  "totalUpdates": 234,
   "perPage": 10,
   "totalPages": 24,
   "latest": {
-    "number": 233,
-    "slug": "three-hundred-horns-under-the-stage-canopy-remastered-st",
-    "title": "Three Hundred Horns Under the Stage Canopy: Remastered Story Cinema™ Scenes for The Flight Path & Crimson Node",
-    "summary": "Standardized The Crucible's covered concert stage canopy and wall-to-wall 300-piece CPI Marching Forgers risers across The Flight Path's 15-scene Story Cinema™ Presentation in The Listening Room and Chapter 8 of Crimson Node in the Book Reader.",
-    "timestamp": "2026-12-29T01:19:38-05:00",
-    "formattedEastern": "Dec 29, 2026, 1:19 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/three-hundred-horns-under-the-stage-canopy-remastered-st",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-crucible-flight-path/fp-14-final-chorus-hushed-clear-into-double-tap-cleared-to-fly.jpg",
-    "images": [
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-crucible-flight-path/fp-14-final-chorus-hushed-clear-into-double-tap-cleared-to-fly.jpg",
-        "alt": "Wide midnight concert climax inside open-air The Crucible showing all 300 uniformed CPI Marching Forgers packed wall-to-wall across left, center, and right tiered risers plus the front drumline apron beneath the covered End-Stage canopy while 65,000 fans cheer",
-        "caption": "All three hundred CPI Marching Forgers arrayed wall-to-wall across the End Zone beneath The Crucible's covered concert stage canopy during the midnight climax of 'The Flight Path.'",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/stardust-engine/slides-crucible-flight-path/fp-05-300-marching-forgers-brass-fanfare-section-104-jordan.jpg",
-        "alt": "Front Row A floor view inside The Crucible showing Jordan Fuller in his wheelchair and his family cheering in front of the CPI Marching Forgers drumline battery and 300 brass players packed across all four End-Zone blocks under the covered concert stage roof",
-        "caption": "Front-row view from the field floor as The Engine Room drumline battery and twenty-nine gleaming Sousaphones roar behind The Stardust Engine and Crimson Node.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/crimson-node/e004-c008-p003-confetti-tunnel-two-bands-reunion.jpg",
-        "alt": "Inside the South End Zone stone tunnel mouth beside the covered concert stage canopy of The Crucible, Ryan O'Connell and Matt Miller sit wheel to wheel surrounded by The Stardust Engine, Crimson Node, Dr. Sarah Miller, Holly O'Connell, and retiring engineer Gordy amid rainbow confetti",
-        "caption": "Midnight reunion inside the South End Zone stone tunnel in Chapter 8 of Crimson Node, right beside the covered End-Stage wing.",
-        "width": 1344,
-        "height": 756
-      }
-    ]
+    "number": 234,
+    "slug": "smoother-lock-screen-listening-centered-sing-along-lyric",
+    "title": "Smoother Lock-Screen Listening, Centered Sing-Along Lyrics & Mobile Repeat Controls in The Listening Room",
+    "summary": "Fixed lock-screen playback interruptions on iPhone and iPad, centered highlighted sing-along lyrics cleanly in Stage View across Light and Dark Modes, and added one-tap Repeat and Shuffle controls to the mobile bottom player bar.",
+    "timestamp": "2026-12-29T10:00:11-05:00",
+    "formattedEastern": "Dec 29, 2026, 10:00 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/smoother-lock-screen-listening-centered-sing-along-lyric",
+    "image": null,
+    "images": []
   }
 }

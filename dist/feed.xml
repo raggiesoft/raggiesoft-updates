@@ -5,7 +5,20 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-29T06:19:38.000Z</updated>
+  <updated>2026-12-29T15:00:11.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/smoother-lock-screen-listening-centered-sing-along-lyric</id>
+    <title>Update #234: Smoother Lock-Screen Listening, Centered Sing-Along Lyrics &amp; Mobile Repeat Controls in The Listening Room</title>
+    <link href="https://updates.raggiesoft.com/entry/smoother-lock-screen-listening-centered-sing-along-lyric" rel="alternate" type="text/html" />
+    <published>2026-12-29T15:00:11.000Z</published>
+    <updated>2026-12-29T15:00:11.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Fixed lock-screen playback interruptions on iPhone and iPad, centered highlighted sing-along lyrics cleanly in Stage View across Light and Dark Modes, and added one-tap Repeat and Shuffle controls to the mobile bottom player bar.</summary>
+    <content type="html">&lt;p&gt;Jonah just stirred a fresh pot of velvety stovetop hot chocolate with a pinch of nutmeg here in Cloudbrook Hollow while morning sunlight warmed the oak desk beside our window, and we spent the morning tuning up mobile listening inside &lt;strong&gt;The Listening Room&lt;/strong&gt;!&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Uninterrupted Lock-Screen Listening on iPhone &amp;amp; iPad:&lt;/strong&gt; Songs now keep playing smoothly without cutting out when you lock your phone screen or tuck it into your pocket, complete with full Lock Screen and headphone controls for jumping between tracks and scrubbing through a song.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Centered, Easy-to-Spot Sing-Along Lyrics:&lt;/strong&gt; Fixed a mobile alignment hiccup in the Listening Stage where the currently sung lyric line could slip out of view above the lyric card, and brightened the active line highlight so you can always spot the exact verse being sung at a glance in both Day Shift and Night Shift.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One-Tap Repeat &amp;amp; Shuffle on Mobile:&lt;/strong&gt; Reorganized the compact phone player bar at the bottom of the screen into two clean, breathable rows—giving full room to read the song title while putting &lt;strong&gt;Repeat&lt;/strong&gt; (Queue or Single Song) and &lt;strong&gt;Shuffle&lt;/strong&gt; right under your thumb on every page!&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/three-hundred-horns-under-the-stage-canopy-remastered-st</id>
     <title>Update #233: Three Hundred Horns Under the Stage Canopy: Remastered Story Cinema™ Scenes for The Flight Path &amp; Crimson Node</title>
