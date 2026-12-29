@@ -1,16 +1,24 @@
 {
-  "totalUpdates": 234,
+  "totalUpdates": 235,
   "perPage": 10,
   "totalPages": 24,
   "latest": {
-    "number": 234,
-    "slug": "smoother-lock-screen-listening-centered-sing-along-lyric",
-    "title": "Smoother Lock-Screen Listening, Centered Sing-Along Lyrics & Mobile Repeat Controls in The Listening Room",
-    "summary": "Fixed lock-screen playback interruptions on iPhone and iPad, centered highlighted sing-along lyrics cleanly in Stage View across Light and Dark Modes, and added one-tap Repeat and Shuffle controls to the mobile bottom player bar.",
-    "timestamp": "2026-12-29T10:00:11-05:00",
-    "formattedEastern": "Dec 29, 2026, 10:00 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/smoother-lock-screen-listening-centered-sing-along-lyric",
-    "image": null,
-    "images": []
+    "number": 235,
+    "slug": "the-listening-room-complete-beginning-to-end-studio-albu",
+    "title": "The Listening Room: Complete Beginning-to-End Studio Albums Playlists for Every Band",
+    "summary": "Stream every Engine Room Records band's official studio albums straight through in chronological order—with live albums and compilation war chests left out and new studio releases added automatically.",
+    "timestamp": "2026-12-29T10:16:17-05:00",
+    "formattedEastern": "Dec 29, 2026, 10:16 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/the-listening-room-complete-beginning-to-end-studio-albu",
+    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/social-preview.jpg",
+        "alt": "The Stardust Engine banner artwork on The Listening Room",
+        "caption": "Every band on the Engine Room Records roster now has a dynamic Studio Albums playlist that plays their studio records front-to-back in chronological order.",
+        "width": 1200,
+        "height": 630
+      }
+    ]
   }
 }
