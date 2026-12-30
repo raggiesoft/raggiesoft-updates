@@ -11,7 +11,7 @@ images:
   - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c001-p001-sunday-welcome-table-eye-level-pov.jpg"
     alt: "Stepping off the descending escalator into Founders Commons on Sunday morning, seventeen-year-old Hannah Peterson sits in her slate-blue wool jumper and white blouse behind the gold-and-cream Welcome Table handing worship bulletins to seventeen-year-old Kendra Sloane and her family while Taylor and Andy Dougan watch from the right hallway."
     caption: "Bare Rock, Chapter 1: Seventeen-year-old Hannah Peterson greeting Sunday morning worshippers at the Founders Commons Welcome Table in June 2023."
-  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-b3-hannah-boards-peelle-freight-escape.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-b3-hannah-boards-tolliver-freight-escape.jpg"
     alt: "Inside the open olive-steel vertical freight elevator stopped on Level B3, nineteen-year-old Preston Fletcher reaches out from his wheelchair to steady eighteen-year-old Hannah Peterson as she limps aboard to escape alongside him."
     caption: "Rebecca to the Rescue, Chapter 5: Hannah boards Preston's ascending freight elevator on Level B3 before holding onto his rear wheelchair handles like a rolling walker all the way out to Rebecca's van."
   - url: "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-botanical-bed-hannah-human-teddy-bear-cuddle.jpg"

@@ -11,7 +11,7 @@ images:
     alt: "Rejected architectural draft showing both a gold passenger elevator door on the front of the concrete shaft and an industrial steel freight elevator door with a wooden dolly cut directly into the 90-degree right side of that exact same shaft in the public lobby"
     caption: "Before human review: the automated draft put the gold passenger door on the front face and the industrial freight door around the 90-degree side wall of the exact same concrete shaft right in the carpeted lobby."
     href: "https://michaelpragsdale.com/case-studies/agentic-multimodal-accessibility"
-  - url: "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/milepost-124-peelle-vertical-freight-bay.jpg"
+  - url: "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/milepost-124-tolliver-vertical-freight-bay.jpg"
     alt: "Corrected architectural plate showing a dedicated concrete shipping and receiving loading dock with roll-up bay doors, stacked pallets, a platform scale, and its own separate freight elevator"
     caption: "After human direction: separating the public passenger lobby from a dedicated back-of-house shipping and receiving loading dock."
     href: "https://michaelpragsdale.com/case-studies/agentic-multimodal-accessibility"
