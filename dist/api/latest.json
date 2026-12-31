@@ -1,16 +1,38 @@
 {
-  "totalUpdates": 240,
+  "totalUpdates": 241,
   "perPage": 10,
-  "totalPages": 24,
+  "totalPages": 25,
   "latest": {
-    "number": 240,
-    "slug": "raggiesoft-engine-room-song-era-switcher-completed-featu",
-    "title": "RaggieSoft Engine Room: Song Era Switcher, Completed Featured Albums & Cross-Device Sync",
-    "summary": "Switch between studio, blueprint, and concert eras of any song without losing your Up Next queue, browse strictly completed albums on the Featured shelf, manage saved offline songs individually, and sync Favorites and Playlists across devices with a scannable QR code.",
-    "timestamp": "2026-12-30T23:17:56-05:00",
-    "formattedEastern": "Dec 30, 2026, 11:17 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/raggiesoft-engine-room-song-era-switcher-completed-featu",
-    "image": null,
-    "images": []
+    "number": 241,
+    "slug": "rebecca-to-the-rescue-chapter-4-expansion-eldridge-count",
+    "title": "Rebecca to the Rescue Chapter 4 Expansion & Eldridge County Highways Backstage Tour",
+    "summary": "Added a brand-new illustrated Chapter 4 story part in Rebecca to the Rescue showing the evening Rebecca walked out on Matt over her brother Preston's hugs and moved into her one-bedroom sky-cottage with her parents' blessing, alongside a nine-photo Eldridge County highway and transit tour on RaggieSoft Backstage.",
+    "timestamp": "2026-12-30T23:42:53-05:00",
+    "formattedEastern": "Dec 30, 2026, 11:42 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-chapter-4-expansion-eldridge-count",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
+        "alt": "Inside the green-leaf-wallpapered Botanical Queen Bedroom of Rebecca's 2,850-foot sky-cottage on move-in afternoon, Rebecca Fletcher and her mother Evelyn smooth the botanical duvet across the cottage's single wide Queen bed while her father Martin stands smiling beside the headboard holding a small pocket level.",
+        "caption": "Rebecca to the Rescue — Chapter 4, Part 4: Evelyn and Martin Fletcher help Rebecca set up the single cozy Queen bedroom up in her sky-cottage.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/meridian-i5-i96-downtown-compact-urban-turbine.jpg",
+        "alt": "High rooftop view over Downtown Meridian City showing the tight three-level I-5 and I-96 green-steel urban turbine interchange swirling within fifteen feet of historic red-brick warehouses with 135-story Sterling Plaza rising into the clouds.",
+        "caption": "RaggieSoft Backstage — Downtown Meridian's three-level green-steel urban turbine interchange and 135-story Sterling Plaza.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-backstage/images/scenes/emta-green-line-meridian-way-ne-true-brt.jpg",
+        "alt": "Elevated crosswalk view looking east up Meridian Way NE showing twin unbroken center-median red bus-only lanes, accessible sloped crosswalk ramps onto staggered raised median platforms, and an articulated EMTA Green Line transit coach.",
+        "caption": "RaggieSoft Backstage — The center-running EMTA Green Line busway along Meridian Way NE.",
+        "width": 1344,
+        "height": 756
+      }
+    ]
   }
 }
