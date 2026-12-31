@@ -1,23 +1,44 @@
 {
-  "totalUpdates": 242,
+  "totalUpdates": 243,
   "perPage": 10,
   "totalPages": 25,
   "latest": {
-    "number": 242,
-    "slug": "holly-oconnells-brief-1985-basement-shout-1986-vocal-boo",
-    "title": "Holly O'Connell's Brief 1985 Basement Shout & 1986 Vocal Booth Lore in Engine Room",
-    "summary": "Expanded the behind-the-song liner notes for 'The Stardust Engine (Progress Street Basement Take 16)' and 'The Stardust Engine (The Rejected Mix)' with the story of Holly O'Connell briefly joining Cassidy at the microphone before choosing backstage management.",
-    "timestamp": "2026-12-31T00:42:34-05:00",
-    "formattedEastern": "Dec 31, 2026, 12:42 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/holly-oconnells-brief-1985-basement-shout-1986-vocal-boo",
-    "image": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-draper-and-progress-blueprints/social-preview.jpg",
+    "number": 243,
+    "slug": "rebecca-to-the-rescue-bare-rock-inside-sister-brenda-van",
+    "title": "Rebecca to the Rescue & Bare Rock: Inside Sister Brenda Vane & Four Illustrated Basement Scenes",
+    "summary": "Expanded Sister Brenda Vane's unloved backstory and scenes across Rebecca to the Rescue Chapter 4, Bare Rock Chapter 3, and RaggieSoft Backstage, complete with four newly illustrated and refined scene plates.",
+    "timestamp": "2026-12-31T00:51:48-05:00",
+    "formattedEastern": "Dec 31, 2026, 12:51 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-bare-rock-inside-sister-brenda-van",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-brenda-strict-arrival-b4-14.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/artists/the-stardust-engine/2012-draper-and-progress-blueprints/social-preview.jpg",
-        "alt": "Draper & Progress Blueprints archival cover artwork by The Stardust Engine",
-        "caption": "Holly O'Connell's 1979–1989 Draper Road and Progress Street cassette ledger in RaggieSoft Engine Room.",
-        "width": 1200,
-        "height": 630
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-brenda-strict-arrival-b4-14.jpg",
+        "alt": "Inside basement Room B4-14 beside the imitation-gold bed divided by a rolled grey bolster pillow, twenty-six-year-old Sister Brenda Vane stands ramrod-straight in her slate-grey wool dress glaring down at eighteen-year-old Preston Fletcher in his folding wheelchair.",
+        "caption": "January 20, 2024: Sister Brenda Vane takes over Room B4-14 with a dividing bolster pillow and cold logging-camp rules.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-brenda-cold-nursery-dutch-door.jpg",
+        "alt": "In the carpeted Level B3 corridor outside the low oak Dutch half-door of the Cradle Nursery, a blond two-year-old toddler boy reaches both arms upward toward his mother while Sister Brenda Vane hands folded white crib sheets coldly to an older nursery matron without looking down, as Preston watches from his wheelchair.",
+        "caption": "March 17, 2024: Outside the Level B3 Cradle Nursery half-door, Preston sees why Brenda treats babies purely like church tally marks.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p003-brenda-overtight-suffocating-hug.jpg",
+        "alt": "Inside Room B4-14, Sister Brenda Vane clamps a suffocating two-arm squeeze around Preston Fletcher's shoulders in his wheelchair while Preston bites his trembling lower lip behind his glasses holding back glistening tears.",
+        "caption": "April 18, 2024: Terrified she will smack him if a single tear falls, Preston holds back stinging tears during Brenda's breath-stealing squeeze.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c003-p001-trooper-arrests-brenda-west-solitary.jpg",
+        "alt": "Down the painted-cinderblock Level B4 West Disciplinary Spur outside open steel Solitary Cell B4-W2, Washington State Patrol Trooper Mara Lindstrom escorts handcuffed Sister Brenda Vane past Cindy, Taylor, and Andy Dougan.",
+        "caption": "December 6, 2024 (Bare Rock Ch. 3): Trooper Mara Lindstrom leads unrepentant Brenda Vane out of West Solitary while Taylor, Cindy, and Andy Dougan watch.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
