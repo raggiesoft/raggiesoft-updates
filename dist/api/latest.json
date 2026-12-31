@@ -1,16 +1,24 @@
 {
-  "totalUpdates": 247,
+  "totalUpdates": 248,
   "perPage": 10,
   "totalPages": 25,
   "latest": {
-    "number": 247,
-    "slug": "desktop-tablet-menu-bar-across-engine-room",
-    "title": "Desktop & Tablet Menu Bar Across Engine Room",
-    "summary": "Added a complete top menu bar and keyboard shortcuts for Playlists, Now Playing views, Story Cinema, Alternate Song Versions, Radio, and Audio Settings across RaggieSoft Engine Room.",
-    "timestamp": "2026-12-31T14:13:50-05:00",
-    "formattedEastern": "Dec 31, 2026, 2:13 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/desktop-tablet-menu-bar-across-engine-room",
-    "image": null,
-    "images": []
+    "number": 248,
+    "slug": "raggiesoft-engine-room-across-every-hall-living-room-scr",
+    "title": "RaggieSoft Engine Room Across Every Hall & Living-Room Screen",
+    "summary": "Unified RaggieSoft Engine Room naming and fresh social preview cards across every RaggieSoft site, alongside spatial Story Cinema theater viewing and living-room television playback.",
+    "timestamp": "2026-12-31T16:11:24-05:00",
+    "formattedEastern": "Dec 31, 2026, 4:11 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/raggiesoft-engine-room-across-every-hall-living-room-scr",
+    "image": "https://music.raggiesoft.com/og-radio.jpg?v=20261231b",
+    "images": [
+      {
+        "url": "https://music.raggiesoft.com/og-radio.jpg?v=20261231b",
+        "alt": "Ryan and Cassidy O'Connell performing in Studio A on the refreshed RaggieSoft Engine Room Radio preview card",
+        "caption": "Fresh RaggieSoft Engine Room Radio card from Studio A, uniting our commercial-free full-roster and artist broadcasts under the RaggieSoft Engine Room banner.",
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 }
