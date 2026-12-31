@@ -1,15 +1,15 @@
 {
-  "totalUpdates": 246,
+  "totalUpdates": 247,
   "perPage": 10,
   "totalPages": 25,
   "latest": {
-    "number": 246,
-    "slug": "clean-multi-line-verse-formatting-in-engine-room-lyrics",
-    "title": "Clean Multi-Line Verse Formatting in Engine Room Lyrics & Story Cinema",
-    "summary": "Multi-line song verses now break cleanly line-by-line across Sing-Along Lyrics, Story Cinema, and Fullscreen Closed Captions across every band in RaggieSoft Engine Room.",
-    "timestamp": "2026-12-31T13:49:11-05:00",
-    "formattedEastern": "Dec 31, 2026, 1:49 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/clean-multi-line-verse-formatting-in-engine-room-lyrics",
+    "number": 247,
+    "slug": "desktop-tablet-menu-bar-across-engine-room",
+    "title": "Desktop & Tablet Menu Bar Across Engine Room",
+    "summary": "Added a complete top menu bar and keyboard shortcuts for Playlists, Now Playing views, Story Cinema, Alternate Song Versions, Radio, and Audio Settings across RaggieSoft Engine Room.",
+    "timestamp": "2026-12-31T14:13:50-05:00",
+    "formattedEastern": "Dec 31, 2026, 2:13 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/desktop-tablet-menu-bar-across-engine-room",
     "image": null,
     "images": []
   }
