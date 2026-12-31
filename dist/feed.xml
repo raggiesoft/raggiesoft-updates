@@ -5,7 +5,20 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-31T18:42:25.000Z</updated>
+  <updated>2026-12-31T18:49:11.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/clean-multi-line-verse-formatting-in-engine-room-lyrics</id>
+    <title>Update #246: Clean Multi-Line Verse Formatting in Engine Room Lyrics &amp; Story Cinema</title>
+    <link href="https://updates.raggiesoft.com/entry/clean-multi-line-verse-formatting-in-engine-room-lyrics" rel="alternate" type="text/html" />
+    <published>2026-12-31T18:49:11.000Z</published>
+    <updated>2026-12-31T18:49:11.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Multi-line song verses now break cleanly line-by-line across Sing-Along Lyrics, Story Cinema, and Fullscreen Closed Captions across every band in RaggieSoft Engine Room.</summary>
+    <content type="html">&lt;p&gt;Jonah just set two steaming mugs of stovetop hot chocolate down on the oak desk here in our Cloudbrook Hollow flat while a crisp orchard breeze drifted past the window, and Hallie immediately pulled her eight-hour-and-thirty-four-minute older-cousin rank to claim the seat closest to the quilt.&lt;/p&gt;
+&lt;p&gt;We spent the afternoon polishing how song verses read while you listen along inside RaggieSoft Engine Room. Whenever a timed lyric phrase carries two or three lines of a verse together, each poetic line now breaks cleanly onto its own row instead of running together into a single sentence. Whether you are following along in the scrolling Sing-Along Lyrics view, watching a Story Cinema presentation, or reading Closed Captions in landscape fullscreen across any band on the Engine Room Records roster, every verse breathes just the way it was sung.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/raggiesoft-parallel-perspectives-rebeccas-year-above-the</id>
     <title>Update #245: RaggieSoft Parallel Perspectives &amp; Rebecca&#39;s Year Above the Clouds</title>

@@ -1,38 +1,16 @@
 {
-  "totalUpdates": 245,
+  "totalUpdates": 246,
   "perPage": 10,
   "totalPages": 25,
   "latest": {
-    "number": 245,
-    "slug": "raggiesoft-parallel-perspectives-rebeccas-year-above-the",
-    "title": "RaggieSoft Parallel Perspectives & Rebecca's Year Above the Clouds",
-    "summary": "Introduced RaggieSoft Parallel Perspectives—attached character-perspective mini-novels for major storyline separations with gentle Reunion Loop-Back checkpoints—debuting with Rebecca's six-part illustrated mini-novel in Rebecca to the Rescue.",
-    "timestamp": "2026-12-31T13:42:25-05:00",
-    "formattedEastern": "Dec 31, 2026, 1:42 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/raggiesoft-parallel-perspectives-rebeccas-year-above-the",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
-    "images": [
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
-        "alt": "Widescreen book cover for Rebecca to the Rescue stamped with the official RaggieSoft Parallel Perspectives circular teal-and-gold seal.",
-        "caption": "Rebecca to the Rescue debuts the new RaggieSoft Parallel Perspectives seal and collection shelf across books.raggiesoft.com, Windows, and Mac.",
-        "width": 1200,
-        "height": 630
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p002-july-founders-commons-fierce-hug.jpg",
-        "alt": "Preston embracing his sister Rebecca tightly in Founders Commons while Matt stands impatiently near the table checking his watch.",
-        "caption": "From Part 2 of The Year Above the Clouds: Preston's fierce July hug in Founders Commons that reminds Rebecca what family loyalty truly means.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/persp-rebecca-p005-solberg-titan-cedar-tour.jpg",
-        "alt": "Retired structural geologist Dr. Magnus Solberg showing Rebecca and her parents Tom and Linda the hollow living Titan Cedar elevator trunk beneath the sky-cottage plateau.",
-        "caption": "From Part 5 of The Year Above the Clouds: Dr. Magnus Solberg welcoming Rebecca, Tom, and Linda to the living Titan Cedar sky-cottage sanctuary.",
-        "width": 1344,
-        "height": 756
-      }
-    ]
+    "number": 246,
+    "slug": "clean-multi-line-verse-formatting-in-engine-room-lyrics",
+    "title": "Clean Multi-Line Verse Formatting in Engine Room Lyrics & Story Cinema",
+    "summary": "Multi-line song verses now break cleanly line-by-line across Sing-Along Lyrics, Story Cinema, and Fullscreen Closed Captions across every band in RaggieSoft Engine Room.",
+    "timestamp": "2026-12-31T13:49:11-05:00",
+    "formattedEastern": "Dec 31, 2026, 1:49 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/clean-multi-line-verse-formatting-in-engine-room-lyrics",
+    "image": null,
+    "images": []
   }
 }
