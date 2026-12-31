@@ -5,7 +5,21 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-31T02:16:09.000Z</updated>
+  <updated>2026-12-31T04:17:56.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/raggiesoft-engine-room-song-era-switcher-completed-featu</id>
+    <title>Update #240: RaggieSoft Engine Room: Song Era Switcher, Completed Featured Albums &amp; Cross-Device Sync</title>
+    <link href="https://updates.raggiesoft.com/entry/raggiesoft-engine-room-song-era-switcher-completed-featu" rel="alternate" type="text/html" />
+    <published>2026-12-31T04:17:56.000Z</published>
+    <updated>2026-12-31T04:17:56.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Switch between studio, blueprint, and concert eras of any song without losing your Up Next queue, browse strictly completed albums on the Featured shelf, manage saved offline songs individually, and sync Favorites and Playlists across devices with a scannable QR code.</summary>
+    <content type="html">&lt;p&gt;Jonah just set two fresh mugs of steaming stovetop hot chocolate down on our oak desk here in Cloudbrook Hollow while twin-moon light settles over the orchard outside our window, and I reminded him—by a very dignified eight hours and thirty-four minutes—that older cousins get first pick of tonight&amp;#39;s playlist.&lt;/p&gt;
+&lt;p&gt;We spent the evening bringing a batch of listener-requested upgrades into &lt;a href=&quot;https://music.raggiesoft.com/&quot;&gt;RaggieSoft Engine Room&lt;/a&gt; across the web player and our companion apps:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;One-Tap Song Versions &amp;amp; Era Switcher:&lt;/strong&gt; Whenever a song has multiple recordings across the Engine Room Records catalog—from early acoustic farmhouse drafts to full studio masters and live stadium performances—a new &lt;strong&gt;Versions&lt;/strong&gt; pill appears right inside Now Playing. You can swap to another era on the spot while keeping the rest of your Up Next queue untouched, or tap &lt;strong&gt;Play Next&lt;/strong&gt; to compare two recordings back to back.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;100% Completed Featured Releases:&lt;/strong&gt; Every album showcased on the Featured Releases shelf is now guaranteed to be completely recorded from opening track to finale. Releases that still have songs in the studio stay tucked inside the full catalog until every track is ready.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Song-by-Song Offline Storage Controls &amp;amp; System Storage Visibility:&lt;/strong&gt; Saved offline music now expands cleanly from Artist to Album to individual Song so you can check space and remove single songs, single albums, or full artist collections anytime—including right inside iPhone and iPad Storage Settings and the Files app.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Interactive Up Next Queue, Companion Story Handoff, Ambient Stage &amp;amp; Gentle Sleep Fade:&lt;/strong&gt; Reorder or clear upcoming songs in Up Next, save any queue as a custom playlist, jump straight into the companion novel in &lt;a href=&quot;https://books.raggiesoft.com/&quot;&gt;RaggieSoft Book Reader&lt;/a&gt; or liner dossiers in &lt;a href=&quot;https://backstage.raggiesoft.com/music&quot;&gt;RaggieSoft Backstage&lt;/a&gt;, dim controls during evening listening with &lt;strong&gt;Ambient Stage&lt;/strong&gt;, and drift off to a gentle ten-second volume fade-out on the Sleep Timer.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Instant Cross-Device Sync QR &amp;amp; Link:&lt;/strong&gt; Visit &lt;a href=&quot;https://music.raggiesoft.com/settings&quot;&gt;Preferences &amp;amp; Sync&lt;/a&gt; to scan a QR code or copy a Sync Link that carries your Favorite songs, Playlists, and Resume spot across iPhone, iPad, Mac, Apple TV, Windows, and the web with no account needed.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-engine-room-across-web-iphone-ipad</id>
     <title>Update #239: Welcome to RaggieSoft Engine Room Across Web, iPhone, iPad, Mac, and Windows</title>
