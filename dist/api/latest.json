@@ -1,44 +1,23 @@
 {
-  "totalUpdates": 238,
+  "totalUpdates": 239,
   "perPage": 10,
   "totalPages": 24,
   "latest": {
-    "number": 238,
-    "slug": "milepost-124-architecture-indoor-portrait-refresh",
-    "title": "Milepost 124 Architecture & Indoor Portrait Refresh",
-    "summary": "Aligned every level of the Milepost 124 building across Rebecca to the Rescue, Bare Rock, and RaggieSoft Backstage—from the ground-floor bakery counter and service doors down to true-scale lower-level masonry and Cassie Dougan's indoor portraits.",
-    "timestamp": "2026-12-29T22:47:25-05:00",
-    "formattedEastern": "Dec 29, 2026, 10:47 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/milepost-124-architecture-indoor-portrait-refresh",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-gold-elevator-ground-lobby-escape.jpg",
+    "number": 239,
+    "slug": "welcome-to-raggiesoft-engine-room-across-web-iphone-ipad",
+    "title": "Welcome to RaggieSoft Engine Room Across Web, iPhone, iPad, Mac, and Windows",
+    "summary": "Our music streaming, Sing-Along Lyrics, and Story Cinema home at music.raggiesoft.com and across native apps now carries one unified name: RaggieSoft Engine Room.",
+    "timestamp": "2026-12-30T21:16:09-05:00",
+    "formattedEastern": "Dec 30, 2026, 9:16 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/welcome-to-raggiesoft-engine-room-across-web-iphone-ipad",
+    "image": "https://assets.raggiesoft.com/engine-room-records/images/og/story-cinema-og.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c005-p002-gold-elevator-ground-lobby-escape.jpg",
-        "alt": "Inside the ground-floor lobby of the Milepost 124 mountain building, Hannah pushes Preston's wheelchair briskly out through the outward-swinging metal service doors directly beside the bakery display counter toward the front entrance while a surprised guard reaches out from beside the closed gold passenger elevator.",
-        "caption": "Preston and Hannah burst out of the rear service doors right beside the ground-floor counter in Rebecca to the Rescue.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e001-c005-p001-glazed-breeze-blocks-and-two-hundred-fourteen-dollars.jpg",
-        "alt": "Inside the storm-glazed Milepost 124 roadside pavilion with dark-bronze framed glass sealing the patterned concrete breeze blocks against mountain snow, Cindy, Cassie without her outdoor winter cap, Luke in his wheelchair, and Taylor celebrate their opening-day provisions ledger beside the wooden counter.",
-        "caption": "The four Dougan siblings celebrate opening day inside their newly storm-glazed Milepost 124 mountain pavilion in Bare Rock.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p006-preston-shows-hannah-faded-wrist-marks.jpg",
-        "alt": "Sitting together on the bed inside their lower-level painted cinderblock room with true-scale masonry courses behind them, Preston gently holds up his wrists to show Hannah the faded marks that make both of them determined to get home safely.",
-        "caption": "True-scale lower-level masonry across every downstairs bedroom, office, and workshop scene.",
+        "url": "https://assets.raggiesoft.com/engine-room-records/images/og/story-cinema-og.jpg",
+        "alt": "RaggieSoft Engine Room Story Cinema Theater banner showing the X-1 Stardust rocket plane climbing into the night sky",
+        "caption": "RaggieSoft Engine Room brings all 53 Engine Room Records releases, Sing-Along Lyrics, chronological Studio Albums by Artist marathons, and widescreen Story Cinema together under one unmistakable roof.",
         "width": 1200,
-        "height": 675
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/2x3/bare-rock.jpg",
-        "alt": "The vertical book cover of Bare Rock: Four Stories Up From Underground by Michael Ragsdale, showing Cindy, Taylor, Luke in his wheelchair, and golden-blonde Cassie holding two warm sourdough loaves inside their sunlit storm-glazed mountain bakery.",
-        "caption": "Updated Bare Rock cover portrait with Cassie wearing her winter cap only outdoors in the mountain snow.",
-        "width": 832,
-        "height": 1248
+        "height": 630
       }
     ]
   }
