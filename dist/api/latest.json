@@ -1,21 +1,21 @@
 {
-  "totalUpdates": 249,
+  "totalUpdates": 250,
   "perPage": 10,
   "totalPages": 25,
   "latest": {
-    "number": 249,
-    "slug": "a-dedicated-story-cinema-home-full-screen-theater-contro",
-    "title": "A Dedicated Story Cinema Home & Full-Screen Theater Controls",
-    "summary": "Promoted Story Cinema to its own primary sidebar and tab destination across RaggieSoft Engine Room, featuring multi-chapter shows like From Blueprints to the Stars: The U.S.S. Ad Astra Story Cinema and customizable full-screen launch settings.",
-    "timestamp": "2026-12-31T17:11:29-05:00",
-    "formattedEastern": "Dec 31, 2026, 5:11 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/a-dedicated-story-cinema-home-full-screen-theater-contro",
-    "image": "https://assets.raggiesoft.com/engine-room-records/playlists/ad-astra-evolution/social-preview.jpg?v=82966bc2",
+    "number": 250,
+    "slug": "a-calmer-paper-first-reading-room-introducing-raggiesoft",
+    "title": "A Calmer Paper-First Reading Room: Introducing RaggieSoft Book Reader v0.2",
+    "summary": "Rebuilt RaggieSoft Book Reader from the ground up across the web, Mac, iPhone, iPad, and Windows with distraction-free book pages, a roomy side-by-side study drawer for Backstage stories and pocket timetables, and gentle bedtime audio.",
+    "timestamp": "2026-12-31T18:09:35-05:00",
+    "formattedEastern": "Dec 31, 2026, 6:09 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/a-calmer-paper-first-reading-room-introducing-raggiesoft",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/engine-room-records/playlists/ad-astra-evolution/social-preview.jpg?v=82966bc2",
-        "alt": "The U.S.S. Ad Astra gleaming in orbital starlight on the five-chapter From Blueprints to the Stars Story Cinema feature card",
-        "caption": "From Blueprints to the Stars: The U.S.S. Ad Astra Story Cinema—five synchronized chapters spanning Progress Street basement sketches to the stadium flagship concert.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
+        "alt": "Illustrated widescreen cover art for Rebecca to the Rescue in Ocean View Archives.",
+        "caption": "Every Ocean View Archives novel, Story Crossroads adventure, and Parallel Perspectives volume now opens onto a calm, paper-first reading stage.",
         "width": 1200,
         "height": 630
       }

@@ -5,7 +5,22 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2026-12-31T22:11:29.000Z</updated>
+  <updated>2026-12-31T23:09:35.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/a-calmer-paper-first-reading-room-introducing-raggiesoft</id>
+    <title>Update #250: A Calmer Paper-First Reading Room: Introducing RaggieSoft Book Reader v0.2</title>
+    <link href="https://updates.raggiesoft.com/entry/a-calmer-paper-first-reading-room-introducing-raggiesoft" rel="alternate" type="text/html" />
+    <published>2026-12-31T23:09:35.000Z</published>
+    <updated>2026-12-31T23:09:35.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Rebuilt RaggieSoft Book Reader from the ground up across the web, Mac, iPhone, iPad, and Windows with distraction-free book pages, a roomy side-by-side study drawer for Backstage stories and pocket timetables, and gentle bedtime audio.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg&quot; width=&quot;1200&quot; height=&quot;630&quot; alt=&quot;Illustrated widescreen cover art for Rebecca to the Rescue in Ocean View Archives.&quot; /&gt;&lt;figcaption&gt;Every Ocean View Archives novel, Story Crossroads adventure, and Parallel Perspectives volume now opens onto a calm, paper-first reading stage.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Jonah just brought two steaming mugs of stovetop hot chocolate over to our oak desk here in Cloudbrook Hollow while twin-moon evening light settled across the orchard outside our window, and Hallie immediately invoked her eight-hour-and-thirty-four-minute older-cousin privilege to claim the cushioned chair by the lamp so we could share some big reading news together.&lt;/p&gt;
+&lt;p&gt;Today we are welcoming RaggieSoft Book Reader v0.2—rebuilt from the ground up across the web, Mac, iPhone, iPad, and Windows so opening a novel feels as peaceful and natural as settling in with a favorite paperback:&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;Calm, Paper-First Book Pages: Your Bookshelf and your open book now live in their own clean, uncluttered spaces—and on Mac, Windows, iPad, and the web, you can open two books in separate windows side by side whenever you want to compare companion chapters.&lt;/li&gt;&lt;li&gt;Live Text and Paper Comfort: Tapping Aa lets you adjust paper warmth, font style, text size, line spacing, two-page book spreads, single centered pages, or smooth scrolling while watching your open page update right in front of you.&lt;/li&gt;&lt;li&gt;Side-by-Side Backstage Stories and Pocket Timetables: Opening a behind-the-scenes Backstage bonus story or an in-story bus and rail timetable no longer covers up the chapter you are reading. Instead, a roomy companion study drawer glides open right alongside your book page with crisp edge-to-edge artwork that you can tap to inspect full screen.&lt;/li&gt;&lt;li&gt;Gentle Chapter Music, Sing-Along Lyrics, and Cozy Sleep Timer: Chapter soundtracks stay peacefully quiet until you press Play, complete with a steady three-line lyric display, comfortable Read Aloud pacing, and a Cozy Sleep Timer that fades the volume softly and saves a bookmark for morning.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/a-dedicated-story-cinema-home-full-screen-theater-contro</id>
     <title>Update #249: A Dedicated Story Cinema Home &amp; Full-Screen Theater Controls</title>
