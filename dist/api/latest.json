@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 250,
+  "totalUpdates": 251,
   "perPage": 10,
-  "totalPages": 25,
+  "totalPages": 26,
   "latest": {
-    "number": 250,
-    "slug": "a-calmer-paper-first-reading-room-introducing-raggiesoft",
-    "title": "A Calmer Paper-First Reading Room: Introducing RaggieSoft Book Reader v0.2",
-    "summary": "Rebuilt RaggieSoft Book Reader from the ground up across the web, Mac, iPhone, iPad, and Windows with distraction-free book pages, a roomy side-by-side study drawer for Backstage stories and pocket timetables, and gentle bedtime audio.",
-    "timestamp": "2026-12-31T18:09:35-05:00",
-    "formattedEastern": "Dec 31, 2026, 6:09 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/a-calmer-paper-first-reading-room-introducing-raggiesoft",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
+    "number": 251,
+    "slug": "carplay-audio-on-the-road-soundtracks-by-novel-saved-mar",
+    "title": "CarPlay Audio on the Road, Soundtracks by Novel & Saved Marathon Spots",
+    "summary": "Brought hands-free CarPlay Audio to RaggieSoft Engine Room on the road alongside independent marathon bookmarks, Soundtracks by Novel paired with Book Reader, Smart Mood Mixes, private listening history, Downloaded-Only Commute Mode, and desktop mini-player controls.",
+    "timestamp": "2026-12-31T18:16:56-05:00",
+    "formattedEastern": "Dec 31, 2026, 6:16 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/carplay-audio-on-the-road-soundtracks-by-novel-saved-mar",
+    "image": "https://music.raggiesoft.com/og-image.jpg?v=20261231b",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
-        "alt": "Illustrated widescreen cover art for Rebecca to the Rescue in Ocean View Archives.",
-        "caption": "Every Ocean View Archives novel, Story Crossroads adventure, and Parallel Perspectives volume now opens onto a calm, paper-first reading stage.",
-        "width": 1200,
-        "height": 630
+        "url": "https://music.raggiesoft.com/og-image.jpg?v=20261231b",
+        "alt": "RaggieSoft Engine Room banner showcasing Engine Room Records albums, Story Cinema features, and sing-along lyrics",
+        "caption": "RaggieSoft Engine Room now brings hands-free CarPlay Audio, Soundtracks by Novel, Smart Mood Mixes, and independent marathon bookmarks across every device.",
+        "width": 1280,
+        "height": 720
       }
     ]
   }
