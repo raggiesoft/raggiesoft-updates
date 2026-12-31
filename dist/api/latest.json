@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 248,
+  "totalUpdates": 249,
   "perPage": 10,
   "totalPages": 25,
   "latest": {
-    "number": 248,
-    "slug": "raggiesoft-engine-room-across-every-hall-living-room-scr",
-    "title": "RaggieSoft Engine Room Across Every Hall & Living-Room Screen",
-    "summary": "Unified RaggieSoft Engine Room naming and fresh social preview cards across every RaggieSoft site, alongside spatial Story Cinema theater viewing and living-room television playback.",
-    "timestamp": "2026-12-31T16:11:24-05:00",
-    "formattedEastern": "Dec 31, 2026, 4:11 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/raggiesoft-engine-room-across-every-hall-living-room-scr",
-    "image": "https://music.raggiesoft.com/og-radio.jpg?v=20261231b",
+    "number": 249,
+    "slug": "a-dedicated-story-cinema-home-full-screen-theater-contro",
+    "title": "A Dedicated Story Cinema Home & Full-Screen Theater Controls",
+    "summary": "Promoted Story Cinema to its own primary sidebar and tab destination across RaggieSoft Engine Room, featuring multi-chapter shows like From Blueprints to the Stars: The U.S.S. Ad Astra Story Cinema and customizable full-screen launch settings.",
+    "timestamp": "2026-12-31T17:11:29-05:00",
+    "formattedEastern": "Dec 31, 2026, 5:11 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/a-dedicated-story-cinema-home-full-screen-theater-contro",
+    "image": "https://assets.raggiesoft.com/engine-room-records/playlists/ad-astra-evolution/social-preview.jpg?v=82966bc2",
     "images": [
       {
-        "url": "https://music.raggiesoft.com/og-radio.jpg?v=20261231b",
-        "alt": "Ryan and Cassidy O'Connell performing in Studio A on the refreshed RaggieSoft Engine Room Radio preview card",
-        "caption": "Fresh RaggieSoft Engine Room Radio card from Studio A, uniting our commercial-free full-roster and artist broadcasts under the RaggieSoft Engine Room banner.",
-        "width": 1280,
-        "height": 720
+        "url": "https://assets.raggiesoft.com/engine-room-records/playlists/ad-astra-evolution/social-preview.jpg?v=82966bc2",
+        "alt": "The U.S.S. Ad Astra gleaming in orbital starlight on the five-chapter From Blueprints to the Stars Story Cinema feature card",
+        "caption": "From Blueprints to the Stars: The U.S.S. Ad Astra Story Cinema—five synchronized chapters spanning Progress Street basement sketches to the stadium flagship concert.",
+        "width": 1200,
+        "height": 630
       }
     ]
   }
