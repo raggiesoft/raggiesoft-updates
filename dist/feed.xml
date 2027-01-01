@@ -5,7 +5,23 @@
   <subtitle>Comment-free, timestamped studio release dispatches curated from Cloudbrook Hollow, Vaeloria by Hallie Sutton &amp; Jonah Holbrook.</subtitle>
   <link href="https://updates.raggiesoft.com/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://updates.raggiesoft.com/" rel="alternate" type="text/html" />
-  <updated>2027-01-01T02:11:56.000Z</updated>
+  <updated>2027-01-01T03:32:21.000Z</updated>
+  <entry>
+    <id>https://updates.raggiesoft.com/entry/hands-free-voice-playback-on-the-road-clear-early-releas</id>
+    <title>Update #253: Hands-Free Voice Playback on the Road, Clear Early-Release Album Previews &amp; Living-Room TV Polish</title>
+    <link href="https://updates.raggiesoft.com/entry/hands-free-voice-playback-on-the-road-clear-early-releas" rel="alternate" type="text/html" />
+    <published>2027-01-01T03:32:21.000Z</published>
+    <updated>2027-01-01T03:32:21.000Z</updated>
+    <author>
+      <name>Hallie Sutton &amp; Jonah Holbrook</name>
+    </author>
+    <summary>Added hands-free voice version requests and dashboard Up Next queues in the car, unified Early-Release Single, Highlights EP, and Concert Highlights badges across partially completed albums on every screen, and polished living-room television browsing in RaggieSoft Engine Room.</summary>
+    <content type="html">&lt;figure&gt;&lt;img src=&quot;https://music.raggiesoft.com/og-image.jpg?v=20261231b&quot; width=&quot;1280&quot; height=&quot;720&quot; alt=&quot;RaggieSoft Engine Room banner showcasing Engine Room Records albums, Story Cinema features, and sing-along lyrics&quot; /&gt;&lt;figcaption&gt;RaggieSoft Engine Room unifies clear Early-Release Single, Highlights EP, and Concert Highlights album previews alongside hands-free voice playback and living-room TV polish.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Twin-moon midnight is almost here outside our Cloudbrook Hollow cottage window, and Jonah just topped off two warm mugs of marshmallow stovetop hot chocolate at our oak desk while I exercised my eight-hour-and-thirty-four-minute older-cousin privilege to queue up one more New Year&amp;#39;s Eve concert replay.&lt;/p&gt;
+&lt;p&gt;Following a real evening road-test drive, &lt;strong&gt;RaggieSoft Engine Room&lt;/strong&gt; now supports hands-free voice requests in the car and on your phone—including asking by artist, album, or even a specific alternate take such as a restored guitar mix, an acoustic version, or a basement rehearsal tape—plus a live &lt;strong&gt;Up Next&lt;/strong&gt; dashboard queue button and instant cover-art updates whenever a passenger switches song versions.&lt;/p&gt;
+&lt;p&gt;Across the web player, phones, tablets, desktop computers, and living-room televisions, albums that are releasing in waves now introduce themselves honestly as a &lt;strong&gt;Single&lt;/strong&gt;, &lt;strong&gt;Live Single&lt;/strong&gt;, &lt;strong&gt;Highlights EP&lt;/strong&gt;, &lt;strong&gt;Concert Highlights&lt;/strong&gt; edition, or &lt;strong&gt;Album Preview&lt;/strong&gt;. Every album page lists strictly the finished, ready-to-stream recordings numbered cleanly from Track 1 upward, paired with a clear studio note showing how many songs are live today and an optional peek at upcoming planned chapters.&lt;/p&gt;
+&lt;p&gt;Finally, watching a &lt;strong&gt;Story Cinema™&lt;/strong&gt; presentation on your phone or tablet now keeps the screen gently awake until the scene ends or pauses, and the living-room television edition features spacious artist-first cover grids, crisp multi-digit track numbers, and distraction-free scrolling.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-books-1-3-collapsible-chapter-outl</id>
     <title>Update #252: Rebecca to the Rescue Books 1–3 &amp; Collapsible Chapter Outlines in Book Reader</title>

@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 252,
+  "totalUpdates": 253,
   "perPage": 10,
   "totalPages": 26,
   "latest": {
-    "number": 252,
-    "slug": "rebecca-to-the-rescue-books-1-3-collapsible-chapter-outl",
-    "title": "Rebecca to the Rescue Books 1–3 & Collapsible Chapter Outlines in Book Reader",
-    "summary": "Organized Rebecca to the Rescue into three cozy books inside one volume and upgraded the Book Reader Contents drawer with collapsible Book and Chapter folders plus inline character mini-novels.",
-    "timestamp": "2026-12-31T21:11:56-05:00",
-    "formattedEastern": "Dec 31, 2026, 9:11 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-books-1-3-collapsible-chapter-outl",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
+    "number": 253,
+    "slug": "hands-free-voice-playback-on-the-road-clear-early-releas",
+    "title": "Hands-Free Voice Playback on the Road, Clear Early-Release Album Previews & Living-Room TV Polish",
+    "summary": "Added hands-free voice version requests and dashboard Up Next queues in the car, unified Early-Release Single, Highlights EP, and Concert Highlights badges across partially completed albums on every screen, and polished living-room television browsing in RaggieSoft Engine Room.",
+    "timestamp": "2026-12-31T22:32:21-05:00",
+    "formattedEastern": "Dec 31, 2026, 10:32 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/hands-free-voice-playback-on-the-road-clear-early-releas",
+    "image": "https://music.raggiesoft.com/og-image.jpg?v=20261231b",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
-        "alt": "Rebecca Fletcher and her parents setting up her cozy one-bedroom timber cottage high above the clouds.",
-        "caption": "Rebecca's six-part mini-novel, The Year Above the Clouds, now appears right at its natural chronological turning point inside the Table of Contents.",
-        "width": 1344,
-        "height": 756
+        "url": "https://music.raggiesoft.com/og-image.jpg?v=20261231b",
+        "alt": "RaggieSoft Engine Room banner showcasing Engine Room Records albums, Story Cinema features, and sing-along lyrics",
+        "caption": "RaggieSoft Engine Room unifies clear Early-Release Single, Highlights EP, and Concert Highlights album previews alongside hands-free voice playback and living-room TV polish.",
+        "width": 1280,
+        "height": 720
       }
     ]
   }
