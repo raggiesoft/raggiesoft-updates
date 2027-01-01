@@ -1,42 +1,35 @@
 {
-  "totalUpdates": 256,
+  "totalUpdates": 257,
   "perPage": 10,
   "totalPages": 26,
   "latest": {
-    "number": 256,
-    "slug": "full-gold-standard-story-cinema-full-screen-theater-at-t",
-    "title": "Full Gold-Standard Story Cinema & Full Screen Theater at the Planetarium",
-    "summary": "Expanded both Engine Room Records Planetarium Story Cinema Features to 250 scenes across all 20 chapters, plus a centered Dome and Full Screen theater.",
-    "timestamp": "2027-01-01T02:24:44-05:00",
-    "formattedEastern": "Jan 1, 2027, 2:24 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/full-gold-standard-story-cinema-full-screen-theater-at-t",
-    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-129-silent-ocean-outro-receding-moon-total-silence.jpg",
+    "number": 257,
+    "slug": "four-cole-kids-under-one-orchard-roof-lilys-strawberry-h",
+    "title": "Four Cole Kids Under One Orchard Roof, Lily's Strawberry High-Five, and an Expanded Cover & Three-Chapter Edition of The Year Above the Clouds",
+    "summary": "Dramatizing Owen, Lucas, Lily, and baby Noah Cole's new Sedro-Woolley family home across Bare Rock and Rebecca to the Rescue, plus expanding Rebecca's companion mini-novel The Year Above the Clouds to nine illustrated parts with its own dual-stamped book cover.",
+    "timestamp": "2027-01-01T10:55:44-05:00",
+    "formattedEastern": "Jan 1, 2027, 10:55 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/four-cole-kids-under-one-orchard-roof-lilys-strawberry-h",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca-year-above-the-clouds.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-129-silent-ocean-outro-receding-moon-total-silence.jpg",
-        "alt": "Earth's Moon suspended in crisp gibbous phase in ink-black space showing the dark basalt basin of Mare Tranquillitatis along the terminator, distant blue Earth beyond, and the unmarked U.S.S. Ad Astra drifting silently outward",
-        "caption": "Show 1, Chapter 4 — Silent Ocean (Mare Tranquillitatis): 16 Crown-Jewel Story Cinema™ scenes tracing the airless lunar sea that inspired the Engine Room Records Planetarium.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca-year-above-the-clouds.jpg",
+        "alt": "The Year Above the Clouds companion mini-novel cover showing Rebecca Fletcher at golden sunset atop her 2,850-foot sky-cottage island with paired Parallel Perspectives and Mini-Novel medallions in the lower-right corner",
+        "caption": "The Year Above the Clouds now carries its own golden-hour sky-cottage cover featuring our clean side-by-side Parallel Perspectives and Mini-Novel collector medallions.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-126-goldilocks-zone-star-rising-over-horizon-line-descent.jpg",
-        "alt": "The U.S.S. Ad Astra banking downward through sunlit white cumulus clouds in Caelum-IV's daytime sky beneath golden star Solis-V and ringed gas giant Vespera toward turquoise ocean bays below",
-        "caption": "Show 1, Chapter 8 — Goldilocks Zone: 15 sun-drenched scenes descending from planetary eclipse into breathable air and warm turquoise tidepools on Caelum-IV.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/bare-rock/e002-c003-p002-cole-orchard-piano-four-kids-cuddle.jpg",
+        "alt": "Inside the Cole Family Orchard Farmhouse garden wing in Sedro-Woolley, Great-Aunt Clara Holm smiles at her walnut upright piano while Owen, Lily, Lucas, and baby Noah Cole cuddle happily together on the sofa with Dad Ethan and Uncle Caleb as Andy, Cassie, and Taylor Dougan watch warmly",
+        "caption": "Bare Rock Book 2, Chapter 3: Loving house matron Great-Aunt Clara Holm at her upright walnut piano as Owen, Lily, Lucas, and baby Noah Cole cuddle together under one orchard roof.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-121-sanctuary-zero-g-theater-company-soprano-tenor-crescendo.jpg",
-        "alt": "A thirty-two-voice theater-company chorus in tailored concert black singing along the curved two-tier walnut perimeter gallery inside the Engine Room Records Planetarium beneath Vespera's rings and the Milky Way projected overhead",
-        "caption": "Show 1, Chapter 10 — Sanctuary: Zero G: A 32-voice theater-company chorus illuminates along the Planetarium's curved walnut perimeter gallery beneath the sixty-foot dome.",
-        "width": 1344,
-        "height": 756
-      },
-      {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-106-friction-chorus2-communications-blackout-ionized-wake.jpg",
-        "alt": "Rear-three-quarter view of the U.S.S. Ad Astra pitched nose-high sixty miles above Earth's curved twilight horizon, enveloped in an incandescent golden-orange and violet atmospheric reentry plasma wake",
-        "caption": "Show 2, Chapter 9 — Friction: Reentry: All five cousins ride the blazing atmospheric plasma sheath home toward Virginia's Blue Ridge Mountains.",
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e003-c005-p004-lily-cole-blue-shirt-three-brothers-greens.jpg",
+        "alt": "Inside Milepost 124 Outpost's real-soil Underground Greens Conservatory, three-year-old Lily Cole in her sky-blue cotton shirt sits cuddled between her older brothers Owen and Lucas and reaches out to high-five Preston Fletcher in his wheelchair beside Rebecca, Hannah, and Clover",
+        "caption": "Rebecca to the Rescue Book 3, Chapter 5, Part 4: Three-year-old Lily Cole in her soft sky-blue shirt reaches out from her brothers' cuddle pile for a strawberry high-five with Preston.",
         "width": 1344,
         "height": 756
       }
