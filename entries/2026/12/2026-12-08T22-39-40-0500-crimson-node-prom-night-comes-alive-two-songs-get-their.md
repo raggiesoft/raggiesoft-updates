@@ -2,7 +2,7 @@
 timestamp: "2026-12-08T22:39:40-05:00"
 slug: "crimson-node-prom-night-comes-alive-two-songs-get-their"
 title: "Crimson Node Prom Night Comes Alive & Two Songs Get Their True Names"
-summary: "The three hours of Senior Prom in Crimson Node Chapter 6 now unfold with real activities and moments, including Courtney turning down every invitation to dance, and two Crimson Node songs in The Listening Room now carry web addresses that match their real titles."
+summary: "The three hours of Senior Prom in Crimson Node Chapter 6 now unfold with real activities and moments, including Courtney turning down every invitation to dance, and two Crimson Node songs in RaggieSoft Engine Room now carry web addresses that match their real titles."
 areas:
   - "Books & Crossroads"
   - "Music & Engine Room"
@@ -25,6 +25,6 @@ First, Senior Prom night in Chapter 6 used to pass in a quick blink, with Matt s
 
 We also smoothed out how Matt's spoken keyboard lines look on the page across the opening chapters, so his voice reads the same way everywhere in the book.
 
-Second, over in The Listening Room, two songs from the Crimson Node debut album now live at addresses that match their real names: The Illusion: Syntax Error, the song Courtney sings herself, and the gentle album closer Safe Mode: The Gymnastic Mat. Both songs had been carrying older nicknames from when they were first recorded. If you saved or shared an old link, do not worry one bit. It will still carry you straight to the right song.
+Second, over in RaggieSoft Engine Room, two songs from the Crimson Node debut album now live at addresses that match their real names: The Illusion: Syntax Error, the song Courtney sings herself, and the gentle album closer Safe Mode: The Gymnastic Mat. Both songs had been carrying older nicknames from when they were first recorded. If you saved or shared an old link, do not worry one bit. It will still carry you straight to the right song.
 
 Jonah says the hot chocolate is getting cold, so off we go. Happy reading and happy listening!

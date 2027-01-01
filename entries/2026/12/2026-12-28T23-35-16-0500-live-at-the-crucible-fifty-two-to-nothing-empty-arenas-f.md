@@ -2,7 +2,7 @@
 timestamp: "2026-12-28T23:35:16-05:00"
 slug: "live-at-the-crucible-fifty-two-to-nothing-empty-arenas-f"
 title: "Live at the Crucible: Fifty-Two to Nothing, Empty Arenas & Five-Song Marching Forgers Opening"
-summary: "Two brand-new live stadium recordings from May 21, 2016 are now streaming in The Listening Room alongside an expanded five-song CPI Marching Forgers Act I opening sequence!"
+summary: "Two brand-new live stadium recordings from May 21, 2016 are now streaming in RaggieSoft Engine Room alongside an expanded five-song CPI Marching Forgers Act I opening sequence!"
 areas:
   - "Music & Engine Room"
   - "Books & Crossroads"

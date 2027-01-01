@@ -2,7 +2,7 @@
 timestamp: "2026-12-20T09:12:45-05:00"
 slug: "live-in-chicago-dual-story-cinema-features-the-1989-conc"
 title: "Live in Chicago Dual Story Cinema™ Features: The 1989 Concert Truth & The 1990 Airbrushed Cut"
-summary: "Premiere of both seven-chapter Live in Chicago Story Cinema™ features in The Listening Room—pairing the real October 14, 1989 opening-act concert and Holly's backstage reconstructions against Apex Records' airbrushed 1990 pastel-heart fantasy, plus new chapter illustrations in Book Reader."
+summary: "Premiere of both seven-chapter Live in Chicago Story Cinema™ features in RaggieSoft Engine Room—pairing the real October 14, 1989 opening-act concert and Holly's backstage reconstructions against Apex Records' airbrushed 1990 pastel-heart fantasy, plus new chapter illustrations in Book Reader."
 areas:
   - "Music & Engine Room"
   - "Books & Crossroads"

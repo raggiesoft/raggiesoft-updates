@@ -15,7 +15,7 @@ images:
     alt: "Cover artwork for Live at the Crucible: Mile Marker 98 (Disc 4) by The Stardust Engine showing a fracturing molten-crimson Moon 2 crossing the Roche Limit above sixty-five thousand glowing crimson and amber wristbands"
     caption: "Disc 4 — Live at the Crucible: Mile Marker 98 (Moon 2 Planetarium, 10 songs): Featuring \"Roche Limit,\" \"Fragmentation: Debris Field,\" \"Star City: Orbital Ward,\" \"The Anchor's Hold,\" \"Artificial Gravity,\" and \"Twin Moons: Touchdown.\""
 links:
-  - label: "Open 6-Disc Live at the Crucible in The Listening Room"
+  - label: "Open 6-Disc Live at the Crucible in RaggieSoft Engine Room"
     url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible"
   - label: "Explore All 6 Concert Disc Dossiers"
     url: "https://stardust.raggiesoft.com/live-at-the-crucible"

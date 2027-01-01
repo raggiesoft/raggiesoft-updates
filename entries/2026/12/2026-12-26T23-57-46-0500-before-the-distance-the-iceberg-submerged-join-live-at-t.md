@@ -2,7 +2,7 @@
 timestamp: "2026-12-26T23:57:46-05:00"
 slug: "before-the-distance-the-iceberg-submerged-join-live-at-t"
 title: "Before the Distance & The Iceberg: Submerged Join Live at the Crucible"
-summary: "Added two soaring new May 21, 2016 stadium performances to The Listening Room—Before the Distance on Live at the Crucible: Commonwealth Mall (Disc 2) and The Iceberg: Submerged closing Live at the Crucible: The Anvil Strike (Disc 1)—across both their standalone concert volumes and the five-disc album."
+summary: "Added two soaring new May 21, 2016 stadium performances to RaggieSoft Engine Room—Before the Distance on Live at the Crucible: Commonwealth Mall (Disc 2) and The Iceberg: Submerged closing Live at the Crucible: The Anvil Strike (Disc 1)—across both their standalone concert volumes and the five-disc album."
 areas:
   - "Music & Engine Room"
   - "Websites"

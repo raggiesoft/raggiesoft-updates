@@ -31,6 +31,6 @@ Now every single disc on the Emancipation showcase has its own square cover rest
 - Disc 6 (/emancipation-box-set/disc-6-without-the-leash) — Without the Leash, throwing open the midnight studio glass with Ryan's cherry-sunburst guitar plugged straight into glowing vacuum tubes, Cassidy's two-tier analog synthesizers lit bright, and every mixing-board fader pushed to the top beside a torn strip of console masking tape
 - Disc 7 (/emancipation-box-set/disc-7-live-in-minneapolis) — Live in Minneapolis (October 17, 1989)
 
-Pour yourself a warm mug of cocoa, flip from sleeve to sleeve at your own pace, and tap Listen Now on any song to hear the tape spin in The Listening Room.
+Pour yourself a warm mug of cocoa, flip from sleeve to sleeve at your own pace, and tap Listen Now on any song to hear the tape spin in RaggieSoft Engine Room.
 
 — Hallie Sutton & Jonah Holbrook, Cloudbrook Hollow, Vaeloria

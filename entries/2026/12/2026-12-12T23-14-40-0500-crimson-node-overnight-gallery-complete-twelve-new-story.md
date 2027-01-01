@@ -2,7 +2,7 @@
 timestamp: "2026-12-12T23:14:40-05:00"
 slug: "crimson-node-overnight-gallery-complete-twelve-new-story"
 title: "Crimson Node Overnight Gallery Complete: Twelve New Story Illustrations & Track 14 Cinema"
-summary: "Added twelve newly illustrated scenes across Books 1, 3, and 4 of Crimson Node—bring the twenty-year edition to fifty-six total illustrations alongside updated Pelletier twin character portraits and Story Cinema for The Clearance Protocol in The Listening Room."
+summary: "Added twelve newly illustrated scenes across Books 1, 3, and 4 of Crimson Node—bring the twenty-year edition to fifty-six total illustrations alongside updated Pelletier twin character portraits and Story Cinema for The Clearance Protocol in RaggieSoft Engine Room."
 areas:
   - "Books & Crossroads"
   - "Music & Engine Room"
@@ -24,7 +24,7 @@ images:
 links:
   - label: "Explore All 56 Illustrations in Crimson Node"
     url: "https://books.raggiesoft.com/crimson-node/illustrations"
-  - label: "Listen to The Clearance Protocol in The Listening Room"
+  - label: "Listen to The Clearance Protocol in RaggieSoft Engine Room"
     url: "https://music.raggiesoft.com/crimson-node/2002-crimson-node/the-clearance-protocol"
   - label: "Read Book 1, Chapter 4: Voltage City & The Cow-Spotted Box"
     url: "https://books.raggiesoft.com/crimson-node/book-1-one-of-the-girls/chapter-4-voltage-city-the-cow-spotted-box-august-1998/corporate-surplus-the-virginia-store-anthem-deleting-the-paperclip"
@@ -35,4 +35,4 @@ The twin moons are riding high and silver above the quiet slate roofs of Cloudbr
 
 Every newly expanded chapter across Crimson Node's twenty-year journey is now fully illustrated from start to finish, bringing the complete four-book edition on Ocean View Archives up to fifty-six story plates. Up in Book 1: One of the Girls, you can now see thirteen-year-old Matt and birthday-twin Shiloh side by side on the braided rug playing two-player sixteen-bit jungle levels on a rainy November 1994 afternoon, watch Rachel calmly enforce the family's first ninety-second living-room Matt Test at the front door that evening, and roll down the bright software aisle of Voltage City in August 1998 as Matt cradles his boxed operating-system upgrade beside his towering dad David before unpacking Sarah's cow-spotted desktop carton at home.
 
-In Book 3: The Albemarle Sanctuary, new November 1999 plates capture the exact moment Matt and Shiloh's community-college programming instructor opens their single blue floppy disk to find separate MATT and SHILOH folders while oversized math sheets rest across Matt's lap, followed by Friday night on the living-room gymnastic mat with Courtney and sleeping Kodiak. And in Book 4: Safe Mode & Forever, French-Canadian identical twin sisters Elise and Elodie Pelletier now shine both in their updated character portrait and at twin garage-studio microphones for The Clearance Protocol in The Listening Room—leading straight into the deeply moving October 2009 full-flock mat recovery with all three Huskies, April 2010's celebratory Honey Chicken dinner after Richmond's clean bill of health, thirty-year-old Matt beaming in soft collarless cotton as Chloe's bridal-side Man of Honor in June 2011, and October 2011's golden afternoon in the garage studio as his retired 1998 laptop takes its place of honor on the walnut shelf above his new Crimson Node tablet.
+In Book 3: The Albemarle Sanctuary, new November 1999 plates capture the exact moment Matt and Shiloh's community-college programming instructor opens their single blue floppy disk to find separate MATT and SHILOH folders while oversized math sheets rest across Matt's lap, followed by Friday night on the living-room gymnastic mat with Courtney and sleeping Kodiak. And in Book 4: Safe Mode & Forever, French-Canadian identical twin sisters Elise and Elodie Pelletier now shine both in their updated character portrait and at twin garage-studio microphones for The Clearance Protocol in RaggieSoft Engine Room—leading straight into the deeply moving October 2009 full-flock mat recovery with all three Huskies, April 2010's celebratory Honey Chicken dinner after Richmond's clean bill of health, thirty-year-old Matt beaming in soft collarless cotton as Chloe's bridal-side Man of Honor in June 2011, and October 2011's golden afternoon in the garage studio as his retired 1998 laptop takes its place of honor on the walnut shelf above his new Crimson Node tablet.

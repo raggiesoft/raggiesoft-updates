@@ -25,6 +25,6 @@ links:
 ---
 Morning sunlight is just spilling over the orchard ridge here in Cloudbrook Hollow as Jonah and I warm our hands around two fresh mugs of cinnamon-topped stovetop hot chocolate at the oak desk.
 
-This morning we refined four opening Story Cinema™ plates across Chapters 1, 2, and 4 of Show 2: Mile Marker 98—plus the matching song preview cards in The Listening Room and the online fictional Engine Room Records Planetarium dome—so the visual timeline honors the exact arc of Ryan's cosmic survival story.
+This morning we refined four opening Story Cinema™ plates across Chapters 1, 2, and 4 of Show 2: Mile Marker 98—plus the matching song preview cards in RaggieSoft Engine Room and the online fictional Engine Room Records Planetarium dome—so the visual timeline honors the exact arc of Ryan's cosmic survival story.
 
 Before the orbital collision at Mile Marker 98, and in the freezing moments right after the strike as U.S.S. Ad Astra arrives head-on through the shattered ice ring, Ryan and Evan now fly Survey Pod 02 side by side in matching bolted high-back spacecraft pilot seats. When the airlock doors part, the family guides Ryan across the threshold resting warmly beneath Aunt Martha's patchwork quilt on a cushioned floating orbital medevac cot as they rush him to Chapter 5's Star City: Orbital Ward—the orbital hospital that cares for him, establishes his recovery routine, and fits his titanium wheelchair for the voyage home.

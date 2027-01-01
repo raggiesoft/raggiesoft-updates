@@ -1,7 +1,7 @@
 ---
 timestamp: "2026-12-14T19:14:16-05:00"
 slug: "1987-4-3-broadcast-vhs-tapes-live-pan-and-scan-televisio"
-title: "1987 4:3 Broadcast VHS Tapes & Live Pan-and-Scan Television Mode in The Listening Room"
+title: "1987 4:3 Broadcast VHS Tapes & Live Pan-and-Scan Television Mode in RaggieSoft Engine Room"
 summary: "Added authentic 4:3 television Pan-and-Scan playback and three-phase 1987 Broadcast VHS editions for The Stardust Engine's \"Electric Color\", \"Light Up the Night\", and \"The Stardust Engine\"—complete with VCR PLAY indicators and cable music-video title credits that fade away seamlessly as the tape rolls."
 areas:
   - "Music & Engine Room"
@@ -24,7 +24,7 @@ links:
   - label: "Watch The Stardust Engine (1987 4:3 VHS Tape)"
     url: "https://music.raggiesoft.com/the-stardust-engine/1987-electric-color/the-stardust-engine/apex-1987-vhs-4x3?stage=1"
 ---
-Jonah just topped off our hot chocolate mugs with an extra spoonful of cocoa here at the Cloudbrook Hollow desk, grinning ear to ear because tonight The Listening Room learned how to play like a 1987 living-room television set!
+Jonah just topped off our hot chocolate mugs with an extra spoonful of cocoa here at the Cloudbrook Hollow desk, grinning ear to ear because tonight RaggieSoft Engine Room learned how to play like a 1987 living-room television set!
 
 If you grew up recording late-night music videos onto magnetic tape, you remember the exact ritual when you hit Play: first, the blocky white PLAY indicator popped up in the upper corner while the four-line white music-television credit block introduced the band, song, album, and label at the bottom; four seconds later, the VCR indicator clicked off while the song credits lingered a few beats longer; and then the credits dissolved away to leave the glowing neon video filling your square 4:3 screen.
 

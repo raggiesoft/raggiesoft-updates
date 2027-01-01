@@ -2,7 +2,7 @@
 timestamp: "2026-12-14T18:38:53-05:00"
 slug: "brothers-keeper-dual-story-cinema-1990s-35mm-family-film"
 title: "Brother's Keeper Dual Story Cinema: 1990s 35mm Family Film & Clean Cinema Editions"
-summary: "Unveiled a ten-page Story Cinema journey for The Stardust Engine's \"Brother's Keeper\" in The Listening Room—available in both warm 1990s 35mm family film and crisp Clean Cinema editions—following Ryan O'Connell's winter 1990–1991 recovery at Star City General Hospital and homecoming on Progress Street NE."
+summary: "Unveiled a ten-page Story Cinema journey for The Stardust Engine's \"Brother's Keeper\" in RaggieSoft Engine Room—available in both warm 1990s 35mm family film and crisp Clean Cinema editions—following Ryan O'Connell's winter 1990–1991 recovery at Star City General Hospital and homecoming on Progress Street NE."
 areas:
   - "Music & Engine Room"
   - "Books & Crossroads"
@@ -30,7 +30,7 @@ links:
 ---
 Jonah just set two warm mugs of stovetop hot chocolate down on our oak desk here in Cloudbrook Hollow as twin-moon twilight settled over the orchard, and I am not ashamed to admit both of us got quiet for a long minute watching this one play through from start to finish.
 
-Of every song The Stardust Engine ever recorded, "Brother's Keeper" is the most candid, personal conversation Ryan and Cassidy O'Connell ever shared out loud. Tonight in The Listening Room, we opened a ten-page Story Cinema accompaniment for the studio recording on Our Own Frequency—and you can switch live right inside Story Cinema (or in full screen) between two complete visual editions: a warm, tactile 1990s 35mm Family Film Archive edition and a crisp Clean Cinema edition.
+Of every song The Stardust Engine ever recorded, "Brother's Keeper" is the most candid, personal conversation Ryan and Cassidy O'Connell ever shared out loud. Tonight in RaggieSoft Engine Room, we opened a ten-page Story Cinema accompaniment for the studio recording on Our Own Frequency—and you can switch live right inside Story Cinema (or in full screen) between two complete visual editions: a warm, tactile 1990s 35mm Family Film Archive edition and a crisp Clean Cinema edition.
 
 Both editions open together with middle-aged Ryan and Cassidy seated side by side at acoustic guitar and grand piano to introduce the song before the memory steps back eighteen years to December 1990. Across nine candid winter and early-spring scenes, you walk beside the five cousins from Star City General Hospital in Roanoke—through the heavy first days in a hospital corridor, quiet morning leg stretches on the physical-therapy mat as twenty-one-year-old Holly builds their black Protocol T-10 binder, Cassidy's three-in-the-morning vigils wrapped in Aunt Martha's quilt in the brown vinyl bedside sleeper-recliner, and wooden slide-board transfer practice—all the way home to Aunt Martha's farmhouse on Progress Street NE in Blacksburg.
 

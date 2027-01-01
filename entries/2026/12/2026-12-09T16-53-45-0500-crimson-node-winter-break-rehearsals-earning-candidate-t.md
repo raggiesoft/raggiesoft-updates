@@ -19,7 +19,7 @@ links:
     url: "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-4-the-red-pointing-stick-december-18-20-1999/what-we-want-to-do-with-our-lives-fifty-four-seconds-of-scratch-tape"
   - label: "Read Book 2, Chapter 4: Scratch Pads & Candidate Takes"
     url: "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-5-scratch-pads-candidate-takes-winter-break-1999-2000/crossed-out-bridges-metronomes-candidate-take-four"
-  - label: "Listen to The Illusion: Syntax Error in The Listening Room"
+  - label: "Listen to The Illusion: Syntax Error in RaggieSoft Engine Room"
     url: "https://music.raggiesoft.com/track/1-04-the-illusion-safe-mode"
 ---
 Hallie just topped off both of our mugs with fresh stovetop hot chocolate here at our Cloudbrook Hollow oak desk while late-afternoon winter light settled over the orchard, and we are thrilled to share a rich two-chapter expansion in Book Two of Crimson Node!

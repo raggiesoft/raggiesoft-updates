@@ -1,16 +1,24 @@
 {
-  "totalUpdates": 254,
+  "totalUpdates": 255,
   "perPage": 10,
   "totalPages": 26,
   "latest": {
-    "number": 254,
-    "slug": "happy-new-year-2027-from-cloudbrook-hollow-fresh-catalog",
-    "title": "Happy New Year 2027 From Cloudbrook Hollow: Fresh Catalog Ledgers & Calendar Rollover",
-    "summary": "Welcomed 2027 across the RaggieSoft network with updated 2026–2027 publication notices, fresh New Year recording numbers ready for upcoming Engine Room Records releases, and preserving original 2026 release dates across every song and book published in our inaugural year.",
-    "timestamp": "2027-01-01T00:02:40-05:00",
-    "formattedEastern": "Jan 1, 2027, 12:02 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/happy-new-year-2027-from-cloudbrook-hollow-fresh-catalog",
-    "image": null,
-    "images": []
+    "number": 255,
+    "slug": "happy-new-year-2027-raggiesoft-download-center-mac-apps",
+    "title": "Happy New Year 2027: RaggieSoft Download Center, Mac Apps for Book Reader & Engine Room, and Sing-Along Awake Mode",
+    "summary": "Launching downloads.raggiesoft.com as one home for Mac apps, Windows installers, and 40 free offline eBooks—plus RaggieSoft Book Reader v0.2 and RaggieSoft Engine Room v0.2 for Mac, and automatic screen-awake support during timed lyrics.",
+    "timestamp": "2027-01-01T00:33:34-05:00",
+    "formattedEastern": "Jan 1, 2027, 12:33 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/happy-new-year-2027-raggiesoft-download-center-mac-apps",
+    "image": "https://assets.raggiesoft.com/raggiesoft-downloads/images/og/og-downloads-home.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-downloads/images/og/og-downloads-home.jpg",
+        "alt": "RaggieSoft Download Center banner showing Mac, Windows, mobile store, and free offline eBook collections",
+        "caption": "Our brand-new RaggieSoft Download Center at downloads.raggiesoft.com brings every Mac download, Windows installer, offline book edition, and future mobile store link under one welcoming roof.",
+        "width": 1200,
+        "height": 630
+      }
+    ]
   }
 }

@@ -18,7 +18,7 @@ links:
   - label: "Visit The Stardust Engine Showcase"
     url: "https://music.raggiesoft.com/the-stardust-engine"
 ---
-Jonah just topped off our ceramic mugs with fresh whipped cream over dark stovetop hot chocolate here in Cloudbrook Hollow, and the two of us just sat back for forty-two uninterrupted minutes watching our favorite new premiere in The Listening Room from the very first page to the last!
+Jonah just topped off our ceramic mugs with fresh whipped cream over dark stovetop hot chocolate here in Cloudbrook Hollow, and the two of us just sat back for forty-two uninterrupted minutes watching our favorite new premiere in RaggieSoft Engine Room from the very first page to the last!
 
 First, *The Stardust Engine (Cosmic Tidal Lock Mix)*—the opening song of *Starfield Calibration*—now has its own five-page orbital Story Cinema slideshow and freshly synchronized sing-along lyrics! Picking up right after the riveted first prototype's sub-orbital climb, Draft 2 (*X-2 Stardust*) unveils sleek two-tone panels and Cassidy's glowing cyan nosecone ring, carries all five cousins into their very first weightless zero-gravity cabin flight, glides silently between the Moon and Earth, and touches down inside newly carved Launch Silo Alpha with a distant signal from Caelum-IV.
 

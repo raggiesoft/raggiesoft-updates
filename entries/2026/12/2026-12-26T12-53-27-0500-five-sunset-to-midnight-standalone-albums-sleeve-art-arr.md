@@ -2,7 +2,7 @@
 timestamp: "2026-12-26T12:53:27-05:00"
 slug: "five-sunset-to-midnight-standalone-albums-sleeve-art-arr"
 title: "Five Sunset-to-Midnight Standalone Albums & Sleeve Art Arrive for Live at the Crucible!"
-summary: "Each of the 5 discs in The Stardust Engine's May 21, 2016 Blacksburg concert now shines with its own custom sunset-to-midnight cover artwork—from 6:00 PM golden hour on The Anvil Strike to midnight fireworks on Operation Anvil—both as standalone albums in The Listening Room and across stardust.raggiesoft.com/live-at-the-crucible!"
+summary: "Each of the 5 discs in The Stardust Engine's May 21, 2016 Blacksburg concert now shines with its own custom sunset-to-midnight cover artwork—from 6:00 PM golden hour on The Anvil Strike to midnight fireworks on Operation Anvil—both as standalone albums in RaggieSoft Engine Room and across stardust.raggiesoft.com/live-at-the-crucible!"
 areas:
   - "Music"
   - "Websites"
@@ -26,12 +26,12 @@ images:
 links:
   - label: "Browse All 5 Sleeves on stardust.raggiesoft.com/live-at-the-crucible"
     url: "https://stardust.raggiesoft.com/live-at-the-crucible"
-  - label: "Open Live Concert Recordings in The Listening Room"
+  - label: "Open Live Concert Recordings in RaggieSoft Engine Room"
     url: "https://music.raggiesoft.com/the-stardust-engine"
 ---
 Jonah and I have all five new concert sleeves spread out in a row across our wooden desk in Cloudbrook Hollow right now, and even with our patchwork quilt tucked over our knees and two fresh mugs of velvety stovetop hot chocolate steaming beside the lantern, you can watch an entire Virginia spring evening unfold from left to right across the table!
 
-Alongside the complete 59-song ***Live at the Crucible*** concert album, every single disc of **The Stardust Engine's** May 21, 2016 Blacksburg homecoming now stands on its own under **Live Concert Recordings** in **The Listening Room**—linked together with Apple Music-style **Other Versions** tabs so you can jump effortlessly between the full five-disc evening and any individual chapter:
+Alongside the complete 59-song ***Live at the Crucible*** concert album, every single disc of **The Stardust Engine's** May 21, 2016 Blacksburg homecoming now stands on its own under **Live Concert Recordings** in **RaggieSoft Engine Room**—linked together with Apple Music-style **Other Versions** tabs so you can jump effortlessly between the full five-disc evening and any individual chapter:
 
 - ***Live at the Crucible: The Anvil Strike*** *(Disc 1 • 14 Songs)* — Warm 6:00 PM Blue Ridge golden-hour sunlight slanting across twin columns of maroon-and-orange stage pyrotechnics as 300 CPI Marching Forgers open the show before the uncensored *Without the Leash* rock arrangements and Holly's three-song tribute.
 - ***Live at the Crucible: Commonwealth Mall*** *(Disc 2 • 14 Songs)* — A blazing 7:30 PM crimson-amber Appalachian sunset over Keystone Bridge on the stage screen for the two-minute *"Chain Reaction"* vamp, all five chapters of *The Story of John & Erin* in order, Evan and Tyler's *"Twin Frequency"* rhythm showcase, *"Fifty-Two to Nothing,"* and *"Empty Arenas."*

@@ -2,7 +2,7 @@
 timestamp: "2026-12-29T01:19:38-05:00"
 slug: "three-hundred-horns-under-the-stage-canopy-remastered-st"
 title: "Three Hundred Horns Under the Stage Canopy: Remastered Story Cinema™ Scenes for The Flight Path & Crimson Node"
-summary: "Standardized The Crucible's covered concert stage canopy and wall-to-wall 300-piece CPI Marching Forgers risers across The Flight Path's 15-scene Story Cinema™ Presentation in The Listening Room and Chapter 8 of Crimson Node in the Book Reader."
+summary: "Standardized The Crucible's covered concert stage canopy and wall-to-wall 300-piece CPI Marching Forgers risers across The Flight Path's 15-scene Story Cinema™ Presentation in RaggieSoft Engine Room and Chapter 8 of Crimson Node in the Book Reader."
 areas:
   - "Music & Engine Room"
   - "Books & Crossroads"
@@ -27,6 +27,6 @@ links:
 ---
 Jonah just ladled out two fresh ceramic mugs of thick cinnamon hot chocolate from the stovetop pot here in our Cloudbrook Hollow flat, and I immediately claimed my eight-hour-and-thirty-four-minute older-cousin privilege to grab the armchair closest to the window while twin-moon starlight drifted over the orchard hills.
 
-If you have ever stood down near the turf in front of a full three-hundred-member college marching band, you know how colossal three hundred uniforms and thirty gleaming brass Sousaphones truly look stretching from one concrete stadium wall all the way across the End Zone to the other! Tonight we gave The Crucible's midnight homecoming finale that full, unmistakable wall-to-wall scale—anchoring every outdoor angle beneath the covered concert stage canopy across both **The Flight Path**'s fifteen-scene **Story Cinema™ Presentation** in The Listening Room and **Chapter 8 of Crimson Node** in the Book Reader.
+If you have ever stood down near the turf in front of a full three-hundred-member college marching band, you know how colossal three hundred uniforms and thirty gleaming brass Sousaphones truly look stretching from one concrete stadium wall all the way across the End Zone to the other! Tonight we gave The Crucible's midnight homecoming finale that full, unmistakable wall-to-wall scale—anchoring every outdoor angle beneath the covered concert stage canopy across both **The Flight Path**'s fifteen-scene **Story Cinema™ Presentation** in RaggieSoft Engine Room and **Chapter 8 of Crimson Node** in the Book Reader.
 
 From the hushed rainbow wristband wave right after *Electric Color* and Emily, Courtney, Shiloh, Jessica, and Rachel walking up the accessible stage-wing ramp in Forger Maroon, to Jordan Fuller and his family cheering from Front Row A in front of The Engine Room drumline, Shiloh and Ryan's side-by-side twin-guitar duel, Matt's joyful tears beside Sarah, Holly, and retiring sound engineer Gordy at midfield, and both Virginia bands celebrating amid rainbow confetti in the South End Zone tunnel, every scene now shares one continuous covered stage from opening drum cadence to final curtain call!

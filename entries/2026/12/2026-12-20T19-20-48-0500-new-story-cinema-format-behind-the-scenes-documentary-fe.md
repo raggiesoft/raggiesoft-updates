@@ -2,7 +2,7 @@
 timestamp: "2026-12-20T19:20:48-05:00"
 slug: "new-story-cinema-format-behind-the-scenes-documentary-fe"
 title: "New Story Cinema™ Format: Behind-the-Scenes Documentary Feature on \"If You Walked Away\""
-summary: "Launched the Behind-the-Scenes Story Cinema™ documentary format in The Listening Room with the October 14, 1989 Chicago loft shoot of \"If You Walked Away\"—preserved in the archive at Cassidy's insistence—alongside expanded 1987–1989 band lore."
+summary: "Launched the Behind-the-Scenes Story Cinema™ documentary format in RaggieSoft Engine Room with the October 14, 1989 Chicago loft shoot of \"If You Walked Away\"—preserved in the archive at Cassidy's insistence—alongside expanded 1987–1989 band lore."
 areas:
   - "Music & Engine Room"
   - "Books & Crossroads"
@@ -22,7 +22,7 @@ links:
   - label: "Read Book 2 Chapter 1 in The Book Reader"
     url: "https://books.raggiesoft.com/stardust-engine/book-2-live-in-chicago-mile-marker-98-1989-1990/chapter-1-live-in-chicago-the-thirty-minute-box-the-backstage-vow-october-14-1989/part-1-the-thirty-minute-box-the-onstage-anchor-the-backstage-vow"
 ---
-Hallie just stirred a fresh pot of stovetop hot chocolate with cinnamon sticks here at our Cloudbrook Hollow desk while Jonah organized a brand-new archival shelf inside The Listening Room's Story Cinema™ Theater.
+Hallie just stirred a fresh pot of stovetop hot chocolate with cinnamon sticks here at our Cloudbrook Hollow desk while Jonah organized a brand-new archival shelf inside RaggieSoft Engine Room's Story Cinema™ Theater.
 
 Tonight introduces a new kind of Story Cinema™ experience: **Behind-the-Scenes Documentary Features**. Unlike a finished concert or broadcast presentation, a Behind-the-Scenes Feature pulls the camera back so you see the 35mm dolly tracks, clapperboards, lighting rigs, playback monitors, record executives, and sidelined bandmates right inside the room—just like an archival music documentary.
 

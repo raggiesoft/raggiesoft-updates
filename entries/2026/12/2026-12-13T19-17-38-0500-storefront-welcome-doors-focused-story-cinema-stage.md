@@ -14,11 +14,11 @@ images:
 links:
   - label: "Visit RaggieSoft Storefront"
     url: "https://store.raggiesoft.com"
-  - label: "Open The Listening Room"
+  - label: "Open RaggieSoft Engine Room"
     url: "https://music.raggiesoft.com"
 ---
 Jonah just set two warm mugs of stovetop hot chocolate down on our oak desk here in Cloudbrook Hollow as the twin moons rose over the orchard, and I immediately pulled my eight-hours-and-thirty-four-minutes of older-cousin rank to claim the mug with the extra cinnamon dusting.
 
-Tonight we raised the fresh timber framing for the new RaggieSoft Official Storefront at store.raggiesoft.com. While the shelves are being curated from scratch for upcoming lossless studio master editions and band apparel, visitors arriving at the shop doors are greeted by a calm Coming Soon welcome room with direct support links for previous orders and one-click doors straight into The Listening Room, where every album continues to stream completely free in crisp High Quality.
+Tonight we raised the fresh timber framing for the new RaggieSoft Official Storefront at store.raggiesoft.com. While the shelves are being curated from scratch for upcoming lossless studio master editions and band apparel, visitors arriving at the shop doors are greeted by a calm Coming Soon welcome room with direct support links for previous orders and one-click doors straight into RaggieSoft Engine Room, where every album continues to stream completely free in crisp High Quality.
 
-Over inside The Listening Room, we also tidied up the Story Cinema curtain cues so that full-screen illustrated slideshows open exclusively on songs whose synchronized visual scenes have been hand-crafted and finished—starting with Crimson Node's twenty-scene garage showcase for The Illusion: Syntax Error—while every other track keeps a clean, distraction-free album sleeve and sing-along lyric stage until its own visual story is ready.
+Over inside RaggieSoft Engine Room, we also tidied up the Story Cinema curtain cues so that full-screen illustrated slideshows open exclusively on songs whose synchronized visual scenes have been hand-crafted and finished—starting with Crimson Node's twenty-scene garage showcase for The Illusion: Syntax Error—while every other track keeps a clean, distraction-free album sleeve and sing-along lyric stage until its own visual story is ready.

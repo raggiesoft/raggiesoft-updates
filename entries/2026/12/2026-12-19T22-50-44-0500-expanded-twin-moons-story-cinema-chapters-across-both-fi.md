@@ -2,7 +2,7 @@
 timestamp: "2026-12-19T22:50:44-05:00"
 slug: "expanded-twin-moons-story-cinema-chapters-across-both-fi"
 title: "Expanded Twin Moons Story Cinema™ Chapters Across Both Fictional Planetarium Dome Shows"
-summary: "Expanded every song across Show 1: Sanctuary (Zero-G) and Show 2: Mile Marker 98 into rich multi-plate Story Cinema™ chapters in The Listening Room and our online fictional Engine Room Records Planetarium dome theater."
+summary: "Expanded every song across Show 1: Sanctuary (Zero-G) and Show 2: Mile Marker 98 into rich multi-plate Story Cinema™ chapters in RaggieSoft Engine Room and our online fictional Engine Room Records Planetarium dome theater."
 areas:
   - "Music & Engine Room"
   - "Websites"
@@ -21,16 +21,16 @@ images:
     alt: "Dusk outside Aunt Martha's white clapboard farmhouse as Ryan rolls up the wooden front-porch ramp with Cassidy holding his rear push-handles while U.S.S. Ad Astra rests in the rear meadow under two pale moons"
     caption: "Rolling home up Aunt Martha's front-porch ramp under two pale evening moons at the close of Show 2: Mile Marker 98."
 links:
-  - label: "Experience Show 1 in The Listening Room"
+  - label: "Experience Show 1 in RaggieSoft Engine Room"
     url: "https://music.raggiesoft.com/playlists/planetarium-sanctuary-zero-g"
-  - label: "Experience Show 2 in The Listening Room"
+  - label: "Experience Show 2 in RaggieSoft Engine Room"
     url: "https://music.raggiesoft.com/playlists/planetarium-mile-marker-98"
   - label: "Enter the Online Fictional Planetarium Dome"
     url: "https://planetarium.raggiesoft.com"
 ---
 Jonah just set two fresh steaming mugs of rich stovetop hot chocolate down on our oak desk here in Cloudbrook Hollow while twin moonlight drifted across the orchard sill, and I pulled my eight-hour-and-thirty-four-minute older-cousin rank to claim first watch under the stars.
 
-Tonight we expanded all twenty chapters across The Stardust Engine's fictional online Twin Moons double feature—Show 1: Sanctuary (Zero-G) and Show 2: Mile Marker 98—with forty-seven brand-new widescreen Story Cinema™ plates synchronized to the music in both The Listening Room and the online Engine Room Records Planetarium dome experience.
+Tonight we expanded all twenty chapters across The Stardust Engine's fictional online Twin Moons double feature—Show 1: Sanctuary (Zero-G) and Show 2: Mile Marker 98—with forty-seven brand-new widescreen Story Cinema™ plates synchronized to the music in both RaggieSoft Engine Room and the online Engine Room Records Planetarium dome experience.
 
 Across Show 1: Sanctuary (Zero-G), every single chapter now unfolds across four to six distinct visual moments: straddling Caelum-IV's glowing day-night line in synchronous tidal lock, banking through violet upper-atmospheric light with Cassidy's analog sequencer running hot, floating weightlessly above Ryan's anchored chair as brass keepsakes and colorful patch cables drift above the upright piano, closing the titanium shutters to settle beneath Aunt Martha's quilt with steaming mugs of hot chocolate, charting the eclipse exit by red penlight, and rolling out onto sunlit basalt under the golden habitable ring.
 

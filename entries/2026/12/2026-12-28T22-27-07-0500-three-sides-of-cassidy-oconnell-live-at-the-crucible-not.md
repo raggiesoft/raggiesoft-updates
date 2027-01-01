@@ -2,7 +2,7 @@
 timestamp: "2026-12-28T22:27:07-05:00"
 slug: "three-sides-of-cassidy-oconnell-live-at-the-crucible-not"
 title: "Three Sides of Cassidy O'Connell Live at the Crucible: Not Your Doll, Silent Ocean & Our Own Frequency"
-summary: "Added three newly recorded live performances across Discs 1, 3, and 5 of Live at the Crucible in The Listening Room and on The Stardust Engine portal—spanning Cassidy's full-throttle hard-rock showstopper 'Not Your Doll,' the lunar vacuum ballad 'Silent Ocean (Mare Tranquillitatis),' and the hushed living-room duet 'Our Own Frequency.'"
+summary: "Added three newly recorded live performances across Discs 1, 3, and 5 of Live at the Crucible in RaggieSoft Engine Room and on The Stardust Engine portal—spanning Cassidy's full-throttle hard-rock showstopper 'Not Your Doll,' the lunar vacuum ballad 'Silent Ocean (Mare Tranquillitatis),' and the hushed living-room duet 'Our Own Frequency.'"
 areas:
   - "Music & Engine Room"
   - "The Stardust Engine"
@@ -18,7 +18,7 @@ images:
     alt: "Album cover for Live at the Crucible: Our Own Frequency showing an upright piano and acoustic guitar bathed in two warm amber spotlights."
     caption: "Disc 5 (Our Own Frequency): Evan and Tyler step backstage while Ryan and Cassidy strip the 65,000-seat stadium down to a quiet Progress Street living room."
 links:
-  - label: "Listen in The Listening Room"
+  - label: "Listen in RaggieSoft Engine Room"
     url: "https://music.raggiesoft.com/the-stardust-engine/2016-live-at-the-crucible"
   - label: "Explore the 6-Disc Concert Guide"
     url: "https://stardust.raggiesoft.com/live-at-the-crucible"

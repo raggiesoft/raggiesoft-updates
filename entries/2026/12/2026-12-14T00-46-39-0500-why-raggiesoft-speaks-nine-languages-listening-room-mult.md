@@ -2,7 +2,7 @@
 timestamp: "2026-12-14T00:46:39-05:00"
 slug: "why-raggiesoft-speaks-nine-languages-listening-room-mult"
 title: "Why RaggieSoft Speaks Nine Languages & Listening Room Multilingual Shortcut"
-summary: "Updated the RaggieSoft front-door card across all nine languages to share the story behind our multilingual world, and added The Listening Room to the Network bar's Multilingual Portals menu."
+summary: "Updated the RaggieSoft front-door card across all nine languages to share the story behind our multilingual world, and added RaggieSoft Engine Room to the Network bar's Multilingual Portals menu."
 areas:
   - "Websites"
   - "Music & Engine Room"
@@ -14,7 +14,7 @@ images:
 links:
   - label: "Visit RaggieSoft Home"
     url: "https://raggiesoft.com"
-  - label: "Open The Listening Room"
+  - label: "Open RaggieSoft Engine Room"
     url: "https://music.raggiesoft.com"
   - label: "Read The Keys to Pieralta"
     url: "https://books.raggiesoft.com/pieralta"
@@ -23,4 +23,4 @@ Twin-moon frost is glittering along our village windowsill here in Cloudbrook Ho
 
 First, on the RaggieSoft.com front door, the featured card for The Keys to Pieralta now warmly answers the question in its own headline across all nine languages: why RaggieSoft speaks nine languages in the first place! Every language honors a branch of Ben, Lucy, Maggie, and Grace's story — from their home in Virginia Beach and their blended family roots in Sherbrooke, Québec to the 700-year-old Roman-founded fortress of Castèld de Pieralta in the Alpine republic of Valdaura between Bavaria and Bohemia.
 
-Second, whenever you open the language menu at the right end of the top RaggieSoft Network bar, The Listening Room now appears right inside the Multilingual Portals list so music fans can jump straight into streaming original albums in their preferred language with one click.
+Second, whenever you open the language menu at the right end of the top RaggieSoft Network bar, RaggieSoft Engine Room now appears right inside the Multilingual Portals list so music fans can jump straight into streaming original albums in their preferred language with one click.

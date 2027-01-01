@@ -35,7 +35,7 @@ links:
     url: "https://books.raggiesoft.com/crimson-node/book-3-the-albemarle-sanctuary/chapter-2-automated-security-friday-october-22-1999/the-tactical-briefing-honey-chicken-the-see-saw-fulcrum"
   - label: "Read Book 4, Chapter 5: Cotton, Clover & Forever (The Commitment Ceremony)"
     url: "https://books.raggiesoft.com/crimson-node/book-4-safe-mode-forever/chapter-5-cotton-clover-forever-saturday-september-25-2004/zero-collars-two-rings-the-commitment-ceremony"
-  - label: "Listen to Crimson Node in The Listening Room"
+  - label: "Listen to Crimson Node in RaggieSoft Engine Room"
     url: "https://music.raggiesoft.com"
 ---
 Jonah just brought two big ceramic mugs of steaming stovetop hot chocolate over to our oak desk here in Cloudbrook Hollow—Hallie insisted on extra whipped cream after pulling her usual eight-hour-and-thirty-four-minute older-cousin rank—because tonight we get to celebrate one of the biggest, most heartfelt milestones on Ocean View Archives yet: Crimson Node has grown into a complete four-book, twenty-eight-chapter illustrated novel spanning fourteen years of Matt Miller's life from 1991 all the way to autumn 2004!

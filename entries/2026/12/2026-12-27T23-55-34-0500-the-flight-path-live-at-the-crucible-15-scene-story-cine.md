@@ -31,7 +31,7 @@ links:
 ---
 Jonah just ladled two fresh mugs of velvety stovetop hot chocolate with a pinch of cinnamon at our oak desk here in Cloudbrook Hollow while the twin moons climbed above the orchard ridge, and I had to pull my eight-hour-and-thirty-four-minute older-cousin rank just to snag the good wool throw blanket before we hit play on tonight's grand finale.
 
-We are overjoyed to premiere the complete fifteen-scene Story Cinema™ Presentation for "The Flight Path"—Song #60 and the true midnight finale of *Live at the Crucible* (as well as the closing chapter of *Live at the Crucible: Operation Anvil*) in The Listening Room!
+We are overjoyed to premiere the complete fifteen-scene Story Cinema™ Presentation for "The Flight Path"—Song #60 and the true midnight finale of *Live at the Crucible* (as well as the closing chapter of *Live at the Crucible: Operation Anvil*) in RaggieSoft Engine Room!
 
 Picking up one heartbeat after the final gong of "Electric Color" inside the sold-out open-air night bowl of The Crucible, the house lights stay dark while all three hundred uniformed CPI Marching Forgers hold their risers. Floodlights blaze back across sixty-five thousand roaring fans as Ryan O'Connell welcomes Charlottesville's own Crimson Node—Emily Miller, Rachel Miller, Shiloh Brooks, Jessica Brooks, and proud University of the Piedmont alumna Courtney Evans Miller beaming in Maroon and Burnt Orange for Matt—up the accessible stage ramp to close out thirty years on the road together.
 
