@@ -1,23 +1,44 @@
 {
-  "totalUpdates": 255,
+  "totalUpdates": 256,
   "perPage": 10,
   "totalPages": 26,
   "latest": {
-    "number": 255,
-    "slug": "happy-new-year-2027-raggiesoft-download-center-mac-apps",
-    "title": "Happy New Year 2027: RaggieSoft Download Center, Mac Apps for Book Reader & Engine Room, and Sing-Along Awake Mode",
-    "summary": "Launching downloads.raggiesoft.com as one home for Mac apps, Windows installers, and 40 free offline eBooks—plus RaggieSoft Book Reader v0.2 and RaggieSoft Engine Room v0.2 for Mac, and automatic screen-awake support during timed lyrics.",
-    "timestamp": "2027-01-01T00:33:34-05:00",
-    "formattedEastern": "Jan 1, 2027, 12:33 AM EST",
-    "url": "https://updates.raggiesoft.com/entry/happy-new-year-2027-raggiesoft-download-center-mac-apps",
-    "image": "https://assets.raggiesoft.com/raggiesoft-downloads/images/og/og-downloads-home.jpg",
+    "number": 256,
+    "slug": "full-gold-standard-story-cinema-full-screen-theater-at-t",
+    "title": "Full Gold-Standard Story Cinema & Full Screen Theater at the Planetarium",
+    "summary": "Expanded both Engine Room Records Planetarium Story Cinema Features to 250 scenes across all 20 chapters, plus a centered Dome and Full Screen theater.",
+    "timestamp": "2027-01-01T02:24:44-05:00",
+    "formattedEastern": "Jan 1, 2027, 2:24 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/full-gold-standard-story-cinema-full-screen-theater-at-t",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-129-silent-ocean-outro-receding-moon-total-silence.jpg",
     "images": [
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-downloads/images/og/og-downloads-home.jpg",
-        "alt": "RaggieSoft Download Center banner showing Mac, Windows, mobile store, and free offline eBook collections",
-        "caption": "Our brand-new RaggieSoft Download Center at downloads.raggiesoft.com brings every Mac download, Windows installer, offline book edition, and future mobile store link under one welcoming roof.",
-        "width": 1200,
-        "height": 630
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-129-silent-ocean-outro-receding-moon-total-silence.jpg",
+        "alt": "Earth's Moon suspended in crisp gibbous phase in ink-black space showing the dark basalt basin of Mare Tranquillitatis along the terminator, distant blue Earth beyond, and the unmarked U.S.S. Ad Astra drifting silently outward",
+        "caption": "Show 1, Chapter 4 — Silent Ocean (Mare Tranquillitatis): 16 Crown-Jewel Story Cinema™ scenes tracing the airless lunar sea that inspired the Engine Room Records Planetarium.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-126-goldilocks-zone-star-rising-over-horizon-line-descent.jpg",
+        "alt": "The U.S.S. Ad Astra banking downward through sunlit white cumulus clouds in Caelum-IV's daytime sky beneath golden star Solis-V and ringed gas giant Vespera toward turquoise ocean bays below",
+        "caption": "Show 1, Chapter 8 — Goldilocks Zone: 15 sun-drenched scenes descending from planetary eclipse into breathable air and warm turquoise tidepools on Caelum-IV.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-sanctuary/plan1-121-sanctuary-zero-g-theater-company-soprano-tenor-crescendo.jpg",
+        "alt": "A thirty-two-voice theater-company chorus in tailored concert black singing along the curved two-tier walnut perimeter gallery inside the Engine Room Records Planetarium beneath Vespera's rings and the Milky Way projected overhead",
+        "caption": "Show 1, Chapter 10 — Sanctuary: Zero G: A 32-voice theater-company chorus illuminates along the Planetarium's curved walnut perimeter gallery beneath the sixty-foot dome.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/ad-astra/slides-planetarium-mm98/mm98-106-friction-chorus2-communications-blackout-ionized-wake.jpg",
+        "alt": "Rear-three-quarter view of the U.S.S. Ad Astra pitched nose-high sixty miles above Earth's curved twilight horizon, enveloped in an incandescent golden-orange and violet atmospheric reentry plasma wake",
+        "caption": "Show 2, Chapter 9 — Friction: Reentry: All five cousins ride the blazing atmospheric plasma sheath home toward Virginia's Blue Ridge Mountains.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
