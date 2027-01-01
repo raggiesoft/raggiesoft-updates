@@ -1,24 +1,16 @@
 {
-  "totalUpdates": 253,
+  "totalUpdates": 254,
   "perPage": 10,
   "totalPages": 26,
   "latest": {
-    "number": 253,
-    "slug": "hands-free-voice-playback-on-the-road-clear-early-releas",
-    "title": "Hands-Free Voice Playback on the Road, Clear Early-Release Album Previews & Living-Room TV Polish",
-    "summary": "Added hands-free voice version requests and dashboard Up Next queues in the car, unified Early-Release Single, Highlights EP, and Concert Highlights badges across partially completed albums on every screen, and polished living-room television browsing in RaggieSoft Engine Room.",
-    "timestamp": "2026-12-31T22:32:21-05:00",
-    "formattedEastern": "Dec 31, 2026, 10:32 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/hands-free-voice-playback-on-the-road-clear-early-releas",
-    "image": "https://music.raggiesoft.com/og-image.jpg?v=20261231b",
-    "images": [
-      {
-        "url": "https://music.raggiesoft.com/og-image.jpg?v=20261231b",
-        "alt": "RaggieSoft Engine Room banner showcasing Engine Room Records albums, Story Cinema features, and sing-along lyrics",
-        "caption": "RaggieSoft Engine Room unifies clear Early-Release Single, Highlights EP, and Concert Highlights album previews alongside hands-free voice playback and living-room TV polish.",
-        "width": 1280,
-        "height": 720
-      }
-    ]
+    "number": 254,
+    "slug": "happy-new-year-2027-from-cloudbrook-hollow-fresh-catalog",
+    "title": "Happy New Year 2027 From Cloudbrook Hollow: Fresh Catalog Ledgers & Calendar Rollover",
+    "summary": "Welcomed 2027 across the RaggieSoft network with updated 2026–2027 publication notices, fresh New Year recording numbers ready for upcoming Engine Room Records releases, and preserving original 2026 release dates across every song and book published in our inaugural year.",
+    "timestamp": "2027-01-01T00:02:40-05:00",
+    "formattedEastern": "Jan 1, 2027, 12:02 AM EST",
+    "url": "https://updates.raggiesoft.com/entry/happy-new-year-2027-from-cloudbrook-hollow-fresh-catalog",
+    "image": null,
+    "images": []
   }
 }

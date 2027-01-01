@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://updates.raggiesoft.com/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/2</loc>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/5</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/6</loc>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/13</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/14</loc>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/19</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/20</loc>
@@ -102,15 +102,15 @@
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/page/26</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/about</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/archive</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://updates.raggiesoft.com/entry/story-crossroads-and-cedar-run-launch</loc>
@@ -1123,5 +1123,9 @@
   <url>
     <loc>https://updates.raggiesoft.com/entry/hands-free-voice-playback-on-the-road-clear-early-releas</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://updates.raggiesoft.com/entry/happy-new-year-2027-from-cloudbrook-hollow-fresh-catalog</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>
