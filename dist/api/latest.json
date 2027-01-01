@@ -1,23 +1,23 @@
 {
-  "totalUpdates": 251,
+  "totalUpdates": 252,
   "perPage": 10,
   "totalPages": 26,
   "latest": {
-    "number": 251,
-    "slug": "carplay-audio-on-the-road-soundtracks-by-novel-saved-mar",
-    "title": "CarPlay Audio on the Road, Soundtracks by Novel & Saved Marathon Spots",
-    "summary": "Brought hands-free CarPlay Audio to RaggieSoft Engine Room on the road alongside independent marathon bookmarks, Soundtracks by Novel paired with Book Reader, Smart Mood Mixes, private listening history, Downloaded-Only Commute Mode, and desktop mini-player controls.",
-    "timestamp": "2026-12-31T18:16:56-05:00",
-    "formattedEastern": "Dec 31, 2026, 6:16 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/carplay-audio-on-the-road-soundtracks-by-novel-saved-mar",
-    "image": "https://music.raggiesoft.com/og-image.jpg?v=20261231b",
+    "number": 252,
+    "slug": "rebecca-to-the-rescue-books-1-3-collapsible-chapter-outl",
+    "title": "Rebecca to the Rescue Books 1–3 & Collapsible Chapter Outlines in Book Reader",
+    "summary": "Organized Rebecca to the Rescue into three cozy books inside one volume and upgraded the Book Reader Contents drawer with collapsible Book and Chapter folders plus inline character mini-novels.",
+    "timestamp": "2026-12-31T21:11:56-05:00",
+    "formattedEastern": "Dec 31, 2026, 9:11 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/rebecca-to-the-rescue-books-1-3-collapsible-chapter-outl",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
     "images": [
       {
-        "url": "https://music.raggiesoft.com/og-image.jpg?v=20261231b",
-        "alt": "RaggieSoft Engine Room banner showcasing Engine Room Records albums, Story Cinema features, and sing-along lyrics",
-        "caption": "RaggieSoft Engine Room now brings hands-free CarPlay Audio, Soundtracks by Novel, Smart Mood Mixes, and independent marathon bookmarks across every device.",
-        "width": 1280,
-        "height": 720
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c004-p004-parents-help-move-into-one-bedroom-cottage.jpg",
+        "alt": "Rebecca Fletcher and her parents setting up her cozy one-bedroom timber cottage high above the clouds.",
+        "caption": "Rebecca's six-part mini-novel, The Year Above the Clouds, now appears right at its natural chronological turning point inside the Table of Contents.",
+        "width": 1344,
+        "height": 756
       }
     ]
   }
