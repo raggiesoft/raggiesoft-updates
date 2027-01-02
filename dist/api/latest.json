@@ -1,30 +1,30 @@
 {
-  "totalUpdates": 261,
+  "totalUpdates": 263,
   "perPage": 10,
   "totalPages": 27,
   "latest": {
-    "number": 261,
-    "slug": "curbstone-4-am-enters-the-story-cinema-theater-with-paci",
-    "title": "Curbstone, 4 AM Enters the Story Cinema™ Theater With Pacific Northwest Rain",
-    "summary": "Premiere of a directed Story Cinema™ Presentation and cold November rainstorm mix for The Paper Wall's \"Curbstone, 4 AM\" in The Listening Room and Engine Room.",
-    "timestamp": "2027-01-01T23:03:33-05:00",
-    "formattedEastern": "Jan 1, 2027, 11:03 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/curbstone-4-am-enters-the-story-cinema-theater-with-paci",
+    "number": 263,
+    "slug": "curbstone-4-am-story-cinema-rainstorm-recording-artist-b",
+    "title": "Curbstone, 4 AM Story Cinema, Rainstorm Recording & Artist-by-Album Theater",
+    "summary": "Debuted a 12-scene Story Cinema presentation and Pacific Northwest pouring-rain recording for The Paper Wall’s Curbstone, 4 AM, opened Story Cinema across the web player, reorganized the Story Cinema theater by artist and album everywhere, and added automatic downloaded-song update checks on iPhone, iPad, and Mac.",
+    "timestamp": "2027-01-01T23:58:44-05:00",
+    "formattedEastern": "Jan 1, 2027, 11:58 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/curbstone-4-am-story-cinema-rainstorm-recording-artist-b",
     "image": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/slides-curbstone-4-am/curb-04-curbstone-icy-throne-alone.jpg",
     "images": [
       {
         "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/slides-curbstone-4-am/curb-04-curbstone-icy-throne-alone.jpg",
-        "alt": "Centered squarely on a rain-lashed concrete sidewalk at 4:00 AM under amber sodium streetlights in Kent, Washington, drenched Leo Porter faces straight ahead in his royal-blue manual wheelchair wearing his soaked navy Luna-and-Leo photo sweatshirt",
-        "caption": "4:06 AM in Kent, Washington — alone on the soaked concrete sidewalk three thousand miles from Virginia Beach, holding fast to the memory of home.",
+        "alt": "Leo sitting in his manual wheelchair along a rain-slicked Kent, Washington sidewalk at 4 AM under cold November streetlights during Curbstone, 4 AM.",
+        "caption": "Curbstone, 4 AM — Leo pushes through a cold November downpour toward the 4:53 AM route 165 bus shelter in The Paper Wall’s new 12-scene Story Cinema presentation.",
         "width": 1344,
         "height": 756
       },
       {
-        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/luna-leo/slides-curbstone-4-am/curb-12-453am-taps-165-arrival-handoff.jpg",
-        "alt": "At 4:53 AM in pouring November rain, high-floor TAPS Bus 7241 displaying 165 BURIEN pulls flush against the left concrete sidewalk curb right beside the TAPS 165 shelter as drenched Leo turns his wheelchair on the sidewalk directly facing the front stairwell doors",
-        "caption": "4:53 AM — the first morning TAPS Route 165 bus bound for Kent Station pulls flush to the curb right on schedule.",
-        "width": 1344,
-        "height": 756
+        "url": "https://assets.raggiesoft.com/engine-room-records/images/og/story-cinema-og.jpg",
+        "alt": "Story Cinema Theater marquee on RaggieSoft Engine Room.",
+        "caption": "The Story Cinema theater now browses cleanly from Artist to Album to Story Cinema across the web player, Mac, Windows, iPhone, iPad, and Apple TV.",
+        "width": 1200,
+        "height": 630
       }
     ]
   }
