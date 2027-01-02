@@ -1,16 +1,38 @@
 {
-  "totalUpdates": 258,
+  "totalUpdates": 259,
   "perPage": 10,
   "totalPages": 26,
   "latest": {
-    "number": 258,
-    "slug": "friendly-updated-book-table-of-contents-notice-across-ra",
-    "title": "Friendly Updated-Book Table of Contents Notice Across RaggieSoft Book Reader",
-    "summary": "Whenever a novel's chapters are reorganized or split into new volumes, Book Reader across the Web, Mac, iPhone, iPad, and Windows now opens the Table of Contents with a helpful, dismissible update banner—and a one-click jump link whenever your chapter moved.",
-    "timestamp": "2027-01-01T18:04:55-05:00",
-    "formattedEastern": "Jan 1, 2027, 6:04 PM EST",
-    "url": "https://updates.raggiesoft.com/entry/friendly-updated-book-table-of-contents-notice-across-ra",
-    "image": null,
-    "images": []
+    "number": 259,
+    "slug": "sky-cottage-lawn-commercial-hoistway-mineral-pool-stairs",
+    "title": "Sky-Cottage Lawn, Commercial Hoistway & Mineral Pool Stairs Across Rebecca to the Rescue",
+    "summary": "Refined every front-lawn view and book cover across Rebecca to the Rescue and The Year Above the Clouds with a full-scale freestanding stone elevator pavilion, wide zero-step flagstone walkway from the front porch to the pool, and twin-railed cut-slate hydrotherapy stairs.",
+    "timestamp": "2027-01-01T19:50:48-05:00",
+    "formattedEastern": "Jan 1, 2027, 7:50 PM EST",
+    "url": "https://updates.raggiesoft.com/entry/sky-cottage-lawn-commercial-hoistway-mineral-pool-stairs",
+    "image": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
+    "images": [
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca.jpg",
+        "alt": "Suspended high in swirling slate-grey mountain storm clouds at 2,850 feet, Rebecca Fletcher's floating stone sky-cottage features the full-scale freestanding stone elevator pavilion on the far-left terrace, a single unbroken outer perimeter guardrail, and a wide zero-step flagstone plaza leading past the cut-slate transfer bench and twin-railed mineral spring pool stairs.",
+        "caption": "Updated mainline cover artwork for Rebecca to the Rescue showing the full-scale left-terrace stone elevator pavilion, unbroken outer perimeter guardrail, and unobstructed flagstone path to the twin-railed mineral spring pool stairs.",
+        "width": 1200,
+        "height": 630
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/covers/og/rebecca-year-above-the-clouds.jpg",
+        "alt": "At golden sunrise 2,850 feet above a sea of Pacific Northwest valley clouds, Rebecca Fletcher stands inside the stone-and-cable perimeter guardrail on the wide flagstone plaza of her floating sky-cottage beside the full-scale freestanding stone elevator pavilion and twin-railed cut-slate mineral spring pool stairs.",
+        "caption": "Updated cover artwork for The Year Above the Clouds showing the freestanding stone elevator pavilion, continuous outer perimeter guardrail, and wide flagstone plaza leading to the twin-railed mineral pool stairs.",
+        "width": 1344,
+        "height": 756
+      },
+      {
+        "url": "https://assets.raggiesoft.com/raggiesoft-books/images/scenes/rebecca/e001-c006-p001-sky-cottage-rainy-threshold.jpg",
+        "alt": "In slanting evening mountain rain at 2,850 feet, Rebecca walks beside Preston in his folding manual wheelchair and Hannah holding his rear push-handles as they roll out of the open warm walnut elevator cab along the wide flagstone walkway past the cut-slate pool bench toward the glowing stone sky-cottage.",
+        "caption": "Book 1, Chapter 6 — Rolling out of the spacious commercial tree-elevator cab along the wide flagstone walkway past the cut-slate mineral spring steps on Rescue Night.",
+        "width": 1344,
+        "height": 756
+      }
+    ]
   }
 }
